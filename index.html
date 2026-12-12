@@ -6,267 +6,393 @@
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="data:," />
     <title>Smart Home Picks — Home Problem Solvers, Picked for US Homes</title>
-    <meta name="description" content="Smart Home Picks: hand-picked home problem solvers for US homes — leak-proof laundry, small-space storage, no-drill bathroom fixes. Every pick links to Amazon." />
+    <meta name="description" content="Smart Home Picks: hand-picked home problem solvers for US homes — leak-proof laundry, smart security, lighting, cleaning and climate. Every pick links to Amazon." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet" />
     <style>
       button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
       body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
 
       :root {
-        --bg: #f7f5f0;
-        --surface: #fffdf9;
-        --surface-2: #efe9df;
+        --bg: #faf6ee;
+        --surface: #fffdf8;
+        --surface-2: #f3ecdd;
         --ink: #17323a;
-        --ink-soft: #47606a;
-        --line: #ddd5c6;
+        --ink-soft: #4a626c;
+        --line: #e3d9c6;
         --teal: #0b5563;
-        --teal-deep: #083f49;
+        --teal-deep: #07333d;
+        --teal-bright: #12849c;
         --orange: #e0681c;
+        --orange-deep: #c2540f;
         --orange-soft: #fbe9d8;
-        --chip: #ece7db;
-        --shadow: 0 10px 30px rgba(23, 50, 58, .10);
+        --amber: #f4a93b;
+        --chip: #efe8d8;
+        --shadow: 0 12px 32px rgba(23, 50, 58, .12);
+        --shadow-lift: 0 20px 44px rgba(23, 50, 58, .20);
+        --hero-grad: linear-gradient(125deg, #07333d 0%, #0b5563 52%, #14697a 78%, #b85a17 130%);
       }
       @media (prefers-color-scheme: dark) {
         :root {
-          --bg: #0e2126;
-          --surface: #14313a;
+          --bg: #0c1e24;
+          --surface: #132e37;
           --surface-2: #1a3d47;
           --ink: #eef4f2;
           --ink-soft: #a9c0c6;
           --line: #2c4c55;
           --teal: #57b7c7;
           --teal-deep: #9fd8e1;
+          --teal-bright: #57b7c7;
           --orange: #f08b3e;
+          --orange-deep: #f08b3e;
           --orange-soft: #3d2c1c;
           --chip: #1d404a;
-          --shadow: 0 10px 30px rgba(0, 0, 0, .35);
+          --shadow: 0 12px 32px rgba(0, 0, 0, .38);
+          --shadow-lift: 0 20px 44px rgba(0, 0, 0, .5);
+          --hero-grad: linear-gradient(125deg, #051a20 0%, #0a3742 55%, #0f4c5c 80%, #7a3c10 130%);
         }
       }
 
       * { box-sizing: border-box; }
-      html { scroll-behavior: smooth; }
+      html { scroll-behavior: smooth; scroll-padding-top: 84px; }
       body {
-        margin: 0;
-        background: var(--bg);
-        color: var(--ink);
+        margin: 0; background: var(--bg); color: var(--ink);
         font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
-        line-height: 1.55;
-        -webkit-font-smoothing: antialiased;
+        line-height: 1.55; -webkit-font-smoothing: antialiased;
       }
       img { max-width: 100%; display: block; }
       a { color: var(--teal); }
-      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+      .wrap { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+      .reveal { opacity: 0; transform: translateY(14px); transition: opacity .55s ease, transform .55s ease; }
+      .reveal.in { opacity: 1; transform: none; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .reveal { opacity: 1; transform: none; transition: none; }
+        * { transition: none !important; }
+      }
 
       /* Header */
       header.site {
-        position: sticky; top: 0; z-index: 20;
-        background: color-mix(in srgb, var(--bg) 88%, transparent);
-        backdrop-filter: blur(10px);
-        border-bottom: 1px solid var(--line);
+        position: sticky; top: 0; z-index: 30;
+        background: color-mix(in srgb, var(--bg) 90%, transparent);
+        backdrop-filter: blur(12px); border-bottom: 1px solid var(--line);
       }
-      .site-in { display: flex; align-items: center; gap: 18px; padding-top: 12px; padding-bottom: 12px; }
-      .brand { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; font-size: 1.45rem; letter-spacing: .01em; color: var(--ink); text-decoration: none; white-space: nowrap; }
+      .site-in { display: flex; align-items: center; gap: 16px; padding-top: 10px; padding-bottom: 10px; }
+      .brand { font-family: "Source Serif 4", Georgia, serif; font-weight: 700; font-size: 1.4rem; color: var(--ink); text-decoration: none; white-space: nowrap; display: inline-flex; align-items: center; gap: 9px; }
+      .brand .mark { width: 34px; height: 34px; border-radius: 10px; background: var(--hero-grad); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-family: "Archivo", sans-serif; font-size: 1.05rem; font-weight: 900; box-shadow: var(--shadow); }
       .brand span { color: var(--orange); }
-      nav.main { margin-left: auto; display: flex; gap: 4px; flex-wrap: wrap; }
+      .head-search { flex: 1 1 180px; max-width: 340px; margin-left: auto; position: relative; }
+      .head-search input {
+        width: 100%; font: inherit; font-size: .95rem; padding: 9px 14px 9px 38px; border-radius: 999px;
+        border: 1px solid var(--line); background: var(--surface); color: var(--ink); min-height: 2.6rem;
+      }
+      .head-search input:focus { outline: 2px solid var(--teal-bright); outline-offset: 1px; }
+      .head-search svg { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); width: 17px; height: 17px; color: var(--ink-soft); pointer-events: none; }
+      nav.main { display: flex; gap: 2px; flex-wrap: wrap; }
       nav.main a {
-        color: var(--ink-soft); text-decoration: none; font-weight: 600; font-size: .95rem;
-        padding: 8px 12px; border-radius: 999px; display: inline-flex; align-items: center; min-height: 2.25rem;
+        color: var(--ink-soft); text-decoration: none; font-weight: 700; font-size: .94rem;
+        padding: 8px 11px; border-radius: 999px; display: inline-flex; align-items: center; min-height: 2.25rem;
       }
       nav.main a:hover { background: var(--chip); color: var(--ink); }
 
       /* Hero */
-      .hero { padding: 44px 0 10px; }
-      .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 28px; align-items: stretch; }
-      .hero h1 {
-        font-family: "Source Serif 4", Georgia, serif; font-weight: 600;
-        font-size: clamp(2rem, 4.6vw, 3.2rem); line-height: 1.08; margin: 0 0 14px;
+      .hero { background: var(--hero-grad); color: #f4fbfb; position: relative; overflow: hidden; }
+      .hero::after {
+        content: ""; position: absolute; inset: 0; pointer-events: none;
+        background:
+          radial-gradient(560px 300px at 88% -10%, rgba(244,169,59,.35), transparent 65%),
+          radial-gradient(700px 380px at -10% 115%, rgba(18,132,156,.45), transparent 65%);
       }
-      .hero h1 em { font-style: normal; color: var(--orange); }
-      .hero p.lede { font-size: 1.08rem; color: var(--ink-soft); margin: 0 0 18px; max-width: 34rem; }
-      .disclosure {
-        display: inline-block; font-size: .86rem; font-weight: 600; color: var(--teal-deep);
-        background: var(--orange-soft); border: 1px solid color-mix(in srgb, var(--orange) 35%, transparent);
-        padding: 7px 12px; border-radius: 8px; margin-bottom: 20px;
-      }
-      .hero-cta { display: flex; gap: 10px; flex-wrap: wrap; }
-      .btn {
-        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-        font: inherit; font-weight: 700; font-size: .98rem; cursor: pointer;
-        border-radius: 10px; padding: 10px 18px; min-height: 2.75rem; text-decoration: none; border: 1px solid transparent;
-      }
-      .btn-primary { background: var(--teal); color: #fff; }
-      @media (prefers-color-scheme: dark) { .btn-primary { color: #08222a; } }
-      .btn-primary:hover { background: var(--teal-deep); }
-      @media (prefers-color-scheme: dark) { .btn-primary:hover { background: var(--teal); color: #08222a; } }
-      .btn-ghost { background: transparent; color: var(--ink); border-color: var(--line); }
-      .btn-ghost:hover { background: var(--chip); }
+      .hero-in { position: relative; z-index: 1; display: grid; grid-template-columns: 1.08fr .92fr; gap: 36px; align-items: center; padding: 52px 20px 46px; }
+      .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: .8rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #ffd9ae; background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.25); padding: 6px 12px; border-radius: 999px; margin-bottom: 16px; }
+      .hero h1 { font-family: "Source Serif 4", Georgia, serif; font-weight: 700; font-size: clamp(2.15rem, 5vw, 3.55rem); line-height: 1.05; margin: 0 0 14px; }
+      .hero h1 em { font-style: normal; color: var(--amber); }
+      .hero p.lede { font-size: 1.09rem; color: #d7e9ec; margin: 0 0 22px; max-width: 35rem; }
+      .hero-search { display: flex; gap: 8px; background: #fff; border-radius: 16px; padding: 6px; box-shadow: 0 18px 40px rgba(0,0,0,.28); max-width: 34rem; }
+      .hero-search input { flex: 1; min-width: 0; font: inherit; font-size: 1rem; border: 0; padding: 10px 12px; color: #17323a; background: transparent; min-height: 2.75rem; }
+      .hero-search input:focus { outline: none; }
+      .hero-search button { font: inherit; font-weight: 800; cursor: pointer; border: 0; border-radius: 11px; padding: 10px 20px; background: var(--orange); color: #fff; min-height: 2.75rem; }
+      .hero-search button:hover { background: var(--orange-deep); }
+      .quick { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; align-items: center; }
+      .quick span { font-size: .88rem; color: #bcd6db; font-weight: 600; }
+      .quick button { font: inherit; font-size: .88rem; font-weight: 700; cursor: pointer; color: #fff; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.32); border-radius: 999px; padding: 7px 13px; min-height: 2.25rem; }
+      .quick button:hover { background: rgba(255,255,255,.24); }
+      .hero-stats { display: flex; gap: 26px; flex-wrap: wrap; margin-top: 26px; }
+      .hero-stats div b { display: block; font-size: 1.5rem; line-height: 1.1; color: #fff; }
+      .hero-stats div span { font-size: .85rem; color: #bcd6db; font-weight: 600; }
+      .disclosure { margin: 20px 0 0; font-size: .84rem; color: #cfe3e7; max-width: 36rem; }
+      .disclosure b { color: #ffd9ae; }
 
-      .hero-card {
-        background: var(--surface); border: 1px solid var(--line); border-radius: 18px;
-        box-shadow: var(--shadow); overflow: hidden; display: flex; flex-direction: column;
-      }
-      .hero-card img { aspect-ratio: 16/10; object-fit: cover; width: 100%; }
-      .hero-card-body { padding: 16px 18px 18px; }
-      .hero-card-body .tag { font-size: .78rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--orange); }
-      .hero-card-body h2 { font-size: 1.15rem; margin: 6px 0 6px; line-height: 1.3; }
-      .hero-card-body p { margin: 0; color: var(--ink-soft); font-size: .95rem; }
+      .collage { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      .collage figure { margin: 0; border-radius: 18px; overflow: hidden; box-shadow: 0 20px 44px rgba(0,0,0,.32); border: 1px solid rgba(255,255,255,.22); background: #fff; position: relative; }
+      .collage figure:nth-child(1) { transform: translateY(16px); }
+      .collage figure:nth-child(4) { transform: translateY(-16px); }
+      .collage img { aspect-ratio: 1/1; object-fit: cover; width: 100%; }
+      .collage figcaption { position: absolute; left: 10px; bottom: 10px; background: rgba(7,51,61,.88); color: #fff; font-size: .78rem; font-weight: 800; padding: 5px 10px; border-radius: 999px; }
+
+      /* Trust strip */
+      .trust { background: var(--surface); border-bottom: 1px solid var(--line); }
+      .trust-in { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; padding: 18px 20px; }
+      .trust div { display: flex; gap: 11px; align-items: flex-start; }
+      .trust .ico { flex: 0 0 auto; width: 38px; height: 38px; border-radius: 12px; background: var(--orange-soft); color: var(--orange-deep); display: inline-flex; align-items: center; justify-content: center; }
+      .trust .ico svg { width: 20px; height: 20px; }
+      .trust b { display: block; font-size: .96rem; }
+      .trust span { font-size: .88rem; color: var(--ink-soft); }
 
       /* Sections */
-      section { padding: 34px 0 6px; }
-      .sec-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 16px; flex-wrap: wrap; }
-      .sec-head h2 { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; font-size: 1.65rem; margin: 0; }
-      .sec-head p { margin: 0; color: var(--ink-soft); font-size: .97rem; }
+      section { padding: 40px 0 6px; }
+      .sec-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 18px; flex-wrap: wrap; }
+      .sec-head h2 { font-family: "Source Serif 4", Georgia, serif; font-weight: 700; font-size: clamp(1.55rem, 3vw, 2rem); margin: 0; }
+      .sec-head p { margin: 0; color: var(--ink-soft); font-size: .98rem; }
+      .sec-head .kicker { width: 100%; font-size: .78rem; font-weight: 900; letter-spacing: .13em; text-transform: uppercase; color: var(--orange-deep); margin-bottom: -8px; }
 
-      /* Category cards */
-      .cat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-      .cat-card {
-        text-align: left; font: inherit; cursor: pointer; color: var(--ink);
-        background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
-        padding: 16px 18px; display: flex; flex-direction: column; gap: 4px; min-height: 5.5rem;
-      }
-      .cat-card:hover { border-color: var(--teal); }
-      .cat-card.active { border-color: var(--orange); background: var(--orange-soft); }
-      .cat-card .cat-name { font-weight: 800; font-size: 1.02rem; }
-      .cat-card .cat-count { color: var(--ink-soft); font-size: .88rem; }
+      /* Shop by problem */
+      .prob-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+      .prob-card { position: relative; border: 0; padding: 0; cursor: pointer; font: inherit; text-align: left; border-radius: 18px; overflow: hidden; box-shadow: var(--shadow); min-height: 210px; display: flex; align-items: flex-end; background: var(--teal-deep); transition: transform .25s ease, box-shadow .25s ease; }
+      .prob-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lift); }
+      .prob-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .92; transition: transform .4s ease; }
+      .prob-card:hover img { transform: scale(1.06); }
+      .prob-card .shade { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 30%, rgba(5,32,39,.88) 88%); }
+      .prob-card .txt { position: relative; padding: 16px; color: #fff; }
+      .prob-card .txt b { display: block; font-size: 1.12rem; line-height: 1.25; margin-bottom: 3px; }
+      .prob-card .txt span { font-size: .88rem; color: #d7e9ec; }
+      .prob-card .go { display: inline-block; margin-top: 9px; font-size: .85rem; font-weight: 800; color: #ffd9ae; }
+
+      /* Editor picks */
+      .pick-row { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(250px, 290px); gap: 16px; overflow-x: auto; padding: 4px 2px 16px; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
+      .pick-row .card { scroll-snap-align: start; }
+      .pick-row::-webkit-scrollbar { height: 8px; }
+      .pick-row::-webkit-scrollbar-thumb { background: var(--line); border-radius: 999px; }
+
+      /* Category tiles */
+      .cat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+      .cat-card { text-align: left; font: inherit; cursor: pointer; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; padding: 0; display: flex; flex-direction: column; box-shadow: var(--shadow); transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+      .cat-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lift); border-color: var(--teal-bright); }
+      .cat-card.active { border-color: var(--orange); outline: 2px solid var(--orange); }
+      .cat-card .cat-img { position: relative; }
+      .cat-card .cat-img img { aspect-ratio: 16/8; object-fit: cover; width: 100%; }
+      .cat-card .cat-num { position: absolute; top: 9px; right: 9px; background: rgba(7,51,61,.9); color: #fff; font-size: .78rem; font-weight: 800; padding: 4px 9px; border-radius: 999px; }
+      .cat-card .cat-body { padding: 12px 15px 14px; display: flex; flex-direction: column; gap: 2px; }
+      .cat-card .cat-name { font-weight: 800; font-size: 1rem; line-height: 1.3; }
+      .cat-card .cat-count { color: var(--ink-soft); font-size: .87rem; }
 
       /* Toolbar */
-      .toolbar {
-        display: flex; gap: 10px; flex-wrap: wrap; align-items: center;
-        background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px;
-      }
-      .toolbar input[type="search"] {
-        flex: 1 1 220px; font: inherit; padding: 9px 14px; border-radius: 10px;
-        border: 1px solid var(--line); background: var(--bg); color: var(--ink); min-height: 2.75rem;
-      }
-      .toolbar select {
-        font: inherit; font-weight: 600; padding: 9px 12px; border-radius: 10px;
-        border: 1px solid var(--line); background: var(--bg); color: var(--ink); min-height: 2.75rem;
-      }
-      .chips { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0 4px; }
-      .chip {
-        font: inherit; font-weight: 700; font-size: .9rem; cursor: pointer;
-        border: 1px solid var(--line); background: var(--chip); color: var(--ink);
-        border-radius: 999px; padding: 8px 14px; min-height: 2.25rem;
-      }
+      .toolbar { position: sticky; top: 63px; z-index: 15; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; background: color-mix(in srgb, var(--surface) 94%, transparent); backdrop-filter: blur(10px); border: 1px solid var(--line); border-radius: 16px; padding: 12px; box-shadow: var(--shadow); }
+      .toolbar input[type="search"] { flex: 1 1 220px; font: inherit; padding: 9px 14px; border-radius: 11px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); min-height: 2.75rem; }
+      .toolbar input[type="search"]:focus { outline: 2px solid var(--teal-bright); outline-offset: 1px; }
+      .toolbar select { font: inherit; font-weight: 700; padding: 9px 12px; border-radius: 11px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); min-height: 2.75rem; }
+      .chips { display: flex; gap: 8px; flex-wrap: nowrap; overflow-x: auto; margin: 14px 0 4px; padding-bottom: 8px; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+      .chips::-webkit-scrollbar { display: none; }
+      .chip { flex: 0 0 auto; font: inherit; font-weight: 700; font-size: .9rem; cursor: pointer; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 8px 15px; min-height: 2.4rem; transition: background .2s ease, color .2s ease; }
+      .chip:hover { border-color: var(--teal-bright); }
       .chip.active { background: var(--teal); border-color: var(--teal); color: #fff; }
       @media (prefers-color-scheme: dark) { .chip.active { color: #08222a; } }
-      .count-line { color: var(--ink-soft); font-size: .92rem; margin: 10px 2px 0; }
+      .count-line { color: var(--ink-soft); font-size: .94rem; font-weight: 600; margin: 8px 2px 0; }
 
-      /* Product grid */
-      .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 14px; }
-      .card {
-        background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
-        overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow);
-      }
-      .card .img-wrap { position: relative; }
-      .card img { aspect-ratio: 1/1; object-fit: cover; width: 100%; }
-      .badge {
-        position: absolute; top: 10px; left: 10px; background: var(--orange); color: #fff;
-        font-size: .74rem; font-weight: 800; letter-spacing: .04em; padding: 5px 9px; border-radius: 999px;
-      }
-      .card-body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 7px; flex: 1; }
-      .card .cat { font-size: .78rem; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--teal); }
-      .card h3 { margin: 0; font-size: 1.06rem; line-height: 1.32; }
-      .card .solve { margin: 0; color: var(--ink); font-size: .94rem; }
+      /* Product grid + cards */
+      .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 14px; }
+      .card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow); transition: transform .25s ease, box-shadow .25s ease; }
+      .card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lift); }
+      .card .img-wrap { position: relative; overflow: hidden; background: var(--surface-2); }
+      .card img { aspect-ratio: 1/1; object-fit: cover; width: 100%; transition: transform .45s ease; }
+      .card:hover img { transform: scale(1.05); }
+      .badge { position: absolute; top: 10px; left: 10px; background: var(--orange); color: #fff; font-size: .73rem; font-weight: 800; letter-spacing: .03em; padding: 5px 10px; border-radius: 999px; box-shadow: 0 6px 16px rgba(0,0,0,.25); }
+      .card .cat-pill { position: absolute; bottom: 10px; left: 10px; background: rgba(7,51,61,.88); color: #fff; font-size: .72rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; padding: 4px 9px; border-radius: 999px; }
+      .card-body { padding: 15px 16px 16px; display: flex; flex-direction: column; gap: 7px; flex: 1; }
+      .card h3 { margin: 0; font-size: 1.05rem; line-height: 1.32; }
+      .card .solve { margin: 0; color: var(--ink); font-size: .94rem; font-weight: 600; }
       .card .why { margin: 0; color: var(--ink-soft); font-size: .88rem; }
-      .card .buy { margin-top: auto; padding-top: 8px; }
-      .btn-amazon {
-        display: inline-flex; align-items: center; justify-content: center; width: 100%;
-        background: var(--orange); color: #fff; font-weight: 800; font-size: .97rem;
-        border-radius: 10px; padding: 11px 14px; min-height: 2.75rem; text-decoration: none;
-      }
-      .btn-amazon:hover { filter: brightness(1.07); }
-      .aff-note { margin: 7px 0 0; font-size: .78rem; color: var(--ink-soft); text-align: center; }
-      .empty { grid-column: 1 / -1; text-align: center; color: var(--ink-soft); padding: 34px 10px; border: 1px dashed var(--line); border-radius: 14px; }
-      .grid-note { color: var(--ink-soft); font-size: .9rem; margin: 14px 2px 0; }
+      .card .buy { margin-top: auto; padding-top: 10px; }
+      .btn-amazon { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; background: linear-gradient(180deg, #f08b3e, var(--orange)); color: #fff; font-weight: 800; font-size: .97rem; border-radius: 12px; padding: 12px 14px; min-height: 2.9rem; text-decoration: none; box-shadow: 0 8px 20px rgba(224,104,28,.32); transition: filter .2s ease, transform .2s ease; }
+      .btn-amazon:hover { filter: brightness(1.07); transform: translateY(-1px); }
+      .aff-note { margin: 8px 0 0; font-size: .76rem; color: var(--ink-soft); text-align: center; }
+      .empty { grid-column: 1 / -1; text-align: center; color: var(--ink-soft); padding: 38px 14px; border: 1px dashed var(--line); border-radius: 16px; background: var(--surface); }
+      .grid-note { color: var(--ink-soft); font-size: .9rem; margin: 16px 2px 0; }
+      .more-wrap { text-align: center; margin-top: 22px; }
+      .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font: inherit; font-weight: 800; font-size: .98rem; cursor: pointer; border-radius: 12px; padding: 11px 22px; min-height: 2.9rem; text-decoration: none; border: 1px solid transparent; }
+      .btn-primary { background: var(--teal); color: #fff; }
+      @media (prefers-color-scheme: dark) { .btn-primary { color: #08222a; } }
+      .btn-ghost { background: var(--surface); color: var(--ink); border-color: var(--line); box-shadow: var(--shadow); }
+      .btn-ghost:hover { border-color: var(--teal-bright); }
 
       /* Collections */
-      .col-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-      .col-card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+      .col-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+      .col-card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; transition: transform .25s ease, box-shadow .25s ease; }
+      .col-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lift); }
       .col-card img { aspect-ratio: 16/9; object-fit: cover; width: 100%; }
-      .col-card .col-body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
-      .col-card h3 { margin: 0; font-size: 1.05rem; }
+      .col-card .col-body { padding: 15px 17px 17px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+      .col-card h3 { margin: 0; font-size: 1.08rem; }
       .col-card p { margin: 0; color: var(--ink-soft); font-size: .92rem; flex: 1; }
-      .col-card button {
-        font: inherit; font-weight: 700; cursor: pointer; align-self: flex-start;
-        background: transparent; color: var(--teal); border: 1px solid var(--teal);
-        border-radius: 9px; padding: 8px 14px; min-height: 2.5rem;
-      }
+      .col-card button { font: inherit; font-weight: 800; cursor: pointer; align-self: flex-start; background: transparent; color: var(--teal); border: 1.5px solid var(--teal); border-radius: 10px; padding: 8px 15px; min-height: 2.6rem; }
       .col-card button:hover { background: var(--chip); }
 
       /* Steps + FAQ */
       .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-      .step { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
-      .step .num {
-        width: 34px; height: 34px; border-radius: 50%; background: var(--teal); color: #fff;
-        display: inline-flex; align-items: center; justify-content: center; font-weight: 800; margin-bottom: 8px;
-      }
-      @media (prefers-color-scheme: dark) { .step .num { color: #08222a; } }
-      .step h3 { margin: 0 0 5px; font-size: 1rem; }
+      .step { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 18px; box-shadow: var(--shadow); }
+      .step .num { width: 36px; height: 36px; border-radius: 50%; background: var(--hero-grad); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-weight: 900; margin-bottom: 9px; }
+      .step h3 { margin: 0 0 5px; font-size: 1.02rem; }
       .step p { margin: 0; color: var(--ink-soft); font-size: .92rem; }
-
       .faq { display: flex; flex-direction: column; gap: 10px; }
-      .faq details { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 4px 16px; }
-      .faq summary { font-weight: 700; cursor: pointer; padding: 10px 0; display: flex; align-items: center; }
-      .faq details p { margin: 0 0 12px; color: var(--ink-soft); font-size: .95rem; }
+      .faq details { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 4px 18px; }
+      .faq summary { font-weight: 700; cursor: pointer; padding: 11px 0; display: flex; align-items: center; }
+      .faq details p { margin: 0 0 13px; color: var(--ink-soft); font-size: .95rem; }
 
-      footer.site { margin-top: 44px; border-top: 1px solid var(--line); padding: 26px 0 34px; color: var(--ink-soft); font-size: .92rem; }
-      footer.site .brand { font-size: 1.2rem; }
-      footer.site p { margin: 8px 0 0; max-width: 46rem; }
+      footer.site { margin-top: 52px; background: var(--teal-deep); color: #cfe3e7; padding: 34px 0 40px; font-size: .92rem; }
+      @media (prefers-color-scheme: dark) { footer.site { background: #051a20; } }
+      footer.site .brand { color: #fff; font-size: 1.3rem; }
+      footer.site p { margin: 9px 0 0; max-width: 48rem; }
+      footer.site a { color: #ffd9ae; }
 
+      #toTop { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 25; width: 48px; height: 48px; border-radius: 50%; border: 0; cursor: pointer; background: var(--orange); color: #fff; font-size: 1.15rem; font-weight: 900; box-shadow: var(--shadow-lift); opacity: 0; pointer-events: none; transition: opacity .25s ease, transform .25s ease; transform: translateY(8px); }
+      #toTop.show { opacity: 1; pointer-events: auto; transform: none; }
+
+      @media (max-width: 980px) {
+        .prob-grid, .cat-grid { grid-template-columns: repeat(2, 1fr); }
+        nav.main { display: none; }
+      }
       @media (max-width: 860px) {
-        .hero-grid { grid-template-columns: 1fr; }
-        .grid, .cat-grid, .col-grid, .steps { grid-template-columns: repeat(2, 1fr); }
+        .hero-in { grid-template-columns: 1fr; padding: 40px 20px 38px; gap: 28px; }
+        .collage { max-width: 520px; }
+        .grid { grid-template-columns: repeat(2, 1fr); }
+        .col-grid, .steps, .trust-in { grid-template-columns: 1fr; }
+        .trust-in { gap: 10px; }
+        .toolbar { top: 60px; }
       }
       @media (max-width: 560px) {
-        .grid, .cat-grid, .col-grid, .steps { grid-template-columns: 1fr; }
-        nav.main a { padding: 8px 8px; font-size: .9rem; }
-        .hero { padding-top: 30px; }
+        .wrap { padding: 0 14px; }
+        .hero-in { padding-left: 14px; padding-right: 14px; }
+        .prob-grid { grid-template-columns: 1fr 1fr; }
+        .prob-card { min-height: 168px; }
+        .prob-card .txt b { font-size: .98rem; }
+        .prob-card .txt span { font-size: .8rem; }
+        .cat-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+        .grid { gap: 12px; }
+        .card-body { padding: 12px 13px 13px; }
+        .card h3 { font-size: .96rem; }
+        .card .why { display: none; }
+        .head-search { max-width: none; }
+        .brand .brand-txt { display: none; }
+        .hero-stats { gap: 18px; }
+      }
+      @media (max-width: 380px) {
+        .grid { grid-template-columns: 1fr; }
+        .card .why { display: block; }
       }
     </style>
   </head>
   <body>
     <header class="site">
       <div class="wrap site-in">
-        <a class="brand" href="#top">Smart Home <span>Picks</span></a>
+        <a class="brand" href="#top" aria-label="Smart Home Picks — back to top"><span class="mark" aria-hidden="true">S</span><span class="brand-txt">Smart Home <span>Picks</span></span></a>
+        <div class="head-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+          <input type="search" id="headSearch" placeholder="Search picks…" aria-label="Search products" />
+        </div>
         <nav class="main" aria-label="Main">
+          <a href="#problems">Problems</a>
           <a href="#categories">Categories</a>
           <a href="#shop">Shop</a>
           <a href="#collections">Collections</a>
-          <a href="#how">How to buy</a>
           <a href="#faq">FAQ</a>
         </nav>
       </div>
     </header>
 
     <main id="top">
-      <div class="wrap">
-        <div class="hero">
-          <div class="hero-grid">
-            <div>
-              <h1>Home fixes that <em>actually earn</em> their space.</h1>
-              <p class="lede">Every pick here solves one annoying, expensive, or messy problem in a US home — starting with the laundry-room trio from our Washer Hose episode. No filler, no gadget clutter: if it doesn't prevent damage or save you time every week, it doesn't make the list.</p>
-              <p><span class="disclosure">As an Amazon Associate I earn from qualifying purchases. <span data-direct-count>Nine</span> picks below link straight to their Amazon product pages with our affiliate links — at no extra cost to you; the other <span data-search-count>eleven</span> open Amazon search results with our affiliate tag attached.</span></p>
-              <div class="hero-cta">
-                <a class="btn btn-primary" href="#shop">Browse the picks</a>
-                <a class="btn btn-ghost" href="#collections">Shop by problem</a>
-              </div>
+      <div class="hero">
+        <div class="wrap hero-in">
+          <div>
+            <span class="eyebrow">From Stick Explains America</span>
+            <h1>A smarter home, <em>one fix</em> at a time.</h1>
+            <p class="lede">Every pick here solves one annoying, expensive, or messy problem in a US home — leaks, doorbells you can't hear, floors that never stay clean. No gadget clutter: if it doesn't prevent damage or save you time every week, it doesn't make the list.</p>
+            <form class="hero-search" id="heroSearchForm">
+              <input type="search" id="heroSearch" placeholder="What problem are you solving? Try “leak”…" aria-label="Search products" />
+              <button type="submit">Search</button>
+            </form>
+            <div class="quick">
+              <span>Popular:</span>
+              <button type="button" data-q-jump="camera">Cameras</button>
+              <button type="button" data-q-jump="leak">Leak sensors</button>
+              <button type="button" data-q-jump="robot vacuum">Robot vacuums</button>
+              <button type="button" data-q-jump="smart plug">Smart plugs</button>
             </div>
-            <article class="hero-card">
-              <img src="images/hoses.svg" fetchpriority="high" alt="Illustration of two coiled braided stainless steel washing machine hoses with red and blue markings" />
-              <div class="hero-card-body">
-                <span class="tag">Start here · From the Washer Hose episode</span>
-                <h2>The Leak-Proof Laundry Kit</h2>
-                <p>Old rubber washer hoses are one of the most common causes of home water damage. Braided steel hoses, a leak alarm, and an automatic shutoff valve — three layers of protection, one afternoon of work.</p>
-              </div>
-            </article>
+            <div class="hero-stats">
+              <div><b data-total-count>120</b><span>hand-picked problem solvers</span></div>
+              <div><b data-cat-count>13</b><span>categories to browse</span></div>
+              <div><b data-direct-count>109</b><span>direct Amazon product links</span></div>
+            </div>
+            <p class="disclosure"><b>As an Amazon Associate I earn from qualifying purchases.</b> <span data-direct-count>109</span> picks link straight to their Amazon product pages with our affiliate links — at no extra cost to you; the other <span data-search-count>11</span> open Amazon search results with our affiliate tag attached.</p>
+          </div>
+          <div class="collage" aria-hidden="true">
+            <figure><img src="images/ring-doorbell.svg" fetchpriority="high" alt="" /><figcaption>See who's at the door</figcaption></figure>
+            <figure><img src="images/amazon-echo-show-8-3rd-gen.svg" alt="" /><figcaption>Ask, play, watch</figcaption></figure>
+            <figure><img src="images/philips-hue-essential-a19-4pack.svg" alt="" /><figcaption>Light that follows your day</figcaption></figure>
+            <figure><img src="images/roborock-vacuum.svg" loading="lazy" alt="" /><figcaption>Floors that clean themselves</figcaption></figure>
           </div>
         </div>
+      </div>
 
-        <section id="categories">
+      <div class="trust">
+        <div class="wrap trust-in">
+          <div>
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-9.5-9C.9 8.9 2.6 5 6.2 5c2 0 3.4 1.1 4.3 2.4h3c.9-1.3 2.3-2.4 4.3-2.4 3.6 0 5.3 3.9 3.7 7C19 16.4 12 21 12 21Z" transform="scale(.92) translate(1 0)"/></svg></span>
+            <div><b>Picked, not scraped</b><span>Each pick solves a real problem we'd fix in our own home first.</span></div>
+          </div>
+          <div>
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M12 7v5l3 3"/></svg></span>
+            <div><b>Live prices on Amazon</b><span>We don't print prices that go stale — check the real one before you buy.</span></div>
+          </div>
+          <div>
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <div><b>Same price for you</b><span>Affiliate links never change what you pay — Amazon handles checkout &amp; returns.</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <section id="problems" class="reveal">
           <div class="sec-head">
+            <span class="kicker">Start with the headache</span>
+            <h2>Shop by problem</h2>
+            <p>Tap a problem — we'll show you the fixes.</p>
+          </div>
+          <div class="prob-grid">
+            <button type="button" class="prob-card" data-q-jump="leak">
+              <img src="images/goveelife-leak.svg" loading="lazy" alt="" />
+              <span class="shade"></span>
+              <span class="txt"><b>Stop leaks before they flood</b><span>Sensors &amp; shutoffs that catch water early</span><span class="go">See the fixes →</span></span>
+            </button>
+            <button type="button" class="prob-card" data-cat-jump="security">
+              <img src="images/ring-doorbell.svg" loading="lazy" alt="" />
+              <span class="shade"></span>
+              <span class="txt"><b>See who's at the door</b><span>Doorbells, cameras &amp; smart locks</span><span class="go">See the fixes →</span></span>
+            </button>
+            <button type="button" class="prob-card" data-cat-jump="cleaning">
+              <img src="images/roborock-vacuum.svg" loading="lazy" alt="" />
+              <span class="shade"></span>
+              <span class="txt"><b>Clean without lifting a finger</b><span>Robot vacuums &amp; scrubbers that do the rounds</span><span class="go">See the fixes →</span></span>
+            </button>
+            <button type="button" class="prob-card" data-cat-jump="lighting">
+              <img src="images/nanoleaf-shapes-black-hexagons-9pack.svg" loading="lazy" alt="" />
+              <span class="shade"></span>
+              <span class="txt"><b>Light your home smarter</b><span>Bulbs, strips &amp; switches that follow your day</span><span class="go">See the fixes →</span></span>
+            </button>
+          </div>
+        </section>
+
+        <section id="editors" class="reveal">
+          <div class="sec-head">
+            <span class="kicker">If you only look at a few</span>
+            <h2>Editor's picks</h2>
+            <p>The upgrades we'd put in first — swipe through.</p>
+          </div>
+          <div class="pick-row" id="pickRow"><div class="empty">Loading picks…</div></div>
+        </section>
+
+        <section id="categories" class="reveal">
+          <div class="sec-head">
+            <span class="kicker">Browse the shelves</span>
             <h2>Categories</h2>
             <p>Tap a category to filter the picks below.</p>
           </div>
@@ -275,11 +401,12 @@
 
         <section id="shop">
           <div class="sec-head">
+            <span class="kicker">The full list</span>
             <h2>All picks</h2>
             <p id="shopSub">Problem solvers, hand-picked.</p>
           </div>
           <div class="toolbar">
-            <input type="search" id="search" placeholder="Search picks — try “leak”, “shoe”, “mop”…" aria-label="Search products" />
+            <input type="search" id="search" placeholder="Search picks — try “leak”, “camera”, “mop”…" aria-label="Search products" />
             <select id="sort" aria-label="Sort products">
               <option value="featured">Sort: Featured</option>
               <option value="az">Sort: Name A–Z</option>
@@ -289,12 +416,13 @@
           <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
           <p class="count-line" id="countLine"></p>
           <div class="grid" id="grid"><div class="empty">Loading picks…</div></div>
-          <p style="text-align:center;margin-top:18px"><button type="button" class="btn btn-ghost" id="showMore" hidden>Show more picks</button></p>
-          <p class="grid-note">As an Amazon Associate I earn from qualifying purchases. Prices and stock change daily, so this page doesn't print them — <span data-direct-count>nine</span> picks link directly to their Amazon product pages, and the other <span data-search-count>eleven</span> open Amazon search results for that exact pick, where you can check the current price, ratings, and reviews before you buy.</p>
+          <p class="more-wrap"><button type="button" class="btn btn-ghost" id="showMore" hidden>Show more picks</button></p>
+          <p class="grid-note">As an Amazon Associate I earn from qualifying purchases. Prices and stock change daily, so this page doesn't print them — <span data-direct-count>109</span> picks link directly to their Amazon product pages, and the other <span data-search-count>11</span> open Amazon search results for that exact pick, where you can check the current price, ratings, and reviews before you buy.</p>
         </section>
 
-        <section id="collections">
+        <section id="collections" class="reveal">
           <div class="sec-head">
+            <span class="kicker">Bundles that work together</span>
             <h2>Collections by problem</h2>
             <p>Three bundles for the three headaches we hear about most.</p>
           </div>
@@ -326,20 +454,21 @@
           </div>
         </section>
 
-        <section id="how">
+        <section id="how" class="reveal">
           <div class="sec-head">
+            <span class="kicker">No surprises</span>
             <h2>How buying works</h2>
           </div>
           <div class="steps">
             <div class="step">
               <span class="num">1</span>
               <h3>Find your fix</h3>
-              <p>Browse by category or search for the problem — a leak, a cramped closet, a slippery shower corner.</p>
+              <p>Browse by problem or category, or search for the headache — a leak, a cramped closet, a slippery shower corner.</p>
             </div>
             <div class="step">
               <span class="num">2</span>
               <h3>Check it on Amazon</h3>
-              <p>The button takes you to Amazon for that pick — a direct product page for <span data-direct-count>nine</span> of the picks, search results for the rest. Compare the current price, star ratings, and recent reviews.</p>
+              <p>The button takes you to Amazon for that pick — a direct product page for <span data-direct-count>109</span> of the picks, search results for the rest. Compare the current price, star ratings, and recent reviews.</p>
             </div>
             <div class="step">
               <span class="num">3</span>
@@ -349,8 +478,9 @@
           </div>
         </section>
 
-        <section id="faq">
+        <section id="faq" class="reveal">
           <div class="sec-head">
+            <span class="kicker">Good questions</span>
             <h2>FAQ</h2>
           </div>
           <div class="faq">
@@ -360,7 +490,7 @@
             </details>
             <details>
               <summary>Does buying through this shop cost me more?</summary>
-              <p>No. All <span data-total-count>20</span> buttons on this page are Amazon affiliate links: as an Amazon Associate I earn from qualifying purchases made through them. <span data-direct-count>Nine</span> picks link straight to their Amazon product pages, and the other <span data-search-count>eleven</span> open Amazon search results with our affiliate tag attached. Either way, an affiliate link never changes the price you pay.</p>
+              <p>No. All <span data-total-count>120</span> buttons on this page are Amazon affiliate links: as an Amazon Associate I earn from qualifying purchases made through them. <span data-direct-count>109</span> picks link straight to their Amazon product pages, and the other <span data-search-count>11</span> open Amazon search results with our affiliate tag attached. Either way, an affiliate link never changes the price you pay.</p>
             </details>
             <details>
               <summary>Why start with washing machine hoses?</summary>
@@ -383,9 +513,11 @@
       <div class="wrap">
         <a class="brand" href="#top">Smart Home <span>Picks</span></a>
         <p>Hand-picked home problem solvers for US homes, from the maker of Stick Explains America.</p>
-        <p>As an Amazon Associate I earn from qualifying purchases. <span data-direct-count>Nine</span> picks link directly to Amazon product pages with our affiliate links (tracking ID stickexplains-20); the other <span data-search-count>eleven</span> buttons open Amazon search results for each pick, with the same affiliate tag attached. Amazon and the Amazon logo are trademarks of Amazon.com, Inc. Product images on this page are illustrations of each pick; check the Amazon listing for the exact item, current price, and availability.</p>
+        <p>As an Amazon Associate I earn from qualifying purchases. <span data-direct-count>109</span> picks link directly to Amazon product pages with our affiliate links (tracking ID stickexplains-20); the other <span data-search-count>11</span> buttons open Amazon search results for each pick, with the same affiliate tag attached. Amazon and the Amazon logo are trademarks of Amazon.com, Inc. Product images on this page are illustrations of each pick; check the Amazon listing for the exact item, current price, and availability.</p>
       </div>
     </footer>
+
+    <button type="button" id="toTop" aria-label="Back to top">↑</button>
 
     <script>
       // Scalable catalog: data/index.json is a lightweight search index
@@ -396,14 +528,22 @@
       var CATEGORIES=[], SEARCH=[], COLLECTIONS={}, COUNTS={total:0,direct:0,search:0};
       var shardCache={}, detailCache={};
       var PAGE=24;
+      var EDITOR_IDS=["ring-doorbell","roborock-vacuum","nest-thermostat","schlage-lock","echo-dot-5","goveelife-leak","philips-hue-essential-a19-4pack","wyze-cam-v4"];
+      var CAT_IMG={laundry:"images/hoses.svg",kitchen:"images/ninja-af101-air-fryer.svg",cleaning:"images/roborock-vacuum.svg",
+        storage:"images/vacuum-bags.svg",bathroom:"images/shower-caddy.svg",safety:"images/led-lights.svg",
+        smart:"images/kasa-plug.svg",lighting:"images/nanoleaf-shapes-black-hexagons-9pack.svg",security:"images/ring-doorbell.svg",
+        climate:"images/nest-thermostat.svg",entertainment:"images/amazon-echo-show-8-3rd-gen.svg",outdoor:"images/rachio-3-8zone.svg",
+        books:"images/emily-post.svg"};
       var params=new URLSearchParams(location.search);
       var state={cat:params.get("cat")||"all",query:params.get("q")||"",
                  sort:params.get("sort")||"featured",collection:null,shown:PAGE};
       var grid=document.getElementById("grid"),chipsEl=document.getElementById("chips"),
           catGrid=document.getElementById("catGrid"),countLine=document.getElementById("countLine"),
           searchEl=document.getElementById("search"),sortEl=document.getElementById("sort"),
-          moreBtn=document.getElementById("showMore");
+          moreBtn=document.getElementById("showMore"),pickRow=document.getElementById("pickRow"),
+          headSearch=document.getElementById("headSearch"),heroSearch=document.getElementById("heroSearch");
       searchEl.value=state.query; sortEl.value=state.sort;
+      headSearch.value=state.query; heroSearch.value=state.query;
       function esc(t){return String(t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
       function catName(id){for(var i=0;i<CATEGORIES.length;i++)if(CATEGORIES[i].id===id)return CATEGORIES[i].name;return id;}
       function catCount(id){for(var i=0;i<CATEGORIES.length;i++)if(CATEGORIES[i].id===id)return CATEGORIES[i].count||0;return 0;}
@@ -420,12 +560,27 @@
         document.querySelectorAll("[data-total-count]").forEach(function(e){e.textContent=COUNTS.total;});
         document.querySelectorAll("[data-direct-count]").forEach(function(e){e.textContent=COUNTS.direct;});
         document.querySelectorAll("[data-search-count]").forEach(function(e){e.textContent=COUNTS.search;});
+        document.querySelectorAll("[data-cat-count]").forEach(function(e){e.textContent=CATEGORIES.length;});
+      }
+      function cardHtml(p){
+        return '<article class="card">'+
+          '<div class="img-wrap"><img src="'+esc(p.img)+'" alt="Illustration of '+esc(p.name)+'" loading="lazy" decoding="async" />'+
+          (p.featured?'<span class="badge">Washer Hose episode pick</span>':"")+
+          '<span class="cat-pill">'+esc(catName(p.cat))+'</span></div>'+
+          '<div class="card-body"><h3>'+esc(p.name)+'</h3><p class="solve">'+esc(p.solve||"")+'</p><p class="why">'+esc(p.why||"")+'</p>'+
+          '<div class="buy"><a class="btn-amazon" href="'+esc(amazonUrl(p))+'" target="_blank" rel="'+(p.url?"noopener sponsored nofollow":"noopener")+'">View on Amazon <span aria-hidden="true">→</span></a>'+
+          (p.url?'<p class="aff-note">Affiliate link — as an Amazon Associate I earn from qualifying purchases.</p>':"")+'</div>'+
+          '</div></article>';
       }
       function renderCats(){
         catGrid.innerHTML=CATEGORIES.map(function(c){
+          var first=SEARCH.find(function(p){return p.cat===c.id;});
+          var img=CAT_IMG[c.id]||(first?first.img:"");
           return '<button type="button" class="cat-card'+(state.cat===c.id&&!state.collection?" active":"")+'" data-cat="'+esc(c.id)+'">'+
-          '<span class="cat-name">'+esc(c.name)+'</span>'+
-          '<span class="cat-count">'+esc(c.blurb)+' · '+catCount(c.id)+(catCount(c.id)===1?' pick':' picks')+'</span></button>';
+          '<span class="cat-img"><img src="'+esc(img)+'" alt="" loading="lazy" decoding="async" />'+
+          '<span class="cat-num">'+catCount(c.id)+(catCount(c.id)===1?' pick':' picks')+'</span></span>'+
+          '<span class="cat-body"><span class="cat-name">'+esc(c.name)+'</span>'+
+          '<span class="cat-count">'+esc(c.blurb)+'</span></span></button>';
         }).join("");
         catGrid.querySelectorAll("[data-cat]").forEach(function(b){b.addEventListener("click",function(){
           state.collection=null;state.shown=PAGE;
@@ -461,6 +616,18 @@
           .then(function(d){d.products.forEach(function(p){detailCache[p.id]=p;});});
         return shardCache[cat];
       }
+      function withDetails(entries){
+        var cats=[...new Set(entries.map(function(p){return p.cat;}))];
+        return Promise.all(cats.map(loadShard)).then(function(){
+          return entries.map(function(e){return Object.assign({},e,detailCache[e.id]||{});});
+        });
+      }
+      function renderEditors(){
+        var entries=EDITOR_IDS.map(function(id){return SEARCH.find(function(p){return p.id===id;});}).filter(Boolean);
+        if(!entries.length){pickRow.innerHTML="";return;}
+        withDetails(entries).then(function(list){pickRow.innerHTML=list.map(cardHtml).join("");})
+          .catch(function(){pickRow.innerHTML='<div class="empty">Editor picks could not load just now.</div>';});
+      }
       function renderGrid(){
         var list=visible(), page=list.slice(0,state.shown);
         countLine.textContent="Showing "+page.length+" of "+list.length+" picks"+
@@ -468,37 +635,54 @@
           (state.collection?" · collection view":"")+
           (state.query?" · matching “"+state.query+"”":"");
         moreBtn.hidden=list.length<=state.shown;
-        if(!list.length){grid.innerHTML='<div class="empty">No picks match that search yet. Try a shorter word — “leak”, “shoe”, “mop”.</div>';return;}
-        var cats=[...new Set(page.map(function(p){return p.cat;}))];
-        Promise.all(cats.map(loadShard)).then(function(){
-          grid.innerHTML=page.map(function(e){
-            var p=Object.assign({},e,detailCache[e.id]||{});
-            return '<article class="card">'+
-              '<div class="img-wrap"><img src="'+esc(p.img)+'" alt="Illustration of '+esc(p.name)+'" loading="lazy" decoding="async" />'+
-              (p.featured?'<span class="badge">Washer Hose episode pick</span>':"")+'</div>'+
-              '<div class="card-body"><span class="cat">'+esc(catName(p.cat))+'</span>'+
-              '<h3>'+esc(p.name)+'</h3><p class="solve">'+esc(p.solve||"")+'</p><p class="why">'+esc(p.why||"")+'</p>'+
-              '<div class="buy"><a class="btn-amazon" href="'+esc(amazonUrl(p))+'" target="_blank" rel="'+(p.url?"noopener sponsored nofollow":"noopener")+'">View on Amazon</a>'+
-              (p.url?'<p class="aff-note">Affiliate link — as an Amazon Associate I earn from qualifying purchases.</p>':"")+'</div>'+
-              '</div></article>';
-          }).join("");
-        }).catch(function(){grid.innerHTML='<div class="empty">The picks could not load just now. Please refresh the page.</div>';});
+        if(!list.length){grid.innerHTML='<div class="empty">No picks match that search yet. Try a shorter word — “leak”, “camera”, “mop”.</div>';return;}
+        withDetails(page).then(function(list2){grid.innerHTML=list2.map(cardHtml).join("");})
+          .catch(function(){grid.innerHTML='<div class="empty">The picks could not load just now. Please refresh the page.</div>';});
       }
       function render(){renderCats();renderChips();renderGrid();}
+      function setQuery(v,scroll){
+        state.query=v;state.shown=PAGE;state.collection=null;
+        [searchEl,headSearch,heroSearch].forEach(function(el){if(el.value!==v)el.value=v;});
+        syncUrl();render();
+        if(scroll)document.getElementById("shop").scrollIntoView({behavior:"smooth"});
+      }
       var debounce;
-      searchEl.addEventListener("input",function(){clearTimeout(debounce);var v=this.value.trim();
-        debounce=setTimeout(function(){state.query=v;state.shown=PAGE;syncUrl();renderGrid();},150);});
+      [searchEl,headSearch,heroSearch].forEach(function(el){
+        el.addEventListener("input",function(){clearTimeout(debounce);var v=this.value.trim();
+          debounce=setTimeout(function(){setQuery(v,false);},180);});
+      });
+      document.getElementById("heroSearchForm").addEventListener("submit",function(e){
+        e.preventDefault();setQuery(heroSearch.value.trim(),true);
+      });
       sortEl.addEventListener("change",function(){state.sort=this.value;state.shown=PAGE;syncUrl();renderGrid();});
       moreBtn.addEventListener("click",function(){state.shown+=PAGE;renderGrid();});
       document.querySelectorAll("[data-collect]").forEach(function(b){b.addEventListener("click",function(){
         state.collection=this.getAttribute("data-collect");state.cat="all";state.shown=PAGE;syncUrl();render();
         document.getElementById("shop").scrollIntoView({behavior:"smooth"});
       });});
+      document.querySelectorAll("[data-cat-jump]").forEach(function(b){b.addEventListener("click",function(){
+        state.collection=null;state.query="";state.shown=PAGE;
+        state.cat=this.getAttribute("data-cat-jump");
+        [searchEl,headSearch,heroSearch].forEach(function(el){el.value="";});
+        syncUrl();render();document.getElementById("shop").scrollIntoView({behavior:"smooth"});
+      });});
+      document.querySelectorAll("[data-q-jump]").forEach(function(b){b.addEventListener("click",function(){
+        state.cat="all";setQuery(this.getAttribute("data-q-jump"),true);
+      });});
+      var toTop=document.getElementById("toTop");
+      addEventListener("scroll",function(){toTop.classList.toggle("show",scrollY>900);},{passive:true});
+      toTop.addEventListener("click",function(){scrollTo({top:0,behavior:"smooth"});});
+      if("IntersectionObserver" in window){
+        var io=new IntersectionObserver(function(es){es.forEach(function(e){
+          if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.08});
+        document.querySelectorAll(".reveal").forEach(function(el){io.observe(el);});
+      }else{document.querySelectorAll(".reveal").forEach(function(el){el.classList.add("in");});}
       fetch("data/index.json").then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
         .then(function(d){CATEGORIES=d.categories;SEARCH=d.search;COLLECTIONS=d.collections;COUNTS=d.counts;
           if(state.cat!=="all"&&!CATEGORIES.some(function(c){return c.id===state.cat;}))state.cat="all";
-          fillCounts();render();})
-        .catch(function(){grid.innerHTML='<div class="empty">The picks could not load just now. Please refresh the page.</div>';});
+          fillCounts();render();renderEditors();})
+        .catch(function(){grid.innerHTML='<div class="empty">The picks could not load just now. Please refresh the page.</div>';
+          pickRow.innerHTML='<div class="empty">Editor picks could not load just now.</div>';});
     </script>
   </body>
 </html>
