@@ -119,6 +119,106 @@
    "q": "Mr Beams MB726 motion sensing night light 6 pack",
    "url": "https://www.amazon.com/dp/B00BCCNZ98?tag=stickexplains-20",
    "img": "images/mr-beams-mb726-motion-nightlights-6pack.svg"
+  },
+  {
+   "id": "nanoleaf-essentials-matter-a19-2pack",
+   "cat": "lighting",
+   "name": "Nanoleaf Essentials Smart LED Bulbs, Matter A19 Color, 2-Pack",
+   "solve": "Plain white bulbs that never match movie night, work calls, or winding down.",
+   "why": "Matter color bulbs from Nanoleaf without needing its wall panels first.",
+   "q": "Nanoleaf Essentials Matter A19 smart bulb 2 pack",
+   "url": "https://www.amazon.com/dp/B0FGK5D33V?tag=stickexplains-20",
+   "img": "images/nanoleaf-essentials-matter-a19-2pack.svg"
+  },
+  {
+   "id": "govee-curtain-lights-2-520",
+   "cat": "lighting",
+   "name": "Govee Curtain Lights 2, 520 LEDs, 4.9 x 6.6 ft (H70B3)",
+   "solve": "A blank window or wall becomes a light curtain that can show patterns and animations.",
+   "why": "The newer Curtain Lights 2 replaces the original H70B1, which search results show as unavailable.",
+   "q": "Govee Curtain Lights 2 520 LEDs H70B3",
+   "url": "https://www.amazon.com/dp/B0CZ79GVNX?tag=stickexplains-20",
+   "img": "images/govee-curtain-lights-2-520.svg"
+  },
+  {
+   "id": "philips-hue-play-light-bar-2pack-black",
+   "cat": "lighting",
+   "name": "Philips Hue Play Light Bar Base Kit, Black, 2-Pack",
+   "solve": "A TV or desk setup that looks flat after dark gets color wash light behind it.",
+   "why": "Two Hue bars that can stand, lie flat, or mount behind a screen.",
+   "q": "Philips Hue Play Light Bar 2 pack black",
+   "url": "https://www.amazon.com/dp/B07GXB3S7Z?tag=stickexplains-20",
+   "img": "images/philips-hue-play-light-bar-2pack-black.svg"
+  },
+  {
+   "id": "sengled-matter-a19-multicolor",
+   "cat": "lighting",
+   "name": "Sengled Matter LED Smart Light Bulb A19, Multicolor, 1-Pack",
+   "solve": "One lamp that needs color and schedules without committing to a whole new lighting system.",
+   "why": "A single Matter bulb is an easy first test before buying a multi-pack.",
+   "q": "Sengled Matter LED smart light bulb A19 multicolor",
+   "url": "https://www.amazon.com/dp/B0C6QY1DRW?tag=stickexplains-20",
+   "img": "images/sengled-matter-a19-multicolor.svg"
+  },
+  {
+   "id": "tapo-l930-5-light-strip",
+   "cat": "lighting",
+   "name": "TP-Link Tapo L930-5 Smart LED Light Strip, 16.4 ft",
+   "solve": "Shelves, desks, and TV backs that disappear into shadow get a clean line of light.",
+   "why": "RGBWIC strip with dedicated white light and 50 color zones, not just rainbow mode.",
+   "q": "Tapo L930-5 smart LED light strip 16.4ft",
+   "url": "https://www.amazon.com/dp/B0B2KZ9N5J?tag=stickexplains-20",
+   "img": "images/tapo-l930-5-light-strip.svg"
+  },
+  {
+   "id": "aqara-led-strip-t1",
+   "cat": "lighting",
+   "name": "Aqara LED Strip T1, 6.5 ft RGBIC",
+   "solve": "Accent lighting that should follow the rest of an Aqara/HomeKit setup instead of living in another app.",
+   "why": "Aqara's Zigbee strip brings gradient color into Aqara automations.",
+   "q": "Aqara LED Strip T1 6.5ft",
+   "url": "https://www.amazon.com/dp/B0GGW9QR5B?tag=stickexplains-20",
+   "img": "images/aqara-led-strip-t1.svg"
+  },
+  {
+   "id": "benq-screenbar-halo-2",
+   "cat": "lighting",
+   "name": "BenQ ScreenBar Halo 2 LED Monitor Light Bar",
+   "solve": "A desk lamp eating space and glaring on the screen while you work at night.",
+   "why": "Monitor-mounted front light plus rear backlight, controlled from a wireless dial.",
+   "q": "BenQ ScreenBar Halo 2 monitor light",
+   "url": "https://www.amazon.com/dp/B0DK59YKRS?tag=stickexplains-20",
+   "img": "images/benq-screenbar-halo-2.svg"
+  },
+  {
+   "id": "cree-connected-max-a19-color",
+   "cat": "lighting",
+   "name": "Cree Lighting Connected Max Smart LED Bulb A19, Tunable White + Color, 1-Pack",
+   "solve": "A normal socket that needs dimming, schedules, and color without a hub.",
+   "why": "Cree's hub-free Wi-Fi bulb is a familiar-brand alternative to the usual smart-bulb names.",
+   "q": "Cree Connected Max A19 tunable white color bulb",
+   "url": "https://www.amazon.com/dp/B0896T3XZ5?tag=stickexplains-20",
+   "img": "images/cree-connected-max-a19-color.svg"
+  },
+  {
+   "id": "wiz-connected-a19-color-4pack",
+   "cat": "lighting",
+   "name": "WiZ Connected Smart Light Bulbs, Full Color A19, 4-Pack",
+   "solve": "Four ordinary sockets that need color, sunrise/sunset routines, and app control in one go.",
+   "why": "WiZ (Signify) bulbs add motion-sensing tricks between bulbs without extra sensors.",
+   "q": "WiZ Connected A19 full color smart bulbs 4 pack",
+   "url": "https://www.amazon.com/dp/B0FYFXBX15?tag=stickexplains-20",
+   "img": "images/wiz-connected-a19-color-4pack.svg"
+  },
+  {
+   "id": "govee-glide-wall-lights-h6062-6pcs",
+   "cat": "lighting",
+   "name": "Govee Glide RGBIC LED Wall Lights H6062, 6 Pieces + 1 Corner",
+   "solve": "A gaming or streaming wall that looks bare on camera gets shaped, music-synced light.",
+   "why": "Modular bars form lines and corners instead of another plain strip.",
+   "q": "Govee Glide RGBIC wall lights H6062 6 pcs",
+   "url": "https://www.amazon.com/dp/B091L21GZK?tag=stickexplains-20",
+   "img": "images/govee-glide-wall-lights-h6062-6pcs.svg"
   }
  ]
 }

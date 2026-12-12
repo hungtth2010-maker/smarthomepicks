@@ -127,6 +127,106 @@
    "q": "everydrop by Whirlpool Ice and Water Refrigerator Filter 1 EDR1RXD1",
    "url": "https://www.amazon.com/dp/B00UXG4WR8?tag=stickexplains-20",
    "img": "images/everydrop-filter-1-edr1rxd1.svg"
+  },
+  {
+   "id": "ninja-foodi-dz550-10qt",
+   "cat": "kitchen",
+   "name": "Ninja Foodi 10-Quart DualZone Smart XL Air Fryer DZ550, Black",
+   "solve": "Cooking a main and a side at different settings so one finishes cold.",
+   "why": "Two independent baskets with Smart Finish and a built-in thermometer cook two foods to finish together.",
+   "q": "Ninja Foodi DZ550 10 quart DualZone air fryer",
+   "url": "https://www.amazon.com/dp/B0B15Q3HCQ?tag=stickexplains-20",
+   "img": "images/ninja-foodi-dz550-10qt.svg"
+  },
+  {
+   "id": "instant-vortex-plus-clearcook-6qt",
+   "cat": "kitchen",
+   "name": "Instant Pot Vortex Plus ClearCook 6-Quart Air Fryer, Black",
+   "solve": "Opening the air fryer repeatedly to check food and losing heat each time.",
+   "why": "The ClearCook window lets you watch food crisp without opening the basket.",
+   "q": "Instant Pot Vortex Plus ClearCook 6 quart air fryer",
+   "url": "https://www.amazon.com/dp/B096N3FTZP?tag=stickexplains-20",
+   "img": "images/instant-vortex-plus-clearcook-6qt.svg"
+  },
+  {
+   "id": "nespresso-vertuo-plus-breville-ink-black",
+   "cat": "kitchen",
+   "name": "Nespresso Vertuo Plus Coffee and Espresso Maker by Breville, Ink Black",
+   "solve": "Cafe-style coffee and espresso at home without grinding, tamping, or a full espresso setup.",
+   "why": "One-touch capsule brewing makes both coffee and espresso with automatic capsule recognition.",
+   "q": "Nespresso Vertuo Plus by Breville ink black",
+   "url": "https://www.amazon.com/dp/B07Y2Q7YXZ?tag=stickexplains-20",
+   "img": "images/nespresso-vertuo-plus-breville-ink-black.svg"
+  },
+  {
+   "id": "breville-bambino-bes450bss",
+   "cat": "kitchen",
+   "name": "Breville Bambino Espresso Machine BES450BSS, Brushed Stainless Steel",
+   "solve": "Real espresso and steamed milk in a small kitchen without a bulky machine.",
+   "why": "Compact ThermoJet heating and a manual steam wand give hands-on espresso in a narrow footprint.",
+   "q": "Breville Bambino BES450BSS espresso machine",
+   "url": "https://www.amazon.com/dp/B0B1JPPG2L?tag=stickexplains-20",
+   "img": "images/breville-bambino-bes450bss.svg"
+  },
+  {
+   "id": "instant-pot-duo-6qt",
+   "cat": "kitchen",
+   "name": "Instant Pot Duo 7-in-1 Electric Pressure Cooker 6 Quart, Stainless Steel",
+   "solve": "Weeknight meals that take too long on the stove or need several separate appliances.",
+   "why": "Pressure cooking, slow cooking, rice, saute, and yogurt functions live in one 6-quart pot.",
+   "q": "Instant Pot Duo 7-in-1 6 quart pressure cooker",
+   "url": "https://www.amazon.com/dp/B00FLYWNYQ?tag=stickexplains-20",
+   "img": "images/instant-pot-duo-6qt.svg"
+  },
+  {
+   "id": "meater-plus-honey",
+   "cat": "kitchen",
+   "name": "MEATER Plus Smart Wireless Meat Thermometer, Honey",
+   "solve": "Guessing doneness and hovering over the oven, grill, or smoker to check meat.",
+   "why": "The wire-free probe tracks internal and ambient temperature in the app while you do something else.",
+   "q": "MEATER Plus wireless meat thermometer honey",
+   "url": "https://www.amazon.com/dp/B07H8WTFHW?tag=stickexplains-20",
+   "img": "images/meater-plus-honey.svg"
+  },
+  {
+   "id": "pur-plus-vertical-faucet-fm2500v",
+   "cat": "kitchen",
+   "name": "PUR Plus Vertical Faucet-Mount Water Filtration System FM2500V, Grey",
+   "solve": "Chlorine taste and lead concerns in tap water without installing under-sink plumbing.",
+   "why": "It mounts on the faucet for filtered water on demand and switches back for unfiltered use.",
+   "q": "PUR Plus vertical faucet mount FM2500V",
+   "url": "https://www.amazon.com/dp/B07MLSVLZH?tag=stickexplains-20",
+   "img": "images/pur-plus-vertical-faucet-fm2500v.svg"
+  },
+  {
+   "id": "zojirushi-ns-zcc10",
+   "cat": "kitchen",
+   "name": "Zojirushi NS-ZCC10 Neuro Fuzzy Rice Cooker 5.5-Cup, Premium White",
+   "solve": "Rice that comes out uneven, scorched, or gummy in a basic cooker.",
+   "why": "Neuro Fuzzy logic adjusts cooking for different rice types and keeps it warm without drying out.",
+   "q": "Zojirushi NS-ZCC10 Neuro Fuzzy rice cooker",
+   "url": "https://www.amazon.com/dp/B00007J5U7?tag=stickexplains-20",
+   "img": "images/zojirushi-ns-zcc10.svg"
+  },
+  {
+   "id": "kitchenaid-artisan-ksm150ps-almond-cream",
+   "cat": "kitchen",
+   "name": "KitchenAid Artisan Series 5-Quart Tilt-Head Stand Mixer KSM150PS, Almond Cream",
+   "solve": "Kneading dough and whipping batter by hand for baking projects.",
+   "why": "The tilt-head stand mixer handles dough, batter, and whipping with interchangeable attachments.",
+   "q": "KitchenAid Artisan KSM150PS almond cream stand mixer",
+   "url": "https://www.amazon.com/dp/B00007G309?tag=stickexplains-20",
+   "img": "images/kitchenaid-artisan-ksm150ps-almond-cream.svg"
+  },
+  {
+   "id": "ninja-professional-plus-blender-bn701",
+   "cat": "kitchen",
+   "name": "Ninja Professional Plus Blender BN701, Dark Grey",
+   "solve": "Frozen drinks and smoothies that leave ice chunks in a weak blender.",
+   "why": "Auto-iQ presets and a large crushing pitcher blend frozen ingredients in timed cycles.",
+   "q": "Ninja Professional Plus blender BN701",
+   "url": "https://www.amazon.com/dp/B0855B5Z6F?tag=stickexplains-20",
+   "img": "images/ninja-professional-plus-blender-bn701.svg"
   }
  ]
 }

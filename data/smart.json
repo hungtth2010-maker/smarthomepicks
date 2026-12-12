@@ -188,6 +188,126 @@
    "q": "Philips Hue smart button wireless switch white",
    "url": "https://www.amazon.com/dp/B0FCZRXH8Z?tag=stickexplains-20",
    "img": "images/philips-hue-smart-button.svg"
+  },
+  {
+   "id": "aqara-hub-m3",
+   "cat": "smart",
+   "name": "Aqara Smart Home Hub M3, Matter Controller and Thread Border Router",
+   "solve": "Zigbee, Thread, and Matter devices that refuse to talk to each other in one home.",
+   "why": "One hub that bridges Aqara Zigbee gear to Matter and adds PoE and IR control.",
+   "q": "Aqara Hub M3 Matter controller",
+   "url": "https://www.amazon.com/dp/B0CWLHSKYC?tag=stickexplains-20",
+   "img": "images/aqara-hub-m3.svg"
+  },
+  {
+   "id": "aqara-presence-sensor-fp2",
+   "cat": "smart",
+   "name": "Aqara Presence Sensor FP2, mmWave Radar Presence Sensor",
+   "solve": "Lights and automations that turn off while someone is still sitting quietly in the room.",
+   "why": "Zone-based presence detection goes well beyond a basic motion sensor.",
+   "q": "Aqara Presence Sensor FP2",
+   "url": "https://www.amazon.com/dp/B0BXWZMQJ3?tag=stickexplains-20",
+   "img": "images/aqara-presence-sensor-fp2.svg"
+  },
+  {
+   "id": "eve-energy-matter-2pack",
+   "cat": "smart",
+   "name": "Eve Energy (Matter) Smart Plug and Power Meter, 2-Pack",
+   "solve": "Appliances you want to schedule and measure without handing data to another cloud account.",
+   "why": "Matter-over-Thread plugs with energy metering and a privacy-first design.",
+   "q": "Eve Energy Matter smart plug 2 pack",
+   "url": "https://www.amazon.com/dp/B0C1CL2MV3?tag=stickexplains-20",
+   "img": "images/eve-energy-matter-2pack.svg"
+  },
+  {
+   "id": "switchbot-curtain-3-rod",
+   "cat": "smart",
+   "name": "SwitchBot Curtain 3 Automatic Curtain Opener, Rod Type",
+   "solve": "Curtains you open and close by hand every morning and night.",
+   "why": "Clamps onto the existing rod, so the curtains you already own become scheduled.",
+   "q": "SwitchBot Curtain 3 rod automatic opener",
+   "url": "https://www.amazon.com/dp/B0C6XVXPCC?tag=stickexplains-20",
+   "img": "images/switchbot-curtain-3-rod.svg"
+  },
+  {
+   "id": "kasa-smart-switch-hs200",
+   "cat": "smart",
+   "name": "Kasa Smart Light Switch HS200, Single Pole, Neutral Wire Required",
+   "solve": "A wall switch that should run on a schedule even when the bulb itself is not smart.",
+   "why": "The classic hub-free Kasa switch for plain on/off circuits.",
+   "q": "Kasa HS200 smart light switch",
+   "url": "https://www.amazon.com/dp/B01EZV35QU?tag=stickexplains-20",
+   "img": "images/kasa-smart-switch-hs200.svg"
+  },
+  {
+   "id": "lutron-caseta-switch-pd-6ans-wh",
+   "cat": "smart",
+   "name": "Lutron Caseta Original Smart Light Switch PD-6ANS-WH, White",
+   "solve": "Fans and non-dimmable lights that a smart dimmer cannot safely control.",
+   "why": "Caseta's on/off switch handles loads dimmers should not touch.",
+   "q": "Lutron Caseta PD-6ANS-WH smart switch",
+   "url": "https://www.amazon.com/dp/B017LRCG38?tag=stickexplains-20",
+   "img": "images/lutron-caseta-switch-pd-6ans-wh.svg"
+  },
+  {
+   "id": "hubitat-elevation-c8-pro",
+   "cat": "smart",
+   "name": "Hubitat Elevation C-8 Pro Smart Home Hub",
+   "solve": "Automations that stop working every time the internet or a cloud service hiccups.",
+   "why": "Local-first hub for Zigbee, Z-Wave, and Matter power users.",
+   "q": "Hubitat Elevation C-8 Pro hub",
+   "url": "https://www.amazon.com/dp/B0CR4G1G8M?tag=stickexplains-20",
+   "img": "images/hubitat-elevation-c8-pro.svg"
+  },
+  {
+   "id": "aqara-roller-shade-driver-e1",
+   "cat": "smart",
+   "name": "Aqara Roller Shade Driver E1, Smart Blind Motor",
+   "solve": "Roller shades with a bead chain that you pull up and down twice a day.",
+   "why": "Motorizes the shade you already have instead of replacing the whole blind.",
+   "q": "Aqara Roller Shade Driver E1",
+   "url": "https://www.amazon.com/dp/B097YFL7RS?tag=stickexplains-20",
+   "img": "images/aqara-roller-shade-driver-e1.svg"
+  },
+  {
+   "id": "shelly-plus-1pm",
+   "cat": "smart",
+   "name": "Shelly Plus 1PM Wi-Fi Smart Relay Switch with Power Metering",
+   "solve": "A dumb switch or appliance circuit you want to automate and measure from inside the box.",
+   "why": "Tiny in-wall relay with power metering for DIY smart-home builds.",
+   "q": "Shelly Plus 1PM relay switch",
+   "url": "https://www.amazon.com/dp/B0965J4HT5?tag=stickexplains-20",
+   "img": "images/shelly-plus-1pm.svg"
+  },
+  {
+   "id": "thirdreality-zigbee-motion-sensor-2pack",
+   "cat": "smart",
+   "name": "THIRDREALITY Zigbee Motion Sensor, 2-Pack",
+   "solve": "Hallways and closets where lights should react to movement without a camera watching.",
+   "why": "Pet-friendly Zigbee motion sensing for Home Assistant, SmartThings, and Hubitat setups.",
+   "q": "THIRDREALITY Zigbee motion sensor 2 pack",
+   "url": "https://www.amazon.com/dp/B09MVKWBFF?tag=stickexplains-20",
+   "img": "images/thirdreality-zigbee-motion-sensor-2pack.svg"
+  },
+  {
+   "id": "petlibro-granary-camera-feeder",
+   "cat": "smart",
+   "name": "PETLIBRO Granary Automatic Cat Feeder with Camera, 5L",
+   "solve": "Feeds on schedule and lets you watch the bowl from your phone.",
+   "why": "Camera version of the Granary feeder with night vision and two-way audio.",
+   "q": "PETLIBRO Granary automatic cat feeder camera 5L",
+   "url": "https://www.amazon.com/dp/B0B5ZGGWBQ?tag=stickexplains-20",
+   "img": "images/petlibro-granary-camera-feeder.svg"
+  },
+  {
+   "id": "surefeed-microchip-feeder-connect",
+   "cat": "smart",
+   "name": "SureFeed Microchip Pet Feeder Connect (Hub Sold Separately)",
+   "solve": "Opens only for the pet whose microchip it recognizes, stopping other pets from stealing prescription or portioned food.",
+   "why": "App-connected feeding records help multi-pet homes track who ate, unlike the timed PETLIBRO feeder already listed.",
+   "q": "SureFeed Microchip Pet Feeder Connect hub sold separately",
+   "url": "https://www.amazon.com/dp/B07RHZHHGN?tag=stickexplains-20",
+   "img": "images/surefeed-microchip-feeder-connect.svg"
   }
  ]
 }

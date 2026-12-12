@@ -31,6 +31,26 @@
    "why": "The third layer of the kit, and the one that saves the floor. Fits between the wall valves and the hoses; the washer plugs into the unit.",
    "q": "washing machine automatic water shutoff valve leak sensor",
    "img": "images/shutoff-valve.svg"
+  },
+  {
+   "id": "comfee-portable-washer-16-gray",
+   "cat": "laundry",
+   "name": "COMFEE 1.6 Cu. Ft. Portable Washing Machine, Magnetic Gray (CLV16N2AMG)",
+   "solve": "No laundry hookups in a small apartment, RV or rental.",
+   "why": "Fully automatic compact washer on wheels with six programs and a drain pump.",
+   "q": "COMFEE 1.6 cu ft portable washing machine CLV16N2AMG gray",
+   "url": "https://www.amazon.com/dp/B089YSKJY6?tag=stickexplains-20",
+   "img": "images/comfee-portable-washer-16-gray.svg"
+  },
+  {
+   "id": "panda-compact-dryer-pan760sf-001",
+   "cat": "laundry",
+   "name": "Panda Compact Portable Dryer 3.5 Cu. Ft. (PAN760SF-001)",
+   "solve": "Washed clothes with nowhere to tumble-dry them in a small home.",
+   "why": "110V compact dryer with stainless tub and multiple drying modes.",
+   "q": "Panda PAN760SF-001 compact portable dryer 3.5 cu ft",
+   "url": "https://www.amazon.com/dp/B0F19HXZXH?tag=stickexplains-20",
+   "img": "images/panda-compact-dryer-pan760sf-001.svg"
   }
  ]
 }

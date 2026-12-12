@@ -199,6 +199,125 @@
    "q": "Cielo Breez Max black AC controller",
    "url": "https://www.amazon.com/dp/B0C7VN8829?tag=stickexplains-20",
    "img": "images/cielo-breez-max.svg"
+  },
+  {
+   "id": "nest-learning-thermostat-4th-obsidian",
+   "cat": "climate",
+   "name": "Google Nest Learning Thermostat (4th Gen) with Nest Temperature Sensor, Polished Obsidian",
+   "solve": "A thermostat schedule that never matches how the house is actually used.",
+   "why": "It learns routines, senses another room, and works with Alexa and Google Home.",
+   "q": "Google Nest Learning Thermostat 4th gen Polished Obsidian",
+   "url": "https://www.amazon.com/dp/B0D5BBYRJM?tag=stickexplains-20",
+   "img": "images/nest-learning-thermostat-4th-obsidian.svg"
+  },
+  {
+   "id": "ecobee-enhanced",
+   "cat": "climate",
+   "name": "ecobee Smart Thermostat Enhanced (EB-STATE6L-01)",
+   "solve": "Heating and cooling an empty house on a fixed schedule.",
+   "why": "Occupancy-aware eco+ adjustments with Siri, Alexa and Google Assistant support.",
+   "q": "ecobee Smart Thermostat Enhanced EB-STATE6L-01",
+   "url": "https://www.amazon.com/dp/B09XXTQPXC?tag=stickexplains-20",
+   "img": "images/ecobee-enhanced.svg"
+  },
+  {
+   "id": "levoit-vital-200s-p-white",
+   "cat": "climate",
+   "name": "LEVOIT Vital 200S-P Smart Air Purifier, White (LAP-V201S-WUS)",
+   "solve": "Pet hair, dander and dust collecting in a large bedroom or living room.",
+   "why": "Washable pre-filter, air-quality monitor and app-controlled HEPA filtration.",
+   "q": "LEVOIT Vital 200S-P white LAP-V201S-WUS",
+   "url": "https://www.amazon.com/dp/B0BGPF71Q6?tag=stickexplains-20",
+   "img": "images/levoit-vital-200s-p-white.svg"
+  },
+  {
+   "id": "blueair-blue-pure-211i-max",
+   "cat": "climate",
+   "name": "Blueair Blue Pure 211i Max Smart Air Purifier",
+   "solve": "Stale, dusty air in a large open-plan room.",
+   "why": "HEPASilent filtration with app control and an air-quality indicator.",
+   "q": "Blueair Blue Pure 211i Max smart air purifier",
+   "url": "https://www.amazon.com/dp/B0BN2MGV5H?tag=stickexplains-20",
+   "img": "images/blueair-blue-pure-211i-max.svg"
+  },
+  {
+   "id": "levoit-dual-200s-white",
+   "cat": "climate",
+   "name": "LEVOIT Dual 200S Smart Top-Fill Humidifier 3L, White",
+   "solve": "Dry bedroom air and a humidifier that is awkward to refill.",
+   "why": "Top-fill 3L tank with humidity sensor, app and voice control.",
+   "q": "LEVOIT Dual 200S smart humidifier white 3L",
+   "url": "https://www.amazon.com/dp/B09KT9ZK7Q?tag=stickexplains-20",
+   "img": "images/levoit-dual-200s-white.svg"
+  },
+  {
+   "id": "midea-cube-50-pint-pump",
+   "cat": "climate",
+   "name": "Midea Cube 50-Pint Smart Dehumidifier with Pump (MAD50PS1QWT)",
+   "solve": "A damp basement and a bucket that needs emptying too often.",
+   "why": "Cube design extends for a larger tank, with pump drainage and smart control.",
+   "q": "Midea Cube 50 pint dehumidifier pump MAD50PS1QWT",
+   "url": "https://www.amazon.com/dp/B091BYVD2W?tag=stickexplains-20",
+   "img": "images/midea-cube-50-pint-pump.svg"
+  },
+  {
+   "id": "ge-50-pint-dehumidifier-pump-adhe50pwf",
+   "cat": "climate",
+   "name": "GE 50-Pint Portable Dehumidifier with Built-in Pump and Smart Dry (ADHE50PWF)",
+   "solve": "Basement moisture where a gravity drain is not within reach.",
+   "why": "Built-in pump, Smart Dry humidity control and continuous-drain option.",
+   "q": "GE ADHE50PWF 50 pint dehumidifier pump",
+   "url": "https://www.amazon.com/dp/B0FNQJ2LJS?tag=stickexplains-20",
+   "img": "images/ge-50-pint-dehumidifier-pump-adhe50pwf.svg"
+  },
+  {
+   "id": "goveelife-tower-fan-42-h7105-black",
+   "cat": "climate",
+   "name": "GoveeLife 42-Inch Smart Tower Fan 2 Max, Black (H7105)",
+   "solve": "A hot room where a fixed fan only cools one spot.",
+   "why": "Wide oscillation, many speed settings, and app plus voice control.",
+   "q": "GoveeLife 42 inch Smart Tower Fan 2 Max H7105 black",
+   "url": "https://www.amazon.com/dp/B0CS67BDKM?tag=stickexplains-20",
+   "img": "images/goveelife-tower-fan-42-h7105-black.svg"
+  },
+  {
+   "id": "dreo-solaris-slim-h3-gold",
+   "cat": "climate",
+   "name": "DREO Solaris Slim H3 Space Heater, Gold (DR-HSH003)",
+   "solve": "One cold bedroom or office that the central heating never quite reaches.",
+   "why": "Slim oscillating ceramic heater with thermostat, ECO mode, timer and remote.",
+   "q": "DREO Solaris Slim H3 DR-HSH003 gold",
+   "url": "https://www.amazon.com/dp/B095PP1GZR?tag=stickexplains-20",
+   "img": "images/dreo-solaris-slim-h3-gold.svg"
+  },
+  {
+   "id": "dreo-smart-wall-heater-wh719s",
+   "cat": "climate",
+   "name": "DREO Smart Wall Heater WH719S (DR-HSH009S)",
+   "solve": "A cold bathroom or bedroom with no floor space for a heater.",
+   "why": "Wall-mounted smart heater with vertical oscillation, thermostat, remote and Alexa control.",
+   "q": "DREO Smart Wall Heater WH719S DR-HSH009S",
+   "url": "https://www.amazon.com/dp/B0CBBR4TLX?tag=stickexplains-20",
+   "img": "images/dreo-smart-wall-heater-wh719s.svg"
+  },
+  {
+   "id": "airthings-wave-plus-2930",
+   "cat": "climate",
+   "name": "Airthings Wave Plus 2930 Radon and Air Quality Monitor",
+   "solve": "Invisible radon and CO2 buildup with no display on the wall.",
+   "why": "Battery monitor for radon, CO2, VOCs, humidity, temperature and pressure via app.",
+   "q": "Airthings Wave Plus 2930 radon monitor",
+   "url": "https://www.amazon.com/dp/B07JB8QWH6?tag=stickexplains-20",
+   "img": "images/airthings-wave-plus-2930.svg"
+  },
+  {
+   "id": "phyn-plus-2nd-gen",
+   "cat": "climate",
+   "name": "Phyn Plus Smart Water Assistant and Shutoff (2nd Gen)",
+   "solve": "A hidden plumbing leak that keeps running until someone gets home.",
+   "why": "Pressure-wave monitoring with leak alerts and automatic main-line shutoff.",
+   "q": "Phyn Plus 2nd Gen smart water assistant shutoff",
+   "img": "images/phyn-plus-2nd-gen.svg"
   }
  ]
 }

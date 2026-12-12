@@ -117,6 +117,106 @@
    "q": "iRobot Braava jet m6 robot mop white",
    "url": "https://www.amazon.com/dp/B07QNM91NQ?tag=stickexplains-20",
    "img": "images/irobot-braava-jet-m6-white.svg"
+  },
+  {
+   "id": "roborock-q10-s5-plus-white",
+   "cat": "cleaning",
+   "name": "Roborock Q10 S5+ Robot Vacuum and Mop, White",
+   "solve": "Daily vacuuming and mopping plus constant dustbin emptying in pet-hair homes.",
+   "why": "Self-emptying dock, sonic mopping with auto mop lift, and obstacle avoidance handle floors hands-off.",
+   "q": "Roborock Q10 S5+ robot vacuum mop white",
+   "url": "https://www.amazon.com/dp/B0DWXF15GF?tag=stickexplains-20",
+   "img": "images/roborock-q10-s5-plus-white.svg"
+  },
+  {
+   "id": "irobot-roomba-combo-j5-plus",
+   "cat": "cleaning",
+   "name": "iRobot Roomba Combo j5+ Self-Emptying Robot Vacuum and Mop",
+   "solve": "Vacuuming and mopping around cords, shoes, and pet waste without daily bin emptying.",
+   "why": "Obstacle avoidance, smart mapping by room, and a self-emptying base reduce daily floor chores.",
+   "q": "iRobot Roomba Combo j5+ self-emptying robot vacuum mop",
+   "url": "https://www.amazon.com/dp/B0C4151YK5?tag=stickexplains-20",
+   "img": "images/irobot-roomba-combo-j5-plus.svg"
+  },
+  {
+   "id": "dyson-v15-detect",
+   "cat": "cleaning",
+   "name": "Dyson V15 Detect Cordless Vacuum Cleaner, Multicolor",
+   "solve": "Invisible dust on hard floors and hair tangling in a regular vacuum head.",
+   "why": "Laser slim-fluffy head reveals dust while the particle-count display shows what was picked up.",
+   "q": "Dyson V15 Detect cordless vacuum",
+   "url": "https://www.amazon.com/dp/B0979R48CX?tag=stickexplains-20",
+   "img": "images/dyson-v15-detect.svg"
+  },
+  {
+   "id": "shark-stratos-iz862h",
+   "cat": "cleaning",
+   "name": "Shark Stratos Cordless Vacuum IZ862H, Ash Purple",
+   "solve": "Cordless cleaning that misses dirt level changes and leaves vacuum odor behind.",
+   "why": "Clean Sense IQ adjusts suction automatically and the MultiFlex wand reaches under furniture.",
+   "q": "Shark Stratos cordless vacuum IZ862H",
+   "url": "https://www.amazon.com/dp/B0B5JMNGNQ?tag=stickexplains-20",
+   "img": "images/shark-stratos-iz862h.svg"
+  },
+  {
+   "id": "tineco-floor-one-s5",
+   "cat": "cleaning",
+   "name": "Tineco Floor One S5 Smart Cordless Wet Dry Vacuum and Mop, Blue",
+   "solve": "Sticky hard-floor messes and pet hair that need vacuuming and mopping in separate passes.",
+   "why": "It vacuums and washes in one cordless pass with a digital display and self-cleaning cycle.",
+   "q": "Tineco Floor One S5 wet dry vacuum mop",
+   "url": "https://www.amazon.com/dp/B09P2RKRWX?tag=stickexplains-20",
+   "img": "images/tineco-floor-one-s5.svg"
+  },
+  {
+   "id": "bissell-crosswave-pet-pro-2306a",
+   "cat": "cleaning",
+   "name": "BISSELL CrossWave Pet Pro Wet Dry Vacuum 2306A, Purple",
+   "solve": "Pet messes on hard floors and area rugs that a dry vacuum only spreads around.",
+   "why": "It vacuums and washes at the same time with a tangle-free brush roll made for pet hair.",
+   "q": "BISSELL CrossWave Pet Pro 2306A",
+   "url": "https://www.amazon.com/dp/B079WCPPQD?tag=stickexplains-20",
+   "img": "images/bissell-crosswave-pet-pro-2306a.svg"
+  },
+  {
+   "id": "bissell-powerfresh-deluxe-1806",
+   "cat": "cleaning",
+   "name": "BISSELL PowerFresh Deluxe Steam Mop 1806",
+   "solve": "Stuck-on grime on sealed tile and hardwood without chemical cleaners.",
+   "why": "Steam plus a built-in SpotBoost brush tackles stubborn spots on sealed hard floors.",
+   "q": "BISSELL PowerFresh Deluxe steam mop 1806",
+   "url": "https://www.amazon.com/dp/B01G7CE334?tag=stickexplains-20",
+   "img": "images/bissell-powerfresh-deluxe-1806.svg"
+  },
+  {
+   "id": "shark-steam-scrub-s7001",
+   "cat": "cleaning",
+   "name": "Shark Steam and Scrub S7001 Hard Floor Steam Mop, Gold",
+   "solve": "Hard floors that need scrubbing and sanitizing, not just a light steam pass.",
+   "why": "Rotating Dirt Grip pads scrub while steam sanitizes, with three steam modes and headlights.",
+   "q": "Shark Steam and Scrub S7001 steam mop",
+   "url": "https://www.amazon.com/dp/B08QZTSHFX?tag=stickexplains-20",
+   "img": "images/shark-steam-scrub-s7001.svg"
+  },
+  {
+   "id": "simplehuman-58l-dual-sensor-can",
+   "cat": "cleaning",
+   "name": "simplehuman 58L Dual Compartment Sensor Can with Voice and Motion, Brushed Stainless Steel",
+   "solve": "Sorting trash and recycling while touching a dirty lid with full hands.",
+   "why": "Voice and motion sensing opens the dual-compartment lid hands-free for trash and recycling in one can.",
+   "q": "simplehuman 58L dual compartment sensor can",
+   "url": "https://www.amazon.com/dp/B076CBLGGL?tag=stickexplains-20",
+   "img": "images/simplehuman-58l-dual-sensor-can.svg"
+  },
+  {
+   "id": "bissell-little-green-pet-deluxe-3353",
+   "cat": "cleaning",
+   "name": "BISSELL Little Green Pet Deluxe Portable Carpet Cleaner 3353, Gray/Blue",
+   "solve": "Pet stains on carpet, upholstery, and car seats that a full-size cleaner cannot reach.",
+   "why": "Portable spray-and-suction spot cleaning with pet tools handles small messes where they happen.",
+   "q": "BISSELL Little Green Pet Deluxe 3353 portable carpet cleaner",
+   "url": "https://www.amazon.com/dp/B09XFGWM2B?tag=stickexplains-20",
+   "img": "images/bissell-little-green-pet-deluxe-3353.svg"
   }
  ]
 }

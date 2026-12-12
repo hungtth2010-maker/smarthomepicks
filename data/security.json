@@ -209,6 +209,206 @@
    "q": "Ring Floodlight Cam Wired Plus outdoor camera White",
    "url": "https://www.amazon.com/dp/B08F6GPQQ7?tag=stickexplains-20",
    "img": "images/ring-floodlight-cam-wired-plus.svg"
+  },
+  {
+   "id": "ring-alarm-8-piece-2nd-gen",
+   "cat": "security",
+   "name": "Ring Alarm 8-Piece Kit (2nd Gen)",
+   "solve": "Doors, windows, and rooms go unwatched when you are away from home.",
+   "why": "Base station, keypad, four contact sensors, motion detector, and range extender cover a small home in one DIY kit.",
+   "q": "Ring Alarm 8-piece kit 2nd gen",
+   "url": "https://www.amazon.com/dp/B07ZPMCW64?tag=stickexplains-20",
+   "img": "images/ring-alarm-8-piece-2nd-gen.svg"
+  },
+  {
+   "id": "ring-spotlight-cam-plus-battery-white",
+   "cat": "security",
+   "name": "Ring Spotlight Cam Plus Battery (White)",
+   "solve": "A dark side yard or driveway hides whoever is moving around out there.",
+   "why": "Battery power, spotlights, color night vision, two-way talk, and a siren watch a spot with no wiring.",
+   "q": "Ring Spotlight Cam Plus battery white",
+   "url": "https://www.amazon.com/dp/B09JZ5BG26?tag=stickexplains-20",
+   "img": "images/ring-spotlight-cam-plus-battery-white.svg"
+  },
+  {
+   "id": "wyze-cam-pan-v3",
+   "cat": "security",
+   "name": "Wyze Cam Pan v3 Indoor/Outdoor Pan/Tilt Camera (White, 1-Pack)",
+   "solve": "A fixed camera misses the pet or child once they move out of frame.",
+   "why": "360-degree pan, tilt, motion tracking, and color night vision follow the action indoors or under cover outdoors.",
+   "q": "Wyze Cam Pan v3 white 1 pack",
+   "url": "https://www.amazon.com/dp/B0B9TWY11Q?tag=stickexplains-20",
+   "img": "images/wyze-cam-pan-v3.svg"
+  },
+  {
+   "id": "wyze-video-doorbell-v2-wired",
+   "cat": "security",
+   "name": "Wyze Video Doorbell v2 Wired 2K (Black)",
+   "solve": "You cannot see packages left at your feet or who rang while you were out.",
+   "why": "2K head-to-toe view, color night vision, two-way audio, and microSD local recording in a wired doorbell.",
+   "q": "Wyze Video Doorbell v2 wired 2K black",
+   "url": "https://www.amazon.com/dp/B0C896D28H?tag=stickexplains-20",
+   "img": "images/wyze-video-doorbell-v2-wired.svg"
+  },
+  {
+   "id": "eufy-floodlight-cam-e340-wired",
+   "cat": "security",
+   "name": "eufy Floodlight Camera E340 Wired Dual-Lens",
+   "solve": "One fixed floodlight camera cannot follow someone crossing the whole yard.",
+   "why": "Dual lenses with pan/tilt tracking, bright floodlights, and 24/7 wired recording cover a wide area.",
+   "q": "eufy Floodlight Camera E340 wired dual lens",
+   "url": "https://www.amazon.com/dp/B0CD9QKSDD?tag=stickexplains-20",
+   "img": "images/eufy-floodlight-cam-e340-wired.svg"
+  },
+  {
+   "id": "arlo-essential-indoor-2k-2nd-gen",
+   "cat": "security",
+   "name": "Arlo Essential Indoor Camera 2K (2nd Gen, White, 1 Cam)",
+   "solve": "An indoor camera watching the nursery or living room should not watch you when you are home.",
+   "why": "2K wired video with an automated privacy shield, two-way audio, and motion alerts for one room.",
+   "q": "Arlo Essential Indoor Camera 2K 2nd gen white",
+   "url": "https://www.amazon.com/dp/B0C67QCTFV?tag=stickexplains-20",
+   "img": "images/arlo-essential-indoor-2k-2nd-gen.svg"
+  },
+  {
+   "id": "google-nest-cam-battery",
+   "cat": "security",
+   "name": "Google Nest Cam (Outdoor or Indoor, Battery, 1-Pack)",
+   "solve": "Places with no outlet nearby never get a camera at all.",
+   "why": "Wire-free, weather-resistant, and magnetic-mounted, with person/animal/vehicle alerts in Google Home.",
+   "q": "Google Nest Cam battery outdoor indoor GA01317",
+   "url": "https://www.amazon.com/dp/B09FCMSJZG?tag=stickexplains-20",
+   "img": "images/google-nest-cam-battery.svg"
+  },
+  {
+   "id": "reolink-rlc-810a-poe",
+   "cat": "security",
+   "name": "Reolink RLC-810A 4K PoE Security Camera",
+   "solve": "Battery cameras miss events between wake-ups and need constant recharging.",
+   "why": "One Ethernet cable carries power and 4K video for always-on recording with person/vehicle/pet detection.",
+   "q": "Reolink RLC-810A 4K PoE camera",
+   "url": "https://www.amazon.com/dp/B07K74GWX5?tag=stickexplains-20",
+   "img": "images/reolink-rlc-810a-poe.svg"
+  },
+  {
+   "id": "tapo-c425-kit-solar",
+   "cat": "security",
+   "name": "TP-Link Tapo C425 KIT Solar 2K Outdoor Camera",
+   "solve": "An outdoor camera in a sunny spot still dies if nobody recharges it.",
+   "why": "The included solar panel keeps the 2K wire-free camera charged, with person/vehicle/pet detection and local storage options.",
+   "q": "TP-Link Tapo C425 KIT solar camera",
+   "url": "https://www.amazon.com/dp/B0D7F85HL5?tag=stickexplains-20",
+   "img": "images/tapo-c425-kit-solar.svg"
+  },
+  {
+   "id": "aqara-smart-lock-u100-gray",
+   "cat": "security",
+   "name": "Aqara Smart Lock U100 Fingerprint Deadbolt (Gray)",
+   "solve": "Keys and codes are slow with full hands and easy to share too widely.",
+   "why": "Fingerprint, touchscreen keypad, Apple Home Key, and a backup key cover the whole household.",
+   "q": "Aqara Smart Lock U100 gray fingerprint",
+   "url": "https://www.amazon.com/dp/B0BZSD2L1W?tag=stickexplains-20",
+   "img": "images/aqara-smart-lock-u100-gray.svg"
+  },
+  {
+   "id": "schlage-encode-plus-matte-black",
+   "cat": "security",
+   "name": "Schlage Encode Plus Smart Wi-Fi Deadbolt (Matte Black)",
+   "solve": "Fumbling for keys or codes at the front door slows every arrival home.",
+   "why": "Tap-to-unlock with Apple devices plus built-in Wi-Fi, touchscreen codes, and app control - no hub needed.",
+   "q": "Schlage Encode Plus matte black smart lock",
+   "url": "https://www.amazon.com/dp/B09RS6C1SJ?tag=stickexplains-20",
+   "img": "images/schlage-encode-plus-matte-black.svg"
+  },
+  {
+   "id": "eufy-smart-lock-s230",
+   "cat": "security",
+   "name": "eufy Smart Lock S230 Fingerprint Wi-Fi Deadbolt",
+   "solve": "A smart lock that needs a separate bridge adds cost and another failure point.",
+   "why": "Fingerprint entry, keypad, built-in Wi-Fi remote access, and weatherproofing in one deadbolt.",
+   "q": "eufy Smart Lock S230 fingerprint Wi-Fi",
+   "url": "https://www.amazon.com/dp/B08HYTGFLR?tag=stickexplains-20",
+   "img": "images/eufy-smart-lock-s230.svg"
+  },
+  {
+   "id": "simplisafe-8-piece-system",
+   "cat": "security",
+   "name": "SimpliSafe 8-Piece Wireless Home Security System (White)",
+   "solve": "A long alarm contract locks you in before you know if the system fits your home.",
+   "why": "Wireless DIY sensors and keypad with optional professional monitoring and no required contract.",
+   "q": "SimpliSafe 8 piece wireless home security system white",
+   "url": "https://www.amazon.com/dp/B07C38HT49?tag=stickexplains-20",
+   "img": "images/simplisafe-8-piece-system.svg"
+  },
+  {
+   "id": "ring-motion-detector-newest",
+   "cat": "security",
+   "name": "Ring Motion Detector (Newest Model, White)",
+   "solve": "A hallway or room with no camera still needs an intruder alert.",
+   "why": "Pet-friendly motion sensing with wide room coverage sends instant alerts through the Ring app.",
+   "q": "Ring Motion Detector newest model white",
+   "url": "https://www.amazon.com/dp/B0FP6RVYDM?tag=stickexplains-20",
+   "img": "images/ring-motion-detector-newest.svg"
+  },
+  {
+   "id": "arlo-home-security-system-3-sensor",
+   "cat": "security",
+   "name": "Arlo Home Security System SS1201 (3 Sensors, White)",
+   "solve": "Separate sensors for doors, motion, leaks, and smoke listening pile up fast.",
+   "why": "A keypad hub plus three 8-in-1 sensors cover open/close, motion, water, freeze, and alarm listening.",
+   "q": "Arlo Home Security System SS1201 3 sensors",
+   "url": "https://www.amazon.com/dp/B0F5MJ9WPL?tag=stickexplains-20",
+   "img": "images/arlo-home-security-system-3-sensor.svg"
+  },
+  {
+   "id": "genie-aladdin-connect-alkt1-r",
+   "cat": "security",
+   "name": "Genie Aladdin Connect Smart Garage Controller (ALKT1-R)",
+   "solve": "You cannot tell from the road whether the garage door was left open.",
+   "why": "Monitor, open, and close the door from your phone, with alerts when its position changes.",
+   "q": "Genie Aladdin Connect ALKT1-R garage controller",
+   "url": "https://www.amazon.com/dp/B016QB7K5O?tag=stickexplains-20",
+   "img": "images/genie-aladdin-connect-alkt1-r.svg"
+  },
+  {
+   "id": "vaultek-lifepod-2-biometric-black",
+   "cat": "security",
+   "name": "Vaultek LifePod 2.0 Biometric Lock Box (Covert Black)",
+   "solve": "Valuables in a car, bag, or nightstand sit in containers anyone can open.",
+   "why": "A waterproof, rugged case with biometric and backlit keypad access plus a steel security cable.",
+   "q": "Vaultek LifePod 2.0 biometric covert black",
+   "url": "https://www.amazon.com/dp/B09MQ2MXZD?tag=stickexplains-20",
+   "img": "images/vaultek-lifepod-2-biometric-black.svg"
+  },
+  {
+   "id": "master-lock-5441ec-bluetooth-lock-box",
+   "cat": "security",
+   "name": "Master Lock 5441EC Bluetooth Wall-Mount Key Lock Box",
+   "solve": "Spare keys for guests and cleaners need access you can grant and revoke.",
+   "why": "App-managed permanent or temporary codes plus Bluetooth and keypad entry in a wall-mount key safe.",
+   "q": "Master Lock 5441EC Bluetooth lock box",
+   "url": "https://www.amazon.com/dp/B071NQ9G3Q?tag=stickexplains-20",
+   "img": "images/master-lock-5441ec-bluetooth-lock-box.svg"
+  },
+  {
+   "id": "blink-wired-floodlight-camera-white",
+   "cat": "security",
+   "name": "Blink Wired Floodlight Camera (White, 1 Camera)",
+   "solve": "A dark driveway gives no warning and no usable video at night.",
+   "why": "Wired power, bright floodlights, HD live view, motion alerts, and a built-in siren in one fixture.",
+   "q": "Blink Wired Floodlight Camera white",
+   "url": "https://www.amazon.com/dp/B0B5VLCL1N?tag=stickexplains-20",
+   "img": "images/blink-wired-floodlight-camera-white.svg"
+  },
+  {
+   "id": "ecobee-smart-doorbell-wired",
+   "cat": "security",
+   "name": "ecobee Smart Video Doorbell Camera (Wired)",
+   "solve": "A narrow doorbell view cuts off packages and visitors standing close.",
+   "why": "Tall HDR field of view with person/package detection, night vision, and two-way talk for ecobee homes.",
+   "q": "ecobee Smart Video Doorbell Camera wired EB-CAMSDB-01",
+   "url": "https://www.amazon.com/dp/B0C424CVZ8?tag=stickexplains-20",
+   "img": "images/ecobee-smart-doorbell-wired.svg"
   }
  ]
 }

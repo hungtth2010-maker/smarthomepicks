@@ -79,6 +79,86 @@
    "q": "SofaBaton U2 universal remote backlit app control",
    "url": "https://www.amazon.com/dp/B0DQSJN72G?tag=stickexplains-20",
    "img": "images/sofabaton-u2.svg"
+  },
+  {
+   "id": "echo-pop-lavender-bloom",
+   "cat": "entertainment",
+   "name": "Amazon Echo Pop Smart Speaker with Alexa — Lavender Bloom",
+   "solve": "Adds Alexa music, timers and voice control to a small room that does not need a full-size speaker.",
+   "why": "The smallest Echo footprint makes it an easy add-on for a bedroom, office or bathroom counter.",
+   "q": "Amazon Echo Pop smart speaker Alexa Lavender Bloom",
+   "url": "https://www.amazon.com/dp/B09ZXJDSL5?tag=stickexplains-20",
+   "img": "images/echo-pop-lavender-bloom.svg"
+  },
+  {
+   "id": "echo-4th-gen-twilight-blue",
+   "cat": "entertainment",
+   "name": "Amazon Echo (4th Gen) Smart Speaker with Alexa — Twilight Blue",
+   "solve": "Gives a living room fuller Alexa sound plus a built-in smart-home hub in one speaker.",
+   "why": "A step up in room-filling sound from Echo Dot/Pop while doubling as a hub for compatible devices.",
+   "q": "Amazon Echo 4th Gen smart speaker Alexa Twilight Blue",
+   "url": "https://www.amazon.com/dp/B085HK4KL6?tag=stickexplains-20",
+   "img": "images/echo-4th-gen-twilight-blue.svg"
+  },
+  {
+   "id": "echo-show-10-3rd-gen-charcoal",
+   "cat": "entertainment",
+   "name": "Amazon Echo Show 10 (3rd Gen) HD Smart Display with Motion and Alexa — Charcoal",
+   "solve": "Keeps video calls, recipes and camera feeds facing you as you move around the kitchen or room.",
+   "why": "The rotating 10.1-inch screen sets it apart from the smaller fixed Echo Show 5 and Echo Show 8 already in the shop.",
+   "q": "Amazon Echo Show 10 3rd Gen smart display Charcoal",
+   "url": "https://www.amazon.com/dp/B07VHZ41L8?tag=stickexplains-20",
+   "img": "images/echo-show-10-3rd-gen-charcoal.svg"
+  },
+  {
+   "id": "google-tv-streamer-4k-porcelain",
+   "cat": "entertainment",
+   "name": "Google TV Streamer 4K Streaming Device — Porcelain",
+   "solve": "Upgrades a TV to fast Google TV streaming with voice search and smart-home control from the remote.",
+   "why": "A set-top box with Ethernet and more storage than a stick, suited to a main TV rather than travel.",
+   "q": "Google TV Streamer 4K Porcelain 32GB",
+   "url": "https://www.amazon.com/dp/B0D8WJYSF9?tag=stickexplains-20",
+   "img": "images/google-tv-streamer-4k-porcelain.svg"
+  },
+  {
+   "id": "roku-ultra-2024",
+   "cat": "entertainment",
+   "name": "Roku Ultra (2024) 4K Streaming Player with Voice Remote Pro",
+   "solve": "Adds Roku's simple streaming interface to a main TV with Dolby Vision and Atmos support.",
+   "why": "The rechargeable backlit Voice Remote Pro and Wi-Fi 6 make it the step-up Roku over the Streaming Stick 4K already listed.",
+   "q": "Roku Ultra 2024 streaming player Voice Remote Pro",
+   "url": "https://www.amazon.com/dp/B0DF44RTTP?tag=stickexplains-20",
+   "img": "images/roku-ultra-2024.svg"
+  },
+  {
+   "id": "nvidia-shield-tv-pro",
+   "cat": "entertainment",
+   "name": "NVIDIA SHIELD Android TV Pro Streaming Media Player",
+   "solve": "Handles 4K streaming, AI upscaling and cloud gaming for a home-theater TV that basic sticks struggle with.",
+   "why": "USB ports and Plex Media Server support make it the power-user streamer in the lineup.",
+   "q": "NVIDIA SHIELD Android TV Pro streaming media player",
+   "url": "https://www.amazon.com/dp/B07YP9FBMM?tag=stickexplains-20",
+   "img": "images/nvidia-shield-tv-pro.svg"
+  },
+  {
+   "id": "sonos-beam-gen2-black",
+   "cat": "entertainment",
+   "name": "Sonos Beam Gen 2 Soundbar with Dolby Atmos — Black",
+   "solve": "Replaces flat TV speakers with clearer dialogue and Dolby Atmos sound from one compact bar.",
+   "why": "Voice control and Sonos multi-room expansion let it grow with Era speakers already in the shop.",
+   "q": "Sonos Beam Gen 2 soundbar Dolby Atmos Black",
+   "url": "https://www.amazon.com/dp/B09GPYL7BJ?tag=stickexplains-20",
+   "img": "images/sonos-beam-gen2-black.svg"
+  },
+  {
+   "id": "sonos-era-300-black",
+   "cat": "entertainment",
+   "name": "Sonos Era 300 Wireless Smart Speaker with Dolby Atmos — Black",
+   "solve": "Brings spatial-audio music playback to a room where a standard smart speaker sounds flat.",
+   "why": "A premium step up from the Era 100 already listed, and it can serve as a surround speaker in a Sonos home theater.",
+   "q": "Sonos Era 300 wireless smart speaker Black Dolby Atmos",
+   "url": "https://www.amazon.com/dp/B0BW2LV57K?tag=stickexplains-20",
+   "img": "images/sonos-era-300-black.svg"
   }
  ]
 }

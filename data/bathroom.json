@@ -17,6 +17,26 @@
    "why": "Measure from the tank top to your ceiling and check the crossbar clears your plumbing. Wall anchors keep it steady.",
    "q": "over the toilet storage shelf 3 tier",
    "img": "images/toilet-rack.svg"
+  },
+  {
+   "id": "withings-body-smart-white",
+   "cat": "bathroom",
+   "name": "Withings Body Smart Scale, White (WBS13)",
+   "solve": "A bathroom scale that shows weight but no trend or body composition.",
+   "why": "Wi-Fi/Bluetooth body-composition scale with multi-user app sync.",
+   "q": "Withings Body Smart scale white WBS13",
+   "url": "https://www.amazon.com/dp/B0C3JJQ9TN?tag=stickexplains-20",
+   "img": "images/withings-body-smart-white.svg"
+  },
+  {
+   "id": "toto-washlet-c5-sw3084",
+   "cat": "bathroom",
+   "name": "TOTO WASHLET C5 Electronic Bidet Toilet Seat, Elongated Cotton White (SW3084#01)",
+   "solve": "A basic toilet seat with no heated seat or bidet washing.",
+   "why": "Electronic bidet seat with PREMIST bowl misting and EWATER+ wand cleaning.",
+   "q": "TOTO Washlet C5 SW3084 elongated cotton white",
+   "url": "https://www.amazon.com/dp/B08S473TPS?tag=stickexplains-20",
+   "img": "images/toto-washlet-c5-sw3084.svg"
   }
  ]
 }

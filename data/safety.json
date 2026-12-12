@@ -8,6 +8,46 @@
    "why": "Stick-on magnetic mounts and USB charging — no electrician, no batteries to keep buying. Warm white is easier on sleepy eyes at 2 a.m.",
    "q": "motion sensor LED light bar rechargeable",
    "img": "images/led-lights.svg"
+  },
+  {
+   "id": "kidde-smart-smoke-co-ring-hardwired-rgcuar",
+   "cat": "safety",
+   "name": "Kidde Smart Smoke and Carbon Monoxide Detector with Ring, Hardwired (RGCUAR-RW)",
+   "solve": "A hardwired alarm that nobody hears when the house is empty.",
+   "why": "Ring app smoke, CO and low-battery notifications with AA backup.",
+   "q": "Kidde RGCUAR-RW smart smoke CO Ring hardwired",
+   "url": "https://www.amazon.com/dp/B0F7N7WGWY?tag=stickexplains-20",
+   "img": "images/kidde-smart-smoke-co-ring-hardwired-rgcuar.svg"
+  },
+  {
+   "id": "kidde-smart-smoke-co-ring-battery",
+   "cat": "safety",
+   "name": "Kidde Smart Smoke and Carbon Monoxide Detector with Ring, AA Battery Powered",
+   "solve": "Rooms with no alarm wiring that still need phone alerts.",
+   "why": "Wire-free Ring app notifications for smoke, CO and low battery.",
+   "q": "Kidde smart smoke carbon monoxide Ring AA battery wire-free",
+   "url": "https://www.amazon.com/dp/B0FP3MM8W4?tag=stickexplains-20",
+   "img": "images/kidde-smart-smoke-co-ring-battery.svg"
+  },
+  {
+   "id": "ring-smoke-co-listener-newest",
+   "cat": "safety",
+   "name": "Ring Smoke and CO Listener (Newest Model)",
+   "solve": "Existing smoke/CO alarms that cannot send a phone alert.",
+   "why": "Listens for a sounding alarm and sends Ring alerts without replacing the alarms.",
+   "q": "Ring Smoke CO Listener newest model",
+   "url": "https://www.amazon.com/dp/B0CL5MMTDB?tag=stickexplains-20",
+   "img": "images/ring-smoke-co-listener-newest.svg"
+  },
+  {
+   "id": "resideo-l1-wifi-leak-freeze-chw3610w8001",
+   "cat": "safety",
+   "name": "Resideo L1 Wi-Fi Water Leak and Freeze Detector (CHW3610W8001)",
+   "solve": "A slow leak or freezing pipe under a sink or in a basement.",
+   "why": "Wi-Fi leak, freeze and humidity alerts with a sensing cable and loud siren.",
+   "q": "Resideo CHW3610W8001 WiFi water leak freeze detector",
+   "url": "https://www.amazon.com/dp/B0DP7W92XQ?tag=stickexplains-20",
+   "img": "images/resideo-l1-wifi-leak-freeze-chw3610w8001.svg"
   }
  ]
 }

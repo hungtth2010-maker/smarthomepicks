@@ -59,6 +59,86 @@
    "q": "Petcube Bites 2 pet camera treat dispenser Alexa",
    "url": "https://www.amazon.com/dp/B07QZ4BWY1?tag=stickexplains-20",
    "img": "images/petcube-bites-2.svg"
+  },
+  {
+   "id": "wyze-sprinkler-controller-8zone",
+   "cat": "outdoor",
+   "name": "Wyze Sprinkler Controller 8-Zone Smart Sprinkler Timer (WSPRK1)",
+   "solve": "Automates an existing in-ground sprinkler system with weather-based watering schedules from an app.",
+   "why": "A lower-cost alternative to the Rachio 3 already listed for homes that already use Wyze devices.",
+   "q": "Wyze Sprinkler Controller 8 zone WSPRK1",
+   "url": "https://www.amazon.com/dp/B08YS3CT7M?tag=stickexplains-20",
+   "img": "images/wyze-sprinkler-controller-8zone.svg"
+  },
+  {
+   "id": "wyze-floodlight-camera-pro",
+   "cat": "outdoor",
+   "name": "Wyze Floodlight Camera Pro Outdoor Security Camera",
+   "solve": "Lights and records a driveway or backyard at night instead of leaving a dark blind spot by the house.",
+   "why": "Combines bright floodlights with a wide-view camera and motion detection in one wired fixture.",
+   "q": "Wyze Floodlight Camera Pro outdoor security camera",
+   "url": "https://www.amazon.com/dp/B0B9TTCVS8?tag=stickexplains-20",
+   "img": "images/wyze-floodlight-camera-pro.svg"
+  },
+  {
+   "id": "philips-hue-lily-3pack",
+   "cat": "outdoor",
+   "name": "Philips Hue Lily Outdoor Smart Spotlight Base Kit — 3 Pack",
+   "solve": "Adds app-controlled color landscape lighting to paths, trees and garden beds without rewiring the yard.",
+   "why": "Low-voltage spotlights extend an existing Hue system outdoors, unlike the Govee string lights already listed.",
+   "q": "Philips Hue Lily outdoor smart spotlight base kit 3 pack",
+   "url": "https://www.amazon.com/dp/B08VDPG111?tag=stickexplains-20",
+   "img": "images/philips-hue-lily-3pack.svg"
+  },
+  {
+   "id": "acurite-iris-wifi-01540m",
+   "cat": "outdoor",
+   "name": "AcuRite Iris (5-in-1) Home Weather Station with Wi-Fi (01540M) — Black",
+   "solve": "Shows hyperlocal temperature, humidity, wind and rainfall from your own yard instead of a distant forecast station.",
+   "why": "Wi-Fi connection to Weather Underground makes readings available remotely, complementing the Ambient Weather station in climate.",
+   "q": "AcuRite Iris 5-in-1 weather station Wi-Fi 01540M",
+   "url": "https://www.amazon.com/dp/B07D9D6CXW?tag=stickexplains-20",
+   "img": "images/acurite-iris-wifi-01540m.svg"
+  },
+  {
+   "id": "ring-solar-pathlight",
+   "cat": "outdoor",
+   "name": "Ring Solar Pathlight Motion-Activated Outdoor Light, Black",
+   "solve": "Lights the walkway when someone steps onto it — no wiring, no switches.",
+   "why": "Solar path light that can link with Ring cameras and Alexa routines.",
+   "q": "Ring Solar Pathlight motion sensor black",
+   "url": "https://www.amazon.com/dp/B07YPB8TBS?tag=stickexplains-20",
+   "img": "images/ring-solar-pathlight.svg"
+  },
+  {
+   "id": "dolphin-nautilus-cc-plus-wifi",
+   "cat": "outdoor",
+   "name": "Dolphin Nautilus CC Plus Wi-Fi Robotic Pool Vacuum Cleaner — In-Ground Pools up to 40 FT",
+   "solve": "Cleans pool floor and walls on its own so weekends are not spent manually vacuuming the pool.",
+   "why": "Wi-Fi control and wall-climbing scrubbing suit in-ground pool owners who want scheduled cleaning.",
+   "q": "Dolphin Nautilus CC Plus Wi-Fi robotic pool cleaner 40 FT",
+   "url": "https://www.amazon.com/dp/B09K4C9WGF?tag=stickexplains-20",
+   "img": "images/dolphin-nautilus-cc-plus-wifi.svg"
+  },
+  {
+   "id": "linktap-g2s-water-timer",
+   "cat": "outdoor",
+   "name": "LinkTap G2S Smart Water Timer and Gateway",
+   "solve": "Waters garden beds and lawn zones from a faucet with fault detection alerts if a hose leaks or bursts.",
+   "why": "Its gateway link reaches farther than typical Wi-Fi hose timers, a different approach from the Orbit B-hyve already listed.",
+   "q": "LinkTap G2S smart water timer gateway",
+   "url": "https://www.amazon.com/dp/B08YW83WK5?tag=stickexplains-20",
+   "img": "images/linktap-g2s-water-timer.svg"
+  },
+  {
+   "id": "sonos-roam-2-white",
+   "cat": "outdoor",
+   "name": "Sonos Roam 2 Portable Waterproof Bluetooth Speaker — White",
+   "solve": "Brings Sonos sound to the patio, pool or garden and back indoors without a separate outdoor speaker system.",
+   "why": "Waterproof portable design joins the home Sonos system on Wi-Fi and switches to Bluetooth away from home.",
+   "q": "Sonos Roam 2 portable waterproof speaker White",
+   "url": "https://www.amazon.com/dp/B0CY6TTR3C?tag=stickexplains-20",
+   "img": "images/sonos-roam-2-white.svg"
   }
  ]
 }
