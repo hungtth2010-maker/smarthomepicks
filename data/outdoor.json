@@ -1,0 +1,64 @@
+{
+ "products": [
+  {
+   "id": "rachio-3-8zone",
+   "cat": "outdoor",
+   "name": "Rachio 3 Smart Sprinkler Controller — 8 Zone",
+   "solve": "Waters the lawn on weather-aware schedules instead of a fixed timer that runs in the rain.",
+   "why": "App control, rain skips and zone-by-zone schedules cut wasted water.",
+   "q": "Rachio 3 smart sprinkler controller 8 zone WiFi",
+   "url": "https://www.amazon.com/dp/B07CZ864Y9?tag=stickexplains-20",
+   "img": "images/rachio-3-8zone.svg"
+  },
+  {
+   "id": "orbit-bhyve-hose-timer",
+   "cat": "outdoor",
+   "name": "Orbit B-hyve XD 2-Port Smart Hose Timer with Wi-Fi Hub",
+   "solve": "Automates garden beds and drip lines from a plain outdoor faucet — no sprinkler system needed.",
+   "why": "Two ports run separate schedules for beds vs. lawn; app shows watering history.",
+   "q": "Orbit B-hyve XD 2 port smart hose timer WiFi hub",
+   "url": "https://www.amazon.com/dp/B09KK433KF?tag=stickexplains-20",
+   "img": "images/orbit-bhyve-hose-timer.svg"
+  },
+  {
+   "id": "govee-outdoor-string-lights-2",
+   "cat": "outdoor",
+   "name": "Govee Smart Outdoor String Lights 2 — 48 ft",
+   "solve": "Turns a patio or balcony into an evening hangout with app-dimmable warm light.",
+   "why": "Scene modes and schedules beat a dumb string on a timer; weatherproof for year-round use.",
+   "q": "Govee Smart Outdoor String Lights 2 48ft patio",
+   "url": "https://www.amazon.com/dp/B0CT5N438D?tag=stickexplains-20",
+   "img": "images/govee-outdoor-string-lights-2.svg"
+  },
+  {
+   "id": "birdbuddy-pro-solar",
+   "cat": "outdoor",
+   "name": "Birdbuddy Pro Solar Smart Bird Feeder with Camera — Blue",
+   "solve": "Photographs and identifies visiting birds and sends the portraits to your phone.",
+   "why": "Solar roof, close-focus camera and species ID make it a gift-grade backyard upgrade.",
+   "q": "Birdbuddy Pro Solar smart bird feeder camera blue",
+   "url": "https://www.amazon.com/dp/B0DHY6B9GY?tag=stickexplains-20",
+   "img": "images/birdbuddy-pro-solar.svg"
+  },
+  {
+   "id": "petlibro-granary-feeder",
+   "cat": "outdoor",
+   "name": "PETLIBRO Granary Automatic Cat Feeder — 5L",
+   "solve": "Serves measured meals on schedule when work or travel keeps you out late.",
+   "why": "Sealed 5L hopper keeps kibble fresher; up to six meals a day for portion control.",
+   "q": "PETLIBRO Granary automatic cat feeder 5L timed",
+   "url": "https://www.amazon.com/dp/B098JJGDB8?tag=stickexplains-20",
+   "img": "images/petlibro-granary-feeder.svg"
+  },
+  {
+   "id": "petcube-bites-2",
+   "cat": "outdoor",
+   "name": "Petcube Bites 2 Wi-Fi Pet Camera with Treat Dispenser",
+   "solve": "Lets you see, talk to and toss treats to a pet from anywhere.",
+   "why": "Wide room view, night vision and sound/motion alerts in one countertop unit.",
+   "q": "Petcube Bites 2 pet camera treat dispenser Alexa",
+   "url": "https://www.amazon.com/dp/B07QZ4BWY1?tag=stickexplains-20",
+   "img": "images/petcube-bites-2.svg"
+  }
+ ]
+}

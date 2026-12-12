@@ -17,6 +17,106 @@
    "why": "The mop from our home-cleaning demos. A refillable bottle means no expensive proprietary refill cartridges, ever.",
    "q": "spray mop refillable bottle",
    "img": "images/spray-mop.svg"
+  },
+  {
+   "id": "irobot-roomba-j7-plus",
+   "cat": "cleaning",
+   "name": "iRobot Roomba j7+ (7550) Self-Emptying Robot Vacuum",
+   "solve": "Floors that never stay clean with pets and daily foot traffic",
+   "why": "Self-empties for weeks and steers around cords, shoes and pet waste",
+   "q": "iRobot Roomba j7+ (7550) Self-Emptying Robot Vacuum",
+   "url": "https://www.amazon.com/dp/B094NYHTMF?tag=stickexplains-20",
+   "img": "images/irobot-roomba-j7-plus.svg"
+  },
+  {
+   "id": "shark-matrix-plus-av2610wa",
+   "cat": "cleaning",
+   "name": "Shark Matrix Plus Robot Vacuum & Mop AV2610WA",
+   "solve": "Vacuuming and mopping hard floors by hand every week",
+   "why": "Sonic mopping plus a bagless self-empty base for pet hair",
+   "q": "Shark Matrix Plus Robot Vacuum & Mop AV2610WA",
+   "url": "https://www.amazon.com/dp/B0B89C8H4Q?tag=stickexplains-20",
+   "img": "images/shark-matrix-plus-av2610wa.svg"
+  },
+  {
+   "id": "ecovacs-deebot-n20e-plus",
+   "cat": "cleaning",
+   "name": "ECOVACS DEEBOT N20e Plus Robot Vacuum and Mop",
+   "solve": "Pet hair tangling in brushes and constant bin emptying",
+   "why": "Tangle-free design, smart mapping and a self-emptying base",
+   "q": "ECOVACS DEEBOT N20e Plus Robot Vacuum and Mop",
+   "url": "https://www.amazon.com/dp/B0DZXG1BYQ?tag=stickexplains-20",
+   "img": "images/ecovacs-deebot-n20e-plus.svg"
+  },
+  {
+   "id": "dreame-l10s-ultra",
+   "cat": "cleaning",
+   "name": "Dreame L10s Ultra Robot Vacuum and Mop Combo",
+   "solve": "Mop pads that need washing and drying after every run",
+   "why": "Base auto-cleans and dries mops, refills water and empties dust",
+   "q": "Dreame L10s Ultra Robot Vacuum and Mop Combo",
+   "url": "https://www.amazon.com/dp/B0B7J95MHN?tag=stickexplains-20",
+   "img": "images/dreame-l10s-ultra.svg"
+  },
+  {
+   "id": "eufy-robovac-11s-max",
+   "cat": "cleaning",
+   "name": "eufy Robot Vacuum 11S MAX",
+   "solve": "Dust and crumbs under low furniture a regular vacuum misses",
+   "why": "Slim, quiet body slides under sofas and self-charges",
+   "q": "eufy Robot Vacuum 11S MAX",
+   "url": "https://www.amazon.com/dp/B07R295MLS?tag=stickexplains-20",
+   "img": "images/eufy-robovac-11s-max.svg"
+  },
+  {
+   "id": "simplehuman-45l-sensor-can",
+   "cat": "cleaning",
+   "name": "simplehuman 45L Semi-Round Sensor Can, Matte Black",
+   "solve": "Touching a dirty trash lid with full or messy hands",
+   "why": "Adaptive motion sensor opens hands-free; liner pocket keeps bags handy",
+   "q": "simplehuman 45L Semi-Round Sensor Can, Matte Black",
+   "url": "https://www.amazon.com/dp/B0BKRDYXFW?tag=stickexplains-20",
+   "img": "images/simplehuman-45l-sensor-can.svg"
+  },
+  {
+   "id": "itouchless-13-gallon-sensor-can",
+   "cat": "cleaning",
+   "name": "iTouchless 13 Gallon Oval Sensor Trash Can with Odor Filter",
+   "solve": "Kitchen trash odors and lids you have to lift by hand",
+   "why": "Motion lid, soft close and odor filter in a slim oval body",
+   "q": "iTouchless 13 Gallon Oval Sensor Trash Can with Odor Filter",
+   "url": "https://www.amazon.com/dp/B07BHXYCXQ?tag=stickexplains-20",
+   "img": "images/itouchless-13-gallon-sensor-can.svg"
+  },
+  {
+   "id": "litter-robot-4-step-fence",
+   "cat": "cleaning",
+   "name": "Whisker Litter-Robot 4 with Step & Fence, Black",
+   "solve": "Scooping the litter box every day and lingering odor",
+   "why": "Self-cleans after each use so you stop daily scooping",
+   "q": "Whisker Litter-Robot 4 with Step & Fence, Black",
+   "url": "https://www.amazon.com/dp/B0BH6MD3DJ?tag=stickexplains-20",
+   "img": "images/litter-robot-4-step-fence.svg"
+  },
+  {
+   "id": "ecovacs-winbot-w2-pro-omni",
+   "cat": "cleaning",
+   "name": "ECOVACS WINBOT W2 PRO Omni Window Cleaning Robot",
+   "solve": "Hard-to-reach windows that stay streaky and dusty",
+   "why": "Station-based robot sprays and wipes panes while charging",
+   "q": "ECOVACS WINBOT W2 PRO Omni Window Cleaning Robot",
+   "url": "https://www.amazon.com/dp/B0DR8Y4VF9?tag=stickexplains-20",
+   "img": "images/ecovacs-winbot-w2-pro-omni.svg"
+  },
+  {
+   "id": "irobot-braava-jet-m6-white",
+   "cat": "cleaning",
+   "name": "iRobot Braava jet m6 Robot Mop (White)",
+   "solve": "Mops hard floors on a schedule while you're out — no bucket, no wringing.",
+   "why": "Smart mapping and precision spray clean room by room, then it docks and recharges itself.",
+   "q": "iRobot Braava jet m6 robot mop white",
+   "url": "https://www.amazon.com/dp/B07QNM91NQ?tag=stickexplains-20",
+   "img": "images/irobot-braava-jet-m6-white.svg"
   }
  ]
 }

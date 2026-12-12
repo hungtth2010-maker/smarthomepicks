@@ -58,6 +58,136 @@
    "why": "Vacuum + mop in one, the best-selling robot vacuum on Amazon at a mid-range price.",
    "q": "Roborock Q7 L5 Robot Vacuum and Mop",
    "img": "images/roborock-vacuum.svg"
+  },
+  {
+   "id": "kasa-smart-plug-power-strip-kp303",
+   "cat": "smart",
+   "name": "Kasa Smart Plug Power Strip KP303, 3 Outlets and 2 USB Ports",
+   "solve": "A desk or bedside cluster where every device needs its own timer or voice switch.",
+   "why": "Three individually controlled outlets plus two USB ports, with surge protection built in.",
+   "q": "Kasa Smart Plug Power Strip KP303",
+   "url": "https://www.amazon.com/dp/B083JKSSR5?tag=stickexplains-20",
+   "img": "images/kasa-smart-plug-power-strip-kp303.svg"
+  },
+  {
+   "id": "kasa-smart-dimmer-hs220",
+   "cat": "smart",
+   "name": "Kasa Smart Dimmer Switch HS220, Single Pole, Needs Neutral Wire",
+   "solve": "Ceiling lights stuck at full blast because the wall switch cannot dim or schedule.",
+   "why": "Swap the switch once and dim, schedule, or voice-control the lights you already own.",
+   "q": "Kasa Smart Dimmer Switch HS220",
+   "url": "https://www.amazon.com/dp/B079775ZZQ?tag=stickexplains-20",
+   "img": "images/kasa-smart-dimmer-hs220.svg"
+  },
+  {
+   "id": "lutron-caseta-dimmer-starter-kit",
+   "cat": "smart",
+   "name": "Lutron Caseta Original Smart Dimmer Switch Starter Kit P-BDG-PKG1W",
+   "solve": "Older homes with no neutral wire, where most smart switches will not work.",
+   "why": "Caseta needs no neutral and includes the hub and Pico remote for a reliable 3-way setup.",
+   "q": "Lutron Caseta dimmer starter kit P-BDG-PKG1W",
+   "url": "https://www.amazon.com/dp/B00MXCRAX8?tag=stickexplains-20",
+   "img": "images/lutron-caseta-dimmer-starter-kit.svg"
+  },
+  {
+   "id": "leviton-decora-smart-dimmer-d26hd",
+   "cat": "smart",
+   "name": "Leviton Decora Smart Dimmer Switch Wi-Fi 2nd Gen D26HD-2RW",
+   "solve": "A dimmer that looks out of place next to the Decora switches already on your wall.",
+   "why": "It matches the Decora look and adds Matter, Alexa, Google, and Apple Home control.",
+   "q": "Leviton Decora Smart Dimmer D26HD-2RW",
+   "url": "https://www.amazon.com/dp/B08RRM8VH5?tag=stickexplains-20",
+   "img": "images/leviton-decora-smart-dimmer-d26hd.svg"
+  },
+  {
+   "id": "amazon-smart-plug",
+   "cat": "smart",
+   "name": "Amazon Smart Plug, Works with Alexa",
+   "solve": "A lamp, fan, or coffee maker you keep wishing Alexa could switch for you.",
+   "why": "Amazon's own plug sets up in the Alexa app with schedules and routines, no extra hub.",
+   "q": "Amazon Smart Plug works with Alexa",
+   "url": "https://www.amazon.com/dp/B089DR29T6?tag=stickexplains-20",
+   "img": "images/amazon-smart-plug.svg"
+  },
+  {
+   "id": "tapo-p125m-matter-plug-3pack",
+   "cat": "smart",
+   "name": "TP-Link Tapo P125M Matter Smart Plug Mini, 3-Pack",
+   "solve": "Smart plugs that only talk to one ecosystem when you use Apple Home and Alexa together.",
+   "why": "Matter support covers Apple Home, Alexa, and Google Home in a compact 15A mini plug.",
+   "q": "Tapo P125M Matter smart plug 3 pack",
+   "url": "https://www.amazon.com/dp/B0BXMNJDW3?tag=stickexplains-20",
+   "img": "images/tapo-p125m-matter-plug-3pack.svg"
+  },
+  {
+   "id": "meross-smart-plug-mini-4pack",
+   "cat": "smart",
+   "name": "meross Smart Plug Mini MSS110HK, HomeKit Compatible, 4 Pack",
+   "solve": "Apple Home households where most budget plugs simply will not show up in the Home app.",
+   "why": "These support HomeKit and Siri alongside Alexa and Google, with timers and no hub.",
+   "q": "meross Smart Plug Mini MSS110HK 4 pack",
+   "url": "https://www.amazon.com/dp/B084JHJBQT?tag=stickexplains-20",
+   "img": "images/meross-smart-plug-mini-4pack.svg"
+  },
+  {
+   "id": "switchbot-bot-white",
+   "cat": "smart",
+   "name": "SwitchBot Bot Smart Switch Button Pusher, White",
+   "solve": "Rentals and odd buttons where you cannot rewire a switch or replace an appliance.",
+   "why": "A tiny robot finger physically presses the switch or button on a timer or by app.",
+   "q": "SwitchBot Bot smart switch button pusher white",
+   "url": "https://www.amazon.com/dp/B07B7NXV4R?tag=stickexplains-20",
+   "img": "images/switchbot-bot-white.svg"
+  },
+  {
+   "id": "switchbot-blind-tilt",
+   "cat": "smart",
+   "name": "SwitchBot Blind Tilt Motorized Blinds Kit — Solar Powered",
+   "solve": "Motorizes existing venetian blinds so they open with sunrise and close for afternoon glare.",
+   "why": "No new blinds to buy; light sensing plus schedules, hub adds voice control.",
+   "q": "SwitchBot Blind Tilt motorized blinds solar",
+   "url": "https://www.amazon.com/dp/B0BMLFZ4CP?tag=stickexplains-20",
+   "img": "images/switchbot-blind-tilt.svg"
+  },
+  {
+   "id": "aqara-mini-switch",
+   "cat": "smart",
+   "name": "Aqara Wireless Mini Switch Smart Button (Zigbee)",
+   "solve": "Puts a physical press/double-press/long-press button by the bed or door for lights and scenes.",
+   "why": "Tiny, battery lasts ages, works with HomeKit/Google/Alexa via an Aqara hub (required).",
+   "q": "Aqara wireless mini switch Zigbee smart button",
+   "url": "https://www.amazon.com/dp/B07D19YXND?tag=stickexplains-20",
+   "img": "images/aqara-mini-switch.svg"
+  },
+  {
+   "id": "aeotec-smartthings-hub",
+   "cat": "smart",
+   "name": "Aeotec Smart Home Hub for SmartThings (Z-Wave, Zigbee, Matter)",
+   "solve": "Unifies Zigbee, Z-Wave and Matter devices into one SmartThings automation system.",
+   "why": "The hub to pick when devices outgrow a single brand's app.",
+   "q": "Aeotec Smart Home Hub SmartThings Z-Wave Zigbee Matter",
+   "url": "https://www.amazon.com/dp/B08TWDNQ5Q?tag=stickexplains-20",
+   "img": "images/aeotec-smartthings-hub.svg"
+  },
+  {
+   "id": "switchbot-hub-2",
+   "cat": "smart",
+   "name": "SwitchBot Hub 2 Smart Hub with Thermometer, Hygrometer and IR Remote",
+   "solve": "Links SwitchBot gadgets to Wi-Fi and voice assistants while reporting room temperature and humidity.",
+   "why": "Also blasts IR to control a TV or AC — three jobs in one small hub.",
+   "q": "SwitchBot Hub 2 thermometer hygrometer IR remote",
+   "url": "https://www.amazon.com/dp/B0BM8VS13P?tag=stickexplains-20",
+   "img": "images/switchbot-hub-2.svg"
+  },
+  {
+   "id": "philips-hue-smart-button",
+   "cat": "smart",
+   "name": "Philips Hue Smart Button Wireless Light Switch — White",
+   "solve": "Adds a stick-anywhere physical button for Hue lights where there's no wall switch.",
+   "why": "Press for scenes, hold to dim; magnetic mount moves from wall to nightstand. Requires Hue Bridge.",
+   "q": "Philips Hue smart button wireless switch white",
+   "url": "https://www.amazon.com/dp/B0FCZRXH8Z?tag=stickexplains-20",
+   "img": "images/philips-hue-smart-button.svg"
   }
  ]
 }

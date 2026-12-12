@@ -1,0 +1,84 @@
+{
+ "products": [
+  {
+   "id": "echo-dot-5",
+   "cat": "entertainment",
+   "name": "Amazon Echo Dot (5th Gen) Smart Speaker with Alexa — Charcoal",
+   "solve": "Adds hands-free Alexa, music, timers and smart-home voice control to a bedroom or kitchen.",
+   "why": "Compact, proven starter speaker; pairs with lights, plugs and routines without a screen.",
+   "q": "Amazon Echo Dot 5th Gen smart speaker Alexa Charcoal",
+   "url": "https://www.amazon.com/dp/B09B8V1LZ3?tag=stickexplains-20",
+   "img": "images/echo-dot-5.svg"
+  },
+  {
+   "id": "echo-show-5",
+   "cat": "entertainment",
+   "name": "Amazon Echo Show 5 (3rd Gen) Smart Display with Alexa — Glacier White",
+   "solve": "Puts alarms, weather, video calls and camera feeds on a nightstand-sized screen.",
+   "why": "Compact 5.5-inch display with camera shutter; a bedside clock that also runs the house.",
+   "q": "Amazon Echo Show 5 3rd Gen smart display Glacier White",
+   "url": "https://www.amazon.com/dp/B09B2QTGFY?tag=stickexplains-20",
+   "img": "images/echo-show-5.svg"
+  },
+  {
+   "id": "nest-mini-2",
+   "cat": "entertainment",
+   "name": "Google Nest Mini (2nd Gen) Smart Speaker — Charcoal",
+   "solve": "Brings Google Assistant voice control and music to a small room or nightstand.",
+   "why": "Tiny footprint, wall-mountable, ideal first speaker for Google Home households. Note: third-party/international-style listing — check seller before posting.",
+   "q": "Google Nest Mini 2nd Generation smart speaker Charcoal",
+   "url": "https://www.amazon.com/dp/B0CGYFYY34?tag=stickexplains-20",
+   "img": "images/nest-mini-2.svg"
+  },
+  {
+   "id": "nest-audio-charcoal",
+   "cat": "entertainment",
+   "name": "Google Nest Audio Smart Speaker — Charcoal",
+   "solve": "Fills a living room with fuller Google Assistant music than a Mini can manage.",
+   "why": "Stereo-pair two for a real music setup; voice-controls the rest of Google Home. Note: listing title shortens to 'Google Audio' — verify in Associates.",
+   "q": "Google Nest Audio smart speaker Charcoal",
+   "url": "https://www.amazon.com/dp/B0DGYQXZJ9?tag=stickexplains-20",
+   "img": "images/nest-audio-charcoal.svg"
+  },
+  {
+   "id": "fire-tv-stick-4k-max",
+   "cat": "entertainment",
+   "name": "Amazon Fire TV Stick 4K Max Streaming Device",
+   "solve": "Turns an older TV into a fast 4K streaming TV with Alexa voice search.",
+   "why": "Wi-Fi 6E and extra storage make it the Fire TV stick to keep for years.",
+   "q": "Amazon Fire TV Stick 4K Max streaming device Wi-Fi 6E",
+   "url": "https://www.amazon.com/dp/B0BP9SNVH9?tag=stickexplains-20",
+   "img": "images/fire-tv-stick-4k-max.svg"
+  },
+  {
+   "id": "roku-streaming-stick-4k",
+   "cat": "entertainment",
+   "name": "Roku Streaming Stick 4K with Voice Remote",
+   "solve": "Adds simple, neutral streaming with Dolby Vision to any HDMI TV.",
+   "why": "Roku's plain-English menus suit non-technical viewers; hides behind the TV.",
+   "q": "Roku Streaming Stick 4K voice remote Dolby Vision",
+   "url": "https://www.amazon.com/dp/B09BKCDXZC?tag=stickexplains-20",
+   "img": "images/roku-streaming-stick-4k.svg"
+  },
+  {
+   "id": "sonos-era-100",
+   "cat": "entertainment",
+   "name": "Sonos Era 100 Wireless Smart Speaker — Black",
+   "solve": "Upgrades a room from tinny TV or phone audio to real stereo-capable Sonos sound.",
+   "why": "Voice control plus Sonos multi-room; add a second later for a stereo pair.",
+   "q": "Sonos Era 100 wireless smart speaker Black",
+   "url": "https://www.amazon.com/dp/B0BW34LCB8?tag=stickexplains-20",
+   "img": "images/sonos-era-100.svg"
+  },
+  {
+   "id": "sofabaton-u2",
+   "cat": "entertainment",
+   "name": "SofaBaton U2 Universal Remote with Backlight and App Control",
+   "solve": "Replaces the pile of TV, soundbar and player remotes with one backlit remote.",
+   "why": "App setup and macro buttons run whole 'watch a movie' sequences in one press.",
+   "q": "SofaBaton U2 universal remote backlit app control",
+   "url": "https://www.amazon.com/dp/B0DQSJN72G?tag=stickexplains-20",
+   "img": "images/sofabaton-u2.svg"
+  }
+ ]
+}

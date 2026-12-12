@@ -1,0 +1,204 @@
+{
+ "products": [
+  {
+   "id": "ecobee-premium",
+   "cat": "climate",
+   "name": "ecobee Smart Thermostat Premium with Smart Sensor",
+   "solve": "Rooms that never match the thermostat",
+   "why": "Room sensor, air-quality monitor and Siri/Alexa built in.",
+   "q": "ecobee Smart Thermostat Premium",
+   "url": "https://www.amazon.com/dp/B09XXS48P8?tag=stickexplains-20",
+   "img": "images/ecobee-premium.svg"
+  },
+  {
+   "id": "sensi-touch-2",
+   "cat": "climate",
+   "name": "Emerson Sensi Touch 2 Smart Thermostat ST76",
+   "solve": "Hard-to-read thermostat, wasted heating/cooling",
+   "why": "Color touchscreen, app control and a privacy-focused design.",
+   "q": "Sensi Touch 2 ST76 smart thermostat",
+   "url": "https://www.amazon.com/dp/B0BKH83KF9?tag=stickexplains-20",
+   "img": "images/sensi-touch-2.svg"
+  },
+  {
+   "id": "levoit-core-300s-p",
+   "cat": "climate",
+   "name": "LEVOIT Core 300S-P Smart Air Purifier",
+   "solve": "Dust, pollen and pet dander in bedrooms",
+   "why": "Smart auto mode adjusts fan speed to air quality.",
+   "q": "LEVOIT Core 300S-P smart air purifier",
+   "url": "https://www.amazon.com/dp/B08L73QL1V?tag=stickexplains-20",
+   "img": "images/levoit-core-300s-p.svg"
+  },
+  {
+   "id": "coway-airmega-150",
+   "cat": "climate",
+   "name": "Coway Airmega 150 Air Purifier (White)",
+   "solve": "Stale bedroom air and allergens",
+   "why": "HEPA + carbon filtration with air-quality indicator and auto mode.",
+   "q": "Coway Airmega 150 white air purifier",
+   "url": "https://www.amazon.com/dp/B0899GYD96?tag=stickexplains-20",
+   "img": "images/coway-airmega-150.svg"
+  },
+  {
+   "id": "shark-neverchange-hp302",
+   "cat": "climate",
+   "name": "Shark NeverChange Air Purifier HP302 (White)",
+   "solve": "Frequent, costly purifier filter changes",
+   "why": "Long-life NeverChange HEPA filter for multi-room purification.",
+   "q": "Shark NeverChange HP302 air purifier",
+   "url": "https://www.amazon.com/dp/B0CBQRTQ6D?tag=stickexplains-20",
+   "img": "images/shark-neverchange-hp302.svg"
+  },
+  {
+   "id": "levoit-lv600s",
+   "cat": "climate",
+   "name": "LEVOIT LV600S Smart Warm & Cool Mist Humidifier 6L",
+   "solve": "Dry air in large bedrooms",
+   "why": "Warm or cool mist, top-fill 6L tank, app and voice control.",
+   "q": "LEVOIT LV600S humidifier",
+   "url": "https://www.amazon.com/dp/B095KGXPW5?tag=stickexplains-20",
+   "img": "images/levoit-lv600s.svg"
+  },
+  {
+   "id": "dreo-hm713s",
+   "cat": "climate",
+   "name": "DREO HM713S 6L Smart Warm & Cool Mist Humidifier (Silver)",
+   "solve": "Dry rooms that need fast relief",
+   "why": "Fast warm mist plus cool mist, 6L tank and app control.",
+   "q": "DREO HM713S humidifier silver",
+   "url": "https://www.amazon.com/dp/B0CB4CK3ZS?tag=stickexplains-20",
+   "img": "images/dreo-hm713s.svg"
+  },
+  {
+   "id": "govee-humidifier-2",
+   "cat": "climate",
+   "name": "GoveeLife Smart Humidifier 2, 6L Cool Mist (H7145)",
+   "solve": "Refilling a small humidifier every night",
+   "why": "6L top-fill tank, auto mode, app/voice control and nightlight.",
+   "q": "GoveeLife Smart Humidifier 2 6L H7145",
+   "url": "https://www.amazon.com/dp/B0DHRD584W?tag=stickexplains-20",
+   "img": "images/govee-humidifier-2.svg"
+  },
+  {
+   "id": "dreo-pilot-max-s",
+   "cat": "climate",
+   "name": "DREO Pilot Max S Smart Tower Fan (Silver)",
+   "solve": "Hot, stuffy rooms with no airflow",
+   "why": "Wide 120-degree oscillation, quiet DC motor, app/voice control.",
+   "q": "DREO Pilot Max S tower fan silver",
+   "url": "https://www.amazon.com/dp/B09M8PMW26?tag=stickexplains-20",
+   "img": "images/dreo-pilot-max-s.svg"
+  },
+  {
+   "id": "shark-flexbreeze-fa222",
+   "cat": "climate",
+   "name": "Shark FlexBreeze Pedestal & Tabletop Fan FA222",
+   "solve": "One fan that must work indoors and out",
+   "why": "Corded or cordless, pedestal-to-tabletop, misting attachment.",
+   "q": "Shark FlexBreeze FA222 fan",
+   "url": "https://www.amazon.com/dp/B0CSDS34CQ?tag=stickexplains-20",
+   "img": "images/shark-flexbreeze-fa222.svg"
+  },
+  {
+   "id": "airthings-view-plus",
+   "cat": "climate",
+   "name": "Airthings View Plus 2960 Radon & Air Quality Monitor",
+   "solve": "Invisible radon, CO2 and particle buildup",
+   "why": "Tracks radon, PM, CO2, VOCs, humidity and temperature.",
+   "q": "Airthings View Plus 2960 monitor",
+   "url": "https://www.amazon.com/dp/B097YW5Q72?tag=stickexplains-20",
+   "img": "images/airthings-view-plus.svg"
+  },
+  {
+   "id": "amazon-air-quality-monitor",
+   "cat": "climate",
+   "name": "Amazon Smart Air Quality Monitor",
+   "solve": "Not knowing when indoor air turns bad",
+   "why": "Alexa alerts for PM2.5, VOCs, CO, temperature and humidity.",
+   "q": "Amazon Smart Air Quality Monitor",
+   "url": "https://www.amazon.com/dp/B08W8KS8D3?tag=stickexplains-20",
+   "img": "images/amazon-air-quality-monitor.svg"
+  },
+  {
+   "id": "govee-air-quality-h5106",
+   "cat": "climate",
+   "name": "GoveeLife Smart Air Quality Monitor H5106",
+   "solve": "No quick read on particles and humidity",
+   "why": "LED PM2.5 display with WiFi app history and fast refresh.",
+   "q": "GoveeLife H5106 air quality monitor",
+   "url": "https://www.amazon.com/dp/B0BZV1XG6Y?tag=stickexplains-20",
+   "img": "images/govee-air-quality-h5106.svg"
+  },
+  {
+   "id": "moen-flo-34",
+   "cat": "climate",
+   "name": "Moen Flo 3/4-Inch Smart Water Shutoff 900-001",
+   "solve": "Hidden leaks that flood a whole home",
+   "why": "Monitors flow and can shut water off automatically.",
+   "q": "Moen Flo 900-001 3/4 inch smart shutoff",
+   "url": "https://www.amazon.com/dp/B00C03D01Q?tag=stickexplains-20",
+   "img": "images/moen-flo-34.svg"
+  },
+  {
+   "id": "yolink-leak-kit-4",
+   "cat": "climate",
+   "name": "YoLink Water Leak Starter Kit: Hub + 4 Leak Sensors",
+   "solve": "Leaks under sinks and appliances going unnoticed",
+   "why": "Long-range LoRa sensors with app, SMS and email alerts.",
+   "q": "YoLink hub 4 water leak sensors kit",
+   "url": "https://www.amazon.com/dp/B084WYB8PM?tag=stickexplains-20",
+   "img": "images/yolink-leak-kit-4.svg"
+  },
+  {
+   "id": "aqara-leak-sensor",
+   "cat": "climate",
+   "name": "Aqara Water Leak Sensor (Zigbee, Hub Required)",
+   "solve": "Small drips turning into cabinet damage",
+   "why": "Tiny sealed sensor that triggers Aqara automations and alerts.",
+   "q": "Aqara water leak sensor",
+   "url": "https://www.amazon.com/dp/B07D39MSZS?tag=stickexplains-20",
+   "img": "images/aqara-leak-sensor.svg"
+  },
+  {
+   "id": "ambient-weather-ws2902",
+   "cat": "climate",
+   "name": "Ambient Weather WS-2902 WiFi Smart Weather Station",
+   "solve": "Guessing yard rain, wind and temperature",
+   "why": "Outdoor array plus console with WiFi remote monitoring.",
+   "q": "Ambient Weather WS-2902 weather station",
+   "url": "https://www.amazon.com/dp/B01N5TEHLI?tag=stickexplains-20",
+   "img": "images/ambient-weather-ws2902.svg"
+  },
+  {
+   "id": "flair-smart-vent-6x10",
+   "cat": "climate",
+   "name": "Flair Smart Vent 6x10 (White)",
+   "solve": "One room always hotter or colder than the rest",
+   "why": "Motorized vent balances airflow room by room (Puck required).",
+   "q": "Flair Smart Vent 6x10 white",
+   "url": "https://www.amazon.com/dp/B07TJCMZ4T?tag=stickexplains-20",
+   "img": "images/flair-smart-vent-6x10.svg"
+  },
+  {
+   "id": "sensibo-sky",
+   "cat": "climate",
+   "name": "Sensibo Sky Smart AC Controller",
+   "solve": "Mini-split/window AC with no app control",
+   "why": "Adds app, schedules and voice control to a remote-controlled AC.",
+   "q": "Sensibo Sky smart AC controller",
+   "url": "https://www.amazon.com/dp/B07MTGD3D9?tag=stickexplains-20",
+   "img": "images/sensibo-sky.svg"
+  },
+  {
+   "id": "cielo-breez-max",
+   "cat": "climate",
+   "name": "Cielo Breez Max Smart AC Controller (Black)",
+   "solve": "Ductless AC you cannot control away from home",
+   "why": "WiFi thermostat control for mini-split, window and portable ACs.",
+   "q": "Cielo Breez Max black AC controller",
+   "url": "https://www.amazon.com/dp/B0C7VN8829?tag=stickexplains-20",
+   "img": "images/cielo-breez-max.svg"
+  }
+ ]
+}

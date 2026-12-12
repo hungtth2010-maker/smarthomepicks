@@ -1,0 +1,214 @@
+{
+ "products": [
+  {
+   "id": "blink-mini-2",
+   "cat": "security",
+   "name": "Blink Mini 2 Indoor Camera",
+   "solve": "You cannot see whether the pet, sitter, or front room is fine while you are out.",
+   "why": "A plug-in camera with spotlight and color night view gives phone alerts and two-way talk without battery charging.",
+   "q": "Blink Mini 2 indoor camera",
+   "url": "https://www.amazon.com/dp/B0BWWZXWPL?tag=stickexplains-20",
+   "img": "images/blink-mini-2.svg"
+  },
+  {
+   "id": "wyze-cam-v4",
+   "cat": "security",
+   "name": "Wyze Cam v4 2.5K Indoor/Outdoor Camera",
+   "solve": "A blurry, subscription-locked camera misses the detail you actually need after an incident.",
+   "why": "Sharp 2.5K video, color night vision, and local-recording options make it a strong budget watch camera.",
+   "q": "Wyze Cam v4 2.5K security camera",
+   "url": "https://www.amazon.com/dp/B0CJ9YX7DG?tag=stickexplains-20",
+   "img": "images/wyze-cam-v4.svg"
+  },
+  {
+   "id": "eufy-solocam-s220",
+   "cat": "security",
+   "name": "eufy SoloCam S220 Solar Outdoor Camera",
+   "solve": "Outdoor cameras die right when you forget to climb up and recharge them.",
+   "why": "Its solar panel tops up the battery and built-in storage records without a required monthly plan.",
+   "q": "eufy SoloCam S220 solar security camera",
+   "url": "https://www.amazon.com/dp/B0BZ55JZ4S?tag=stickexplains-20",
+   "img": "images/eufy-solocam-s220.svg"
+  },
+  {
+   "id": "tapo-c210",
+   "cat": "security",
+   "name": "TP-Link Tapo C210 2K Pan/Tilt Camera",
+   "solve": "A fixed camera stares at one corner while the baby or dog moves out of frame.",
+   "why": "Pan and tilt with motion tracking follows the action and stores clips on a microSD card.",
+   "q": "TP-Link Tapo C210 2K pan tilt camera",
+   "url": "https://www.amazon.com/dp/B09Y8TLP25?tag=stickexplains-20",
+   "img": "images/tapo-c210.svg"
+  },
+  {
+   "id": "nest-cam-indoor-3rd-gen",
+   "cat": "security",
+   "name": "Google Nest Cam Indoor Wired (3rd Gen)",
+   "solve": "Generic alerts tell you something moved but not whether it was a person, pet, or package.",
+   "why": "Google Home intelligent alerts and 2K video help you check the important moments fast.",
+   "q": "Google Nest Cam Indoor wired 3rd gen",
+   "url": "https://www.amazon.com/dp/B0FN7DLWGF?tag=stickexplains-20",
+   "img": "images/nest-cam-indoor-3rd-gen.svg"
+  },
+  {
+   "id": "blink-outdoor-4-2cam",
+   "cat": "security",
+   "name": "Blink Outdoor 4 Wireless Camera (2-Camera System)",
+   "solve": "Wiring cameras to the driveway and side yard is a weekend project nobody wants.",
+   "why": "Two battery cameras cover two blind spots with motion alerts and two-way talk.",
+   "q": "Blink Outdoor 4 2 camera system Sync Module",
+   "url": "https://www.amazon.com/dp/B0DHLSWJXL?tag=stickexplains-20",
+   "img": "images/blink-outdoor-4-2cam.svg"
+  },
+  {
+   "id": "arlo-pro-5s",
+   "cat": "security",
+   "name": "Arlo Pro 5S 2K Spotlight Camera",
+   "solve": "Weak Wi-Fi at the far corner of the house turns outdoor cameras into frozen frames.",
+   "why": "Dual-band Wi-Fi, 2K HDR, spotlight, and color night vision suit a premium single-camera spot.",
+   "q": "Arlo Pro 5S 2K spotlight camera",
+   "url": "https://www.amazon.com/dp/B0BL2262ML?tag=stickexplains-20",
+   "img": "images/arlo-pro-5s.svg"
+  },
+  {
+   "id": "reolink-argus-3-pro-solar",
+   "cat": "security",
+   "name": "Reolink Argus 3 Pro with Solar Panel",
+   "solve": "Monthly cloud fees quietly turn a cheap camera into a permanent bill.",
+   "why": "Solar charging, 5MP color night vision, and local storage keep watch without a required subscription.",
+   "q": "Reolink Argus 3 Pro solar panel camera",
+   "url": "https://www.amazon.com/dp/B0DQV4L955?tag=stickexplains-20",
+   "img": "images/reolink-argus-3-pro-solar.svg"
+  },
+  {
+   "id": "blink-video-doorbell",
+   "cat": "security",
+   "name": "Blink Video Doorbell (2nd Gen, Black)",
+   "solve": "Packages vanish from the porch while the doorbell chime tells you nothing.",
+   "why": "Head-to-toe HD view shows visitors and parcels, with long battery life and simple setup.",
+   "q": "Blink Video Doorbell 2nd gen black Sync Module",
+   "url": "https://www.amazon.com/dp/B0DGQZ8JZK?tag=stickexplains-20",
+   "img": "images/blink-video-doorbell.svg"
+  },
+  {
+   "id": "nest-doorbell-battery",
+   "cat": "security",
+   "name": "Google Nest Doorbell Battery (Snow)",
+   "solve": "No doorbell wiring means most video doorbells are a non-starter for renters.",
+   "why": "Battery power installs anywhere and Google Home alerts distinguish people from passing motion.",
+   "q": "Google Nest Doorbell battery Snow",
+   "url": "https://www.amazon.com/dp/B09GZQ1MHC?tag=stickexplains-20",
+   "img": "images/nest-doorbell-battery.svg"
+  },
+  {
+   "id": "eufy-doorbell-e340",
+   "cat": "security",
+   "name": "eufy Video Doorbell E340 Dual Camera",
+   "solve": "One lens sees the visitor's face but not the package left at their feet.",
+   "why": "Dual cameras watch head-to-toe and the doorstep, with local storage and no required monthly fee.",
+   "q": "eufy Video Doorbell E340 dual camera",
+   "url": "https://www.amazon.com/dp/B0CD7NT4Y9?tag=stickexplains-20",
+   "img": "images/eufy-doorbell-e340.svg"
+  },
+  {
+   "id": "yale-assure-lock-2-wifi",
+   "cat": "security",
+   "name": "Yale Assure Lock 2 with Wi-Fi and Keypad (Black Suede)",
+   "solve": "Spare keys for cleaners and guests get copied, lost, and never returned.",
+   "why": "Share codes instead, check the lock from your phone, and keep a backup key for peace of mind.",
+   "q": "Yale Assure Lock 2 Wi-Fi keypad black suede",
+   "url": "https://www.amazon.com/dp/B0B9HY3614?tag=stickexplains-20",
+   "img": "images/yale-assure-lock-2-wifi.svg"
+  },
+  {
+   "id": "august-wifi-smart-lock",
+   "cat": "security",
+   "name": "August Wi-Fi Smart Lock (Silver)",
+   "solve": "Renters cannot swap the deadbolt, so the front door stays dumb.",
+   "why": "It fits over the existing deadbolt inside, keeping your keys while adding app and auto-unlock control.",
+   "q": "August Wi-Fi Smart Lock silver AUG-SL05",
+   "url": "https://www.amazon.com/dp/B082VXK9CK?tag=stickexplains-20",
+   "img": "images/august-wifi-smart-lock.svg"
+  },
+  {
+   "id": "ultraloq-u-bolt-pro-wifi",
+   "cat": "security",
+   "name": "ULTRALOQ U-Bolt Pro WiFi Fingerprint Smart Lock",
+   "solve": "Typing codes with full hands at the front door is slow and easy to shoulder-surf.",
+   "why": "Fingerprint entry, anti-peep keypad, app access, and auto-lock cover the whole household.",
+   "q": "ULTRALOQ U-Bolt Pro WiFi fingerprint lock",
+   "url": "https://www.amazon.com/dp/B0C61DKKL8?tag=stickexplains-20",
+   "img": "images/ultraloq-u-bolt-pro-wifi.svg"
+  },
+  {
+   "id": "kwikset-halo-wifi",
+   "cat": "security",
+   "name": "Kwikset Halo Wi-Fi Touchscreen Smart Lock (Matte Black)",
+   "solve": "A hub-dependent lock adds another box, app, and point of failure.",
+   "why": "Built-in Wi-Fi, touchscreen codes for guests, and app control work with no hub required.",
+   "q": "Kwikset Halo Wi-Fi touchscreen matte black",
+   "url": "https://www.amazon.com/dp/B081FXQH96?tag=stickexplains-20",
+   "img": "images/kwikset-halo-wifi.svg"
+  },
+  {
+   "id": "aqara-door-window-sensor-p2",
+   "cat": "security",
+   "name": "Aqara Door and Window Sensor P2 (Matter over Thread)",
+   "solve": "You leave wondering whether the side door or a window was left open.",
+   "why": "Open/close alerts and automations run through Matter over Thread with a compatible border router.",
+   "q": "Aqara Door and Window Sensor P2 Matter Thread",
+   "url": "https://www.amazon.com/dp/B0BTL8B72D?tag=stickexplains-20",
+   "img": "images/aqara-door-window-sensor-p2.svg"
+  },
+  {
+   "id": "ring-alarm-contact-sensor-2nd-gen",
+   "cat": "security",
+   "name": "Ring Alarm Contact Sensor (2nd Gen)",
+   "solve": "One unmonitored back door or window undoes the rest of an alarm setup.",
+   "why": "A slim sensor adds instant door and window alerts to a Ring Alarm base station for years per battery.",
+   "q": "Ring Alarm Contact Sensor 2nd gen",
+   "url": "https://www.amazon.com/dp/B07ZB2QLC2?tag=stickexplains-20",
+   "img": "images/ring-alarm-contact-sensor-2nd-gen.svg"
+  },
+  {
+   "id": "first-alert-sc5-battery",
+   "cat": "security",
+   "name": "First Alert SC5 Battery Smart Smoke and CO Alarm",
+   "solve": "A smoke alarm that only beeps at home cannot warn you while you are away.",
+   "why": "Smoke and carbon monoxide detection with phone alerts and voice location warnings protects day and night.",
+   "q": "First Alert SC5 battery smart smoke carbon monoxide alarm",
+   "url": "https://www.amazon.com/dp/B0DS2W3794?tag=stickexplains-20",
+   "img": "images/first-alert-sc5-battery.svg"
+  },
+  {
+   "id": "chamberlain-myq-smart-garage-control",
+   "cat": "security",
+   "name": "Chamberlain myQ Smart Garage Control",
+   "solve": "Driving back to check whether the garage door closed wastes time and invites theft.",
+   "why": "Check and close the door from your phone and get alerts when it opens.",
+   "q": "Chamberlain myQ Smart Garage Control MYQ-G0401",
+   "url": "https://www.amazon.com/dp/B08GD3D9YJ?tag=stickexplains-20",
+   "img": "images/chamberlain-myq-smart-garage-control.svg"
+  },
+  {
+   "id": "meross-smart-garage-door-opener",
+   "cat": "security",
+   "name": "meross Smart Garage Door Opener Remote (MSG100HK)",
+   "solve": "A working garage opener without app control still leaves you guessing from the road.",
+   "why": "It adds HomeKit, Alexa, and Google control to many existing openers with no hub needed.",
+   "q": "meross Smart Garage Door Opener MSG100HK HomeKit",
+   "url": "https://www.amazon.com/dp/B084Z5QZR2?tag=stickexplains-20",
+   "img": "images/meross-smart-garage-door-opener.svg"
+  },
+  {
+   "id": "ring-floodlight-cam-wired-plus",
+   "cat": "security",
+   "name": "Ring Floodlight Cam Wired Plus Outdoor Camera — White",
+   "solve": "Lights up and records the driveway the moment motion is detected at night.",
+   "why": "Wired power means no battery swaps; floodlights plus two-way talk in one fixture.",
+   "q": "Ring Floodlight Cam Wired Plus outdoor camera White",
+   "url": "https://www.amazon.com/dp/B08F6GPQQ7?tag=stickexplains-20",
+   "img": "images/ring-floodlight-cam-wired-plus.svg"
+  }
+ ]
+}

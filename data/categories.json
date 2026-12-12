@@ -36,6 +36,31 @@
    "blurb": "Your home, on your phone"
   },
   {
+   "id": "lighting",
+   "name": "Smart Lighting",
+   "blurb": "Light that follows your day"
+  },
+  {
+   "id": "security",
+   "name": "Security & Cameras",
+   "blurb": "See who's there, from anywhere"
+  },
+  {
+   "id": "climate",
+   "name": "Climate, Air & Water",
+   "blurb": "Comfort you can set and forget"
+  },
+  {
+   "id": "entertainment",
+   "name": "Voice & Entertainment",
+   "blurb": "Ask, play, watch"
+  },
+  {
+   "id": "outdoor",
+   "name": "Outdoor & Garden",
+   "blurb": "The yard, on autopilot"
+  },
+  {
    "id": "books",
    "name": "Books",
    "blurb": "The stories behind the Shorts"

@@ -27,6 +27,106 @@
    "q": "OGGI stainless steel grease container 1 gallon strainer",
    "url": "https://www.amazon.com/dp/B0711FN8BG?tag=stickexplains-20",
    "img": "images/oggi-grease.svg"
+  },
+  {
+   "id": "ninja-af101-air-fryer",
+   "cat": "kitchen",
+   "name": "Ninja AF101 Air Fryer 4 Quart, Grey",
+   "solve": "Crispy food without heating the whole oven or deep frying",
+   "why": "Compact 4-in-1 fryer for quick weeknight meals for one or two",
+   "q": "Ninja AF101 Air Fryer 4 Quart, Grey",
+   "url": "https://www.amazon.com/dp/B07FDJMC9Q?tag=stickexplains-20",
+   "img": "images/ninja-af101-air-fryer.svg"
+  },
+  {
+   "id": "cosori-air-fryer-pro-le-5qt",
+   "cat": "kitchen",
+   "name": "COSORI Air Fryer Pro LE 5-Qt, Gray",
+   "solve": "Family-size batches that overflow a small air fryer",
+   "why": "5-quart square basket, presets and a shake reminder",
+   "q": "COSORI Air Fryer Pro LE 5-Qt, Gray",
+   "url": "https://www.amazon.com/dp/B0936FGLQS?tag=stickexplains-20",
+   "img": "images/cosori-air-fryer-pro-le-5qt.svg"
+  },
+  {
+   "id": "keurig-k-mini-black",
+   "cat": "kitchen",
+   "name": "Keurig K-Mini Single Serve Coffee Maker, Black",
+   "solve": "No counter space for a full coffee machine",
+   "why": "Slim single-serve brewer with cord storage for small kitchens",
+   "q": "Keurig K-Mini Single Serve Coffee Maker, Black",
+   "url": "https://www.amazon.com/dp/B07GV2S1GS?tag=stickexplains-20",
+   "img": "images/keurig-k-mini-black.svg"
+  },
+  {
+   "id": "fellow-stagg-ekg-pro-black",
+   "cat": "kitchen",
+   "name": "Fellow Stagg EKG Pro Electric Gooseneck Kettle, Matte Black",
+   "solve": "Pour-over coffee ruined by water at the wrong temperature",
+   "why": "Precise temperature control, scheduling and a brew timer",
+   "q": "Fellow Stagg EKG Pro Electric Gooseneck Kettle, Matte Black",
+   "url": "https://www.amazon.com/dp/B0BF7DXLBF?tag=stickexplains-20",
+   "img": "images/fellow-stagg-ekg-pro-black.svg"
+  },
+  {
+   "id": "etekcity-smart-food-scale",
+   "cat": "kitchen",
+   "name": "Etekcity Smart Food Kitchen Scale with Nutrition Calculator",
+   "solve": "Guessing portions and nutrition when cooking or meal prepping",
+   "why": "App tracks nutrients and calories as you weigh ingredients",
+   "q": "Etekcity Smart Food Kitchen Scale with Nutrition Calculator",
+   "url": "https://www.amazon.com/dp/B07FCZSC41?tag=stickexplains-20",
+   "img": "images/etekcity-smart-food-scale.svg"
+  },
+  {
+   "id": "anova-precision-cooker-3",
+   "cat": "kitchen",
+   "name": "Anova Culinary Sous Vide Precision Cooker 3.0 (WiFi)",
+   "solve": "Steak and chicken that come out over- or under-cooked",
+   "why": "WiFi precision cooking holds exact temperature for perfect doneness",
+   "q": "Anova Culinary Sous Vide Precision Cooker 3.0 (WiFi)",
+   "url": "https://www.amazon.com/dp/B0BQ9F56WV?tag=stickexplains-20",
+   "img": "images/anova-precision-cooker-3.svg"
+  },
+  {
+   "id": "amazon-echo-show-8-3rd-gen",
+   "cat": "kitchen",
+   "name": "Amazon Echo Show 8 (3rd Gen) Smart Display, Charcoal",
+   "solve": "Following recipes and timers with messy hands in the kitchen",
+   "why": "Voice-controlled display for recipes, timers and smart-home hub control",
+   "q": "Amazon Echo Show 8 (3rd Gen) Smart Display, Charcoal",
+   "url": "https://www.amazon.com/dp/B0BLS3Y632?tag=stickexplains-20",
+   "img": "images/amazon-echo-show-8-3rd-gen.svg"
+  },
+  {
+   "id": "google-nest-hub-2nd-gen-chalk",
+   "cat": "kitchen",
+   "name": "Google Nest Hub 7-inch Smart Display (2nd Gen), Chalk",
+   "solve": "Timers, recipes and controls scattered across phone apps",
+   "why": "Hands-free Google Assistant display for kitchen timers and home control",
+   "q": "Google Nest Hub 7-inch Smart Display (2nd Gen), Chalk",
+   "url": "https://www.amazon.com/dp/B0CLBN88HN?tag=stickexplains-20",
+   "img": "images/google-nest-hub-2nd-gen-chalk.svg"
+  },
+  {
+   "id": "brita-large-10cup-elite-pitcher",
+   "cat": "kitchen",
+   "name": "Brita Large 10-Cup Elite Water Filter Pitcher, White",
+   "solve": "Chlorine taste and contaminants in everyday tap water",
+   "why": "Elite filter pitcher for cleaner-tasting water without plumbing work",
+   "q": "Brita Large 10-Cup Elite Water Filter Pitcher, White",
+   "url": "https://www.amazon.com/dp/B0B3GK9RW6?tag=stickexplains-20",
+   "img": "images/brita-large-10cup-elite-pitcher.svg"
+  },
+  {
+   "id": "everydrop-filter-1-edr1rxd1",
+   "cat": "kitchen",
+   "name": "everydrop by Whirlpool Ice and Water Refrigerator Filter 1 EDR1RXD1",
+   "solve": "Stale-tasting fridge water and ice from an old filter",
+   "why": "Genuine Whirlpool filter restores fresh water and ice; check fit first",
+   "q": "everydrop by Whirlpool Ice and Water Refrigerator Filter 1 EDR1RXD1",
+   "url": "https://www.amazon.com/dp/B00UXG4WR8?tag=stickexplains-20",
+   "img": "images/everydrop-filter-1-edr1rxd1.svg"
   }
  ]
 }

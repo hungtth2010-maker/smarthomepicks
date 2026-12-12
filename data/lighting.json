@@ -1,0 +1,124 @@
+{
+ "products": [
+  {
+   "id": "philips-hue-essential-a19-4pack",
+   "cat": "lighting",
+   "name": "Philips Hue Essential Smart LED A19 Bulb, White and Color Ambiance, 4-Pack",
+   "solve": "Harsh overhead light that never matches the moment, from bright work light to a calm evening glow.",
+   "why": "Four color bulbs let you redo a whole room's mood by voice or schedule without touching a switch.",
+   "q": "Philips Hue Essential A19 White and Color Ambiance 4 pack",
+   "url": "https://www.amazon.com/dp/B0FMGP1P6W?tag=stickexplains-20",
+   "img": "images/philips-hue-essential-a19-4pack.svg"
+  },
+  {
+   "id": "govee-rgbic-strip-16-4ft",
+   "cat": "lighting",
+   "name": "Govee 16.4ft RGBIC LED Strip Lights H617A, App Control",
+   "solve": "A plain bedroom or desk corner that feels flat once the main light goes off.",
+   "why": "RGBIC shows several colors on one strip at once, with app scenes and music sync for instant ambience.",
+   "q": "Govee 16.4ft RGBIC LED strip lights H617A",
+   "url": "https://www.amazon.com/dp/B0991Q94KP?tag=stickexplains-20",
+   "img": "images/govee-rgbic-strip-16-4ft.svg"
+  },
+  {
+   "id": "govee-rgbic-floor-lamp-basic",
+   "cat": "lighting",
+   "name": "Govee RGBIC Floor Lamp Basic H6076, LED Corner Lamp",
+   "solve": "A dark corner with no room for a side table or a lamp with a bulky shade.",
+   "why": "This slim corner lamp washes the wall in segmented color and works with Alexa and Matter.",
+   "q": "Govee RGBIC Floor Lamp Basic H6076 corner lamp",
+   "url": "https://www.amazon.com/dp/B099WTN2TR?tag=stickexplains-20",
+   "img": "images/govee-rgbic-floor-lamp-basic.svg"
+  },
+  {
+   "id": "wyze-bulb-color-4pack",
+   "cat": "lighting",
+   "name": "Wyze Bulb Color 1100 Lumen A19 Smart Bulb, 4-Pack",
+   "solve": "Dull bulbs that make a room look tired and force you to get up to dim them.",
+   "why": "Bright 1100-lumen color bulbs with tunable white, timers, and no hub required.",
+   "q": "Wyze Bulb Color 1100 lumen A19 4 pack",
+   "url": "https://www.amazon.com/dp/B0CV9D6G1G?tag=stickexplains-20",
+   "img": "images/wyze-bulb-color-4pack.svg"
+  },
+  {
+   "id": "lifx-color-a19-1100-2pack",
+   "cat": "lighting",
+   "name": "LIFX Color A19 1100 Lumens Wi-Fi Smart Bulb, 2-Pack",
+   "solve": "Smart bulbs that look washed out when you actually want rich, saturated color.",
+   "why": "LIFX is known for vivid color and bright whites, with Matter and no hub needed.",
+   "q": "LIFX Color A19 1100 lumens 2 pack",
+   "url": "https://www.amazon.com/dp/B08FWH238Y?tag=stickexplains-20",
+   "img": "images/lifx-color-a19-1100-2pack.svg"
+  },
+  {
+   "id": "kasa-smart-bulb-kl125-4pack",
+   "cat": "lighting",
+   "name": "Kasa Smart Light Bulbs KL125P4, Full Color A19, 4-Pack",
+   "solve": "Wanting voice-controlled color in several lamps without buying a hub first.",
+   "why": "A dependable four-pack from TP-Link's Kasa line, with Alexa and Google Home control.",
+   "q": "Kasa Smart Light Bulbs KL125P4 4 pack",
+   "url": "https://www.amazon.com/dp/B08TB8Z5HF?tag=stickexplains-20",
+   "img": "images/kasa-smart-bulb-kl125-4pack.svg"
+  },
+  {
+   "id": "nanoleaf-shapes-black-hexagons-9pack",
+   "cat": "lighting",
+   "name": "Nanoleaf Shapes LED Wall Lights, Black Hexagons Smarter Kit 9 Pack",
+   "solve": "A blank wall behind a desk or sofa that art alone does not fix.",
+   "why": "Modular hexagons turn that wall into touchable, music-reactive light you can rearrange.",
+   "q": "Nanoleaf Shapes Black Hexagons Smarter Kit 9 pack",
+   "url": "https://www.amazon.com/dp/B0CCQ77BQW?tag=stickexplains-20",
+   "img": "images/nanoleaf-shapes-black-hexagons-9pack.svg"
+  },
+  {
+   "id": "philips-hue-lightstrip-plus-6ft",
+   "cat": "lighting",
+   "name": "Philips Hue Bluetooth Smart Lightstrip Plus 2m/6ft Base Kit",
+   "solve": "Under-cabinet and behind-furniture spots where a normal fixture simply cannot go.",
+   "why": "Hue's flexible strip bends into those gaps and joins the wider Hue ecosystem when you add a Bridge.",
+   "q": "Philips Hue Bluetooth Lightstrip Plus 6ft base kit 555334",
+   "url": "https://www.amazon.com/dp/B08CKJWSFS?tag=stickexplains-20",
+   "img": "images/philips-hue-lightstrip-plus-6ft.svg"
+  },
+  {
+   "id": "govee-tv-backlight-3-lite-55-65",
+   "cat": "lighting",
+   "name": "Govee TV Backlight 3 Lite, 11.8ft for 55-65 Inch TVs",
+   "solve": "Movie nights that strain your eyes because the bright screen sits in a dark room.",
+   "why": "A camera watches the screen and mirrors its colors onto the wall behind your TV.",
+   "q": "Govee TV Backlight 3 Lite 55-65 inch",
+   "url": "https://www.amazon.com/dp/B0CHS2BGHY?tag=stickexplains-20",
+   "img": "images/govee-tv-backlight-3-lite-55-65.svg"
+  },
+  {
+   "id": "cync-ge-a19-matter-4pack",
+   "cat": "lighting",
+   "name": "Cync GE A19 Smart LED Light Bulbs, Matter Compatible, 4 Pack",
+   "solve": "Smart bulbs locked to one assistant when your household mixes Alexa, Google, and Apple.",
+   "why": "Matter support plus millions of colors means these bulbs can grow with your setup.",
+   "q": "Cync GE A19 smart bulb Matter 4 pack",
+   "url": "https://www.amazon.com/dp/B0D8K1QFQH?tag=stickexplains-20",
+   "img": "images/cync-ge-a19-matter-4pack.svg"
+  },
+  {
+   "id": "amazon-basics-smart-a19-color-4pack",
+   "cat": "lighting",
+   "name": "Amazon Basics Smart A19 LED Light Bulb, Color Changing, 4-Pack",
+   "solve": "Trying smart lighting for the first time and not wanting a new app for every bulb.",
+   "why": "These pair with Alexa only, so setup stays inside the app Echo owners already use.",
+   "q": "Amazon Basics Smart A19 color changing 4 pack",
+   "url": "https://www.amazon.com/dp/B0CG5VZ8KT?tag=stickexplains-20",
+   "img": "images/amazon-basics-smart-a19-color-4pack.svg"
+  },
+  {
+   "id": "mr-beams-mb726-motion-nightlights-6pack",
+   "cat": "lighting",
+   "name": "Mr Beams MB726 Battery Powered Motion Sensing LED Night Light, 6-Pack",
+   "solve": "Dark hallways, stairs, and closets where fumbling for a switch is the nightly routine.",
+   "why": "Stick-anywhere battery lights turn on by motion, no wiring or outlet needed.",
+   "q": "Mr Beams MB726 motion sensing night light 6 pack",
+   "url": "https://www.amazon.com/dp/B00BCCNZ98?tag=stickexplains-20",
+   "img": "images/mr-beams-mb726-motion-nightlights-6pack.svg"
+  }
+ ]
+}
