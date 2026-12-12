@@ -16,7 +16,7 @@ for cat in meta['categories']:
         total += 1
         direct += 1 if p.get('url') else 0
         words = []
-        for w in re.findall(r'[a-z0-9]+', (p['name']+' '+p.get('solve','')+' '+p.get('why','')).lower()):
+        for w in re.findall(r'[a-z0-9]+', (p['name']+' '+p.get('q','')+' '+p['id'].replace('-',' ')+' '+p.get('solve','')+' '+p.get('why','')).lower()):
             if w not in STOP and w not in words:
                 words.append(w)
         e = {'id': p['id'], 'name': p['name'], 'cat': p['cat'], 'k': ' '.join(words),

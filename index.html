@@ -211,6 +211,7 @@
       .grid-note { color: var(--ink-soft); font-size: .9rem; margin: 16px 2px 0; }
       .more-wrap { text-align: center; margin-top: 22px; }
       .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font: inherit; font-weight: 800; font-size: .98rem; cursor: pointer; border-radius: 12px; padding: 11px 22px; min-height: 2.9rem; text-decoration: none; border: 1px solid transparent; }
+      .btn[hidden] { display: none; }
       .btn-primary { background: var(--teal); color: #fff; }
       @media (prefers-color-scheme: dark) { .btn-primary { color: #08222a; } }
       .btn-ghost { background: var(--surface); color: var(--ink); border-color: var(--line); box-shadow: var(--shadow); }
@@ -603,8 +604,8 @@
         if(state.collection){var ids=COLLECTIONS[state.collection]||[];
           list=ids.map(function(id){return SEARCH.find(function(p){return p.id===id;});}).filter(Boolean);}
         else if(state.cat!=="all"){list=list.filter(function(p){return p.cat===state.cat;});}
-        if(state.query){var terms=state.query.toLowerCase().split(/\s+/).filter(Boolean);
-          list=list.filter(function(p){var hay=(p.name+" "+p.k+" "+catName(p.cat)).toLowerCase();
+        if(state.query){var terms=state.query.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+          list=list.filter(function(p){var hay=(p.name+" "+p.k+" "+(p.q||"")+" "+p.id+" "+catName(p.cat)).toLowerCase().replace(/[^a-z0-9]+/g," ");
             return terms.every(function(t){return hay.indexOf(t)!==-1;});});}
         if(state.sort==="az")list.sort(function(a,b){return a.name.localeCompare(b.name);});
         if(state.sort==="za")list.sort(function(a,b){return b.name.localeCompare(a.name);});
