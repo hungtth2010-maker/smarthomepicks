@@ -1,0 +1,14 @@
+{
+ "products": [
+  {
+   "id": "emily-post",
+   "cat": "books",
+   "name": "Emily Post's Etiquette, The Centennial Edition",
+   "solve": "The book behind the 10% tipping rule from 1922.",
+   "why": "The etiquette reference behind the Tipping Short — how 10% became 20%.",
+   "q": "Emily Post's Etiquette Centennial Edition",
+   "url": "https://www.amazon.com/dp/1984859390?tag=stickexplains-20",
+   "img": "images/emily-post.svg"
+  }
+ ]
+}

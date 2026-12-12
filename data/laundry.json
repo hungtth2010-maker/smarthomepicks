@@ -1,0 +1,36 @@
+{
+ "products": [
+  {
+   "id": "hoses",
+   "cat": "laundry",
+   "featured": true,
+   "name": "Braided Stainless Steel Washing Machine Hoses (2-Pack)",
+   "solve": "Rubber supply hoses bulge and burst as they age — braided steel is the cheap insurance every laundry room needs.",
+   "why": "The star of our Washer Hose episode. Replace both the hot and cold lines in one go; look for 3/4-inch fittings and a 90-degree elbow for tight spaces.",
+   "q": "braided stainless steel washing machine hoses 2 pack",
+   "url": "https://www.amazon.com/dp/B0C139VQ6N?tag=stickexplains-20",
+   "img": "images/hoses.svg"
+  },
+  {
+   "id": "leak-sensor",
+   "cat": "laundry",
+   "featured": true,
+   "name": "Water Leak Alarm Sensor",
+   "solve": "Set it on the floor behind the washer — the moment water touches it, a loud alarm tells you before the puddle spreads.",
+   "why": "The second layer of the Washer Hose kit. Battery-powered, no wiring, no app required — it just has to be loud.",
+   "q": "water leak alarm sensor",
+   "url": "https://www.amazon.com/dp/B0B639K2HL?tag=stickexplains-20",
+   "img": "images/leak-sensor.svg"
+  },
+  {
+   "id": "shutoff-valve",
+   "cat": "laundry",
+   "featured": true,
+   "name": "Automatic Washing Machine Shutoff Valve with Leak Sensor",
+   "solve": "Detects a leak or a burst hose and cuts the water supply on its own — protection that works even when nobody is home.",
+   "why": "The third layer of the kit, and the one that saves the floor. Fits between the wall valves and the hoses; the washer plugs into the unit.",
+   "q": "washing machine automatic water shutoff valve leak sensor",
+   "img": "images/shutoff-valve.svg"
+  }
+ ]
+}

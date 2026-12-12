@@ -1,0 +1,60 @@
+{
+ "categories": [
+  {
+   "id": "laundry",
+   "name": "Laundry & Leak Protection",
+   "blurb": "Stop the flood before it starts"
+  },
+  {
+   "id": "kitchen",
+   "name": "Kitchen",
+   "blurb": "Counter and cabinet space, reclaimed"
+  },
+  {
+   "id": "cleaning",
+   "name": "Cleaning",
+   "blurb": "Less scrubbing, fewer buckets"
+  },
+  {
+   "id": "storage",
+   "name": "Storage & Organization",
+   "blurb": "Big stuff, small footprint"
+  },
+  {
+   "id": "bathroom",
+   "name": "Bathroom",
+   "blurb": "Small-bathroom storage and upgrades"
+  },
+  {
+   "id": "safety",
+   "name": "Home Safety & Light",
+   "blurb": "Small guards against big headaches"
+  },
+  {
+   "id": "smart",
+   "name": "Smart Home",
+   "blurb": "Your home, on your phone"
+  },
+  {
+   "id": "books",
+   "name": "Books",
+   "blurb": "The stories behind the Shorts"
+  }
+ ],
+ "collections": {
+  "laundry": [
+   "hoses",
+   "leak-sensor",
+   "shutoff-valve"
+  ],
+  "storage": [
+   "vacuum-bags",
+   "shoe-boxes",
+   "undersink"
+  ],
+  "bathroom": [
+   "shower-caddy",
+   "toilet-rack"
+  ]
+ }
+}

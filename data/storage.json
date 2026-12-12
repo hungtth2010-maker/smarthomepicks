@@ -1,0 +1,22 @@
+{
+ "products": [
+  {
+   "id": "vacuum-bags",
+   "cat": "storage",
+   "name": "Vacuum Storage Bags (Space Saver)",
+   "solve": "Comforters, winter coats, and spare bedding shrink to a flat stack that slides under the bed or onto a closet shelf.",
+   "why": "Seal, vacuum, done. The double-zip seal and a hand pump in the box are the two details worth paying for.",
+   "q": "vacuum storage bags space saver",
+   "img": "images/vacuum-bags.svg"
+  },
+  {
+   "id": "shoe-boxes",
+   "cat": "storage",
+   "name": "Clear Stackable Shoe Boxes",
+   "solve": "Shoes stop living in a pile by the door — each pair gets a clear, stackable box with a drop-front door.",
+   "why": "You see every pair at a glance, and the stack stays stable. Check the box length against your largest shoes before ordering a set.",
+   "q": "clear stackable shoe storage boxes",
+   "img": "images/shoe-boxes.svg"
+  }
+ ]
+}

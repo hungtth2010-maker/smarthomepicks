@@ -1,0 +1,63 @@
+{
+ "products": [
+  {
+   "id": "goveelife-leak",
+   "cat": "smart",
+   "name": "GoveeLife Smart Water Leak Detector 1s (3-Pack)",
+   "solve": "A leak texts you before it becomes a flood — even when you're not home.",
+   "why": "Pairs with the washer-hose picks: the hoses stop the leak, this one tells you about it.",
+   "q": "GoveeLife smart water leak detector 1s 3 pack",
+   "url": "https://www.amazon.com/dp/B0DQLDBXWF?tag=stickexplains-20",
+   "img": "images/goveelife-leak.svg"
+  },
+  {
+   "id": "kasa-plug",
+   "cat": "smart",
+   "name": "Kasa Smart Plug Mini (4-Pack)",
+   "solve": "Turn lamps, fans and the coffee maker on/off from your phone or by voice.",
+   "why": "The cheapest way into a smart home — schedules and timers included, no hub needed.",
+   "q": "Kasa smart plug mini 4 pack EP10P4",
+   "url": "https://www.amazon.com/dp/B091FXLMS8?tag=stickexplains-20",
+   "img": "images/kasa-plug.svg"
+  },
+  {
+   "id": "ring-doorbell",
+   "cat": "smart",
+   "name": "Ring Video Doorbell Wired",
+   "solve": "See who's at the door and talk to them from your phone.",
+   "why": "HD video, two-way talk and motion alerts — the doorbell most US streets already own.",
+   "q": "Ring Video Doorbell Wired",
+   "url": "https://www.amazon.com/dp/B08CKHPP52?tag=stickexplains-20",
+   "img": "images/ring-doorbell.svg"
+  },
+  {
+   "id": "schlage-lock",
+   "cat": "smart",
+   "name": "Schlage Encode Smart Wi-Fi Deadbolt (Satin Nickel)",
+   "solve": "Keyless entry with codes for family, guests and the cleaner — no spare key under the mat.",
+   "why": "Built-in Wi-Fi, Grade 1 security, and guest codes you can text.",
+   "q": "Schlage Encode smart Wi-Fi deadbolt satin nickel",
+   "url": "https://www.amazon.com/dp/B07HXFKMYR?tag=stickexplains-20",
+   "img": "images/schlage-lock.svg"
+  },
+  {
+   "id": "nest-thermostat",
+   "cat": "smart",
+   "name": "Google Nest Thermostat (Snow)",
+   "solve": "It turns itself down when you leave, so you stop heating an empty house.",
+   "why": "Energy Star certified, pays for itself in months on most US heating/cooling bills.",
+   "q": "Google Nest Thermostat Snow",
+   "url": "https://www.amazon.com/dp/B08HRPDYTP?tag=stickexplains-20",
+   "img": "images/nest-thermostat.svg"
+  },
+  {
+   "id": "roborock-vacuum",
+   "cat": "smart",
+   "name": "Roborock Q7 L5 Robot Vacuum and Mop",
+   "solve": "Floors cleaned every day without you touching a vacuum.",
+   "why": "Vacuum + mop in one, the best-selling robot vacuum on Amazon at a mid-range price.",
+   "q": "Roborock Q7 L5 Robot Vacuum and Mop",
+   "img": "images/roborock-vacuum.svg"
+  }
+ ]
+}

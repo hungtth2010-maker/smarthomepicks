@@ -1,0 +1,22 @@
+{
+ "products": [
+  {
+   "id": "spin-scrubber",
+   "cat": "cleaning",
+   "name": "Cordless Electric Spin Scrubber",
+   "solve": "A motorized brush does the elbow work on grout, tubs, and stovetops — with an extension handle so your knees and back sit this one out.",
+   "why": "Look for interchangeable brush heads and USB charging; the flat head is for floors, the corner head earns its keep in showers.",
+   "q": "electric spin scrubber cordless",
+   "img": "images/spin-scrubber.svg"
+  },
+  {
+   "id": "spray-mop",
+   "cat": "cleaning",
+   "name": "Spray Mop with Refillable Bottle",
+   "solve": "No bucket, no wringing: fill the bottle with your own cleaner, pull the trigger, and mop. The microfiber pad goes in the wash.",
+   "why": "The mop from our home-cleaning demos. A refillable bottle means no expensive proprietary refill cartridges, ever.",
+   "q": "spray mop refillable bottle",
+   "img": "images/spray-mop.svg"
+  }
+ ]
+}

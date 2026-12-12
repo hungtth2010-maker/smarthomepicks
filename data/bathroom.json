@@ -1,0 +1,22 @@
+{
+ "products": [
+  {
+   "id": "shower-caddy",
+   "cat": "bathroom",
+   "name": "No-Drill Adhesive Shower Caddy Shelves",
+   "solve": "Shampoo bottles leave the tub edge for wall shelves that stick on with adhesive — no drill, no holes, no rust-prone suction cups.",
+   "why": "A staple of our bathroom demos. Clean and dry the tile first, press, and wait a day before loading them up.",
+   "q": "adhesive shower caddy shelves no drill",
+   "img": "images/shower-caddy.svg"
+  },
+  {
+   "id": "toilet-rack",
+   "cat": "bathroom",
+   "name": "Over-the-Toilet Storage Rack (3-Tier)",
+   "solve": "The empty wall space above the tank becomes three shelves for towels, paper, and the plant every bathroom deserves.",
+   "why": "Measure from the tank top to your ceiling and check the crossbar clears your plumbing. Wall anchors keep it steady.",
+   "q": "over the toilet storage shelf 3 tier",
+   "img": "images/toilet-rack.svg"
+  }
+ ]
+}

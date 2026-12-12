@@ -1,0 +1,13 @@
+{
+ "products": [
+  {
+   "id": "led-lights",
+   "cat": "safety",
+   "name": "Motion-Sensor LED Light Bars (Rechargeable)",
+   "solve": "Under cabinets, in hallways, on stairs: light that switches itself on when you walk by and off when you leave.",
+   "why": "Stick-on magnetic mounts and USB charging — no electrician, no batteries to keep buying. Warm white is easier on sleepy eyes at 2 a.m.",
+   "q": "motion sensor LED light bar rechargeable",
+   "img": "images/led-lights.svg"
+  }
+ ]
+}

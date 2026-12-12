@@ -388,27 +388,38 @@
     </footer>
 
     <script>
-      var CATEGORIES = [], PRODUCTS = [], COLLECTIONS = {};
-      var PAGE = 24;
-      var state = { cat: "all", query: "", sort: "featured", collection: null, shown: PAGE };
-      var grid = document.getElementById("grid");
-      var chipsEl = document.getElementById("chips");
-      var catGrid = document.getElementById("catGrid");
-      var countLine = document.getElementById("countLine");
-      var searchEl = document.getElementById("search");
-      var sortEl = document.getElementById("sort");
-      var moreBtn = document.getElementById("showMore");
+      // Scalable catalog: data/index.json is a lightweight search index
+      // (id/name/category/keywords). Full product copy lives in per-category
+      // shards data/<category>.json, fetched on demand only for the page
+      // being rendered (24 at a time). Images are separate lazy-loaded files.
+      // Adding products = append to a shard + add image + run tools/build_index.py.
+      var CATEGORIES=[], SEARCH=[], COLLECTIONS={}, COUNTS={total:0,direct:0,search:0};
+      var shardCache={}, detailCache={};
+      var PAGE=24;
+      var params=new URLSearchParams(location.search);
+      var state={cat:params.get("cat")||"all",query:params.get("q")||"",
+                 sort:params.get("sort")||"featured",collection:null,shown:PAGE};
+      var grid=document.getElementById("grid"),chipsEl=document.getElementById("chips"),
+          catGrid=document.getElementById("catGrid"),countLine=document.getElementById("countLine"),
+          searchEl=document.getElementById("search"),sortEl=document.getElementById("sort"),
+          moreBtn=document.getElementById("showMore");
+      searchEl.value=state.query; sortEl.value=state.sort;
       function esc(t){return String(t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
       function catName(id){for(var i=0;i<CATEGORIES.length;i++)if(CATEGORIES[i].id===id)return CATEGORIES[i].name;return id;}
-      function catCount(id){return PRODUCTS.filter(function(p){return p.cat===id;}).length;}
+      function catCount(id){for(var i=0;i<CATEGORIES.length;i++)if(CATEGORIES[i].id===id)return CATEGORIES[i].count||0;return 0;}
       function amazonUrl(p){if(p.url)return p.url;return "https://www.amazon.com/s?k="+encodeURIComponent(p.q)+"&tag=stickexplains-20";}
+      function syncUrl(){
+        var p=new URLSearchParams();
+        if(state.cat!=="all")p.set("cat",state.cat);
+        if(state.query)p.set("q",state.query);
+        if(state.sort!=="featured")p.set("sort",state.sort);
+        history.replaceState(null,"",location.pathname+(p.toString()?"?"+p.toString():"")+location.hash);
+      }
       function fillCounts(){
-        var direct=PRODUCTS.filter(function(p){return p.url;}).length;
-        var search=PRODUCTS.length-direct;
-        document.getElementById("shopSub").textContent=PRODUCTS.length+" problem solvers, hand-picked.";
-        document.querySelectorAll("[data-total-count]").forEach(function(e){e.textContent=PRODUCTS.length;});
-        document.querySelectorAll("[data-direct-count]").forEach(function(e){e.textContent=direct;});
-        document.querySelectorAll("[data-search-count]").forEach(function(e){e.textContent=search;});
+        document.getElementById("shopSub").textContent=COUNTS.total+" problem solvers, hand-picked.";
+        document.querySelectorAll("[data-total-count]").forEach(function(e){e.textContent=COUNTS.total;});
+        document.querySelectorAll("[data-direct-count]").forEach(function(e){e.textContent=COUNTS.direct;});
+        document.querySelectorAll("[data-search-count]").forEach(function(e){e.textContent=COUNTS.search;});
       }
       function renderCats(){
         catGrid.innerHTML=CATEGORIES.map(function(c){
@@ -419,7 +430,7 @@
         catGrid.querySelectorAll("[data-cat]").forEach(function(b){b.addEventListener("click",function(){
           state.collection=null;state.shown=PAGE;
           state.cat=state.cat===this.getAttribute("data-cat")?"all":this.getAttribute("data-cat");
-          render();document.getElementById("shop").scrollIntoView({behavior:"smooth"});
+          syncUrl();render();document.getElementById("shop").scrollIntoView({behavior:"smooth"});
         });});
       }
       function renderChips(){
@@ -429,49 +440,64 @@
         chipsEl.innerHTML=html;
         chipsEl.querySelectorAll("[data-chip]").forEach(function(b){b.addEventListener("click",function(){
           var v=this.getAttribute("data-chip");state.collection=null;state.shown=PAGE;
-          state.cat=v==="clear-collection"?"all":v;render();
+          state.cat=v==="clear-collection"?"all":v;syncUrl();render();
         });});
       }
       function visible(){
-        var list=PRODUCTS.slice();
-        if(state.collection){var ids=COLLECTIONS[state.collection]||[];list=list.filter(function(p){return ids.indexOf(p.id)!==-1;});}
+        var list=SEARCH.slice();
+        if(state.collection){var ids=COLLECTIONS[state.collection]||[];
+          list=ids.map(function(id){return SEARCH.find(function(p){return p.id===id;});}).filter(Boolean);}
         else if(state.cat!=="all"){list=list.filter(function(p){return p.cat===state.cat;});}
-        if(state.query){var q=state.query.toLowerCase();list=list.filter(function(p){
-          return (p.name+" "+p.solve+" "+p.why+" "+catName(p.cat)).toLowerCase().indexOf(q)!==-1;});}
+        if(state.query){var terms=state.query.toLowerCase().split(/\s+/).filter(Boolean);
+          list=list.filter(function(p){var hay=(p.name+" "+p.k+" "+catName(p.cat)).toLowerCase();
+            return terms.every(function(t){return hay.indexOf(t)!==-1;});});}
         if(state.sort==="az")list.sort(function(a,b){return a.name.localeCompare(b.name);});
         if(state.sort==="za")list.sort(function(a,b){return b.name.localeCompare(a.name);});
         return list;
       }
+      function loadShard(cat){
+        if(!shardCache[cat])shardCache[cat]=fetch("data/"+encodeURIComponent(cat)+".json")
+          .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+          .then(function(d){d.products.forEach(function(p){detailCache[p.id]=p;});});
+        return shardCache[cat];
+      }
       function renderGrid(){
-        var list=visible();
-        var page=list.slice(0,state.shown);
+        var list=visible(), page=list.slice(0,state.shown);
         countLine.textContent="Showing "+page.length+" of "+list.length+" picks"+
-          (list.length!==PRODUCTS.length?" ("+PRODUCTS.length+" total)":"")+
+          (list.length!==COUNTS.total?" ("+COUNTS.total+" total)":"")+
           (state.collection?" · collection view":"")+
           (state.query?" · matching “"+state.query+"”":"");
         moreBtn.hidden=list.length<=state.shown;
         if(!list.length){grid.innerHTML='<div class="empty">No picks match that search yet. Try a shorter word — “leak”, “shoe”, “mop”.</div>';return;}
-        grid.innerHTML=page.map(function(p){
-          return '<article class="card">'+
-            '<div class="img-wrap"><img src="'+esc(p.img)+'" alt="Illustration of '+esc(p.name)+'" loading="lazy" decoding="async" />'+
-            (p.featured?'<span class="badge">Washer Hose episode pick</span>':"")+'</div>'+
-            '<div class="card-body"><span class="cat">'+esc(catName(p.cat))+'</span>'+
-            '<h3>'+esc(p.name)+'</h3><p class="solve">'+esc(p.solve)+'</p><p class="why">'+esc(p.why)+'</p>'+
-            '<div class="buy"><a class="btn-amazon" href="'+esc(amazonUrl(p))+'" target="_blank" rel="'+(p.url?"noopener sponsored nofollow":"noopener")+'">View on Amazon</a>'+
-            (p.url?'<p class="aff-note">Affiliate link — as an Amazon Associate I earn from qualifying purchases.</p>':"")+'</div>'+
-            '</div></article>';
-        }).join("");
+        var cats=[...new Set(page.map(function(p){return p.cat;}))];
+        Promise.all(cats.map(loadShard)).then(function(){
+          grid.innerHTML=page.map(function(e){
+            var p=Object.assign({},e,detailCache[e.id]||{});
+            return '<article class="card">'+
+              '<div class="img-wrap"><img src="'+esc(p.img)+'" alt="Illustration of '+esc(p.name)+'" loading="lazy" decoding="async" />'+
+              (p.featured?'<span class="badge">Washer Hose episode pick</span>':"")+'</div>'+
+              '<div class="card-body"><span class="cat">'+esc(catName(p.cat))+'</span>'+
+              '<h3>'+esc(p.name)+'</h3><p class="solve">'+esc(p.solve||"")+'</p><p class="why">'+esc(p.why||"")+'</p>'+
+              '<div class="buy"><a class="btn-amazon" href="'+esc(amazonUrl(p))+'" target="_blank" rel="'+(p.url?"noopener sponsored nofollow":"noopener")+'">View on Amazon</a>'+
+              (p.url?'<p class="aff-note">Affiliate link — as an Amazon Associate I earn from qualifying purchases.</p>':"")+'</div>'+
+              '</div></article>';
+          }).join("");
+        }).catch(function(){grid.innerHTML='<div class="empty">The picks could not load just now. Please refresh the page.</div>';});
       }
       function render(){renderCats();renderChips();renderGrid();}
-      searchEl.addEventListener("input",function(){state.query=this.value.trim();state.shown=PAGE;renderGrid();});
-      sortEl.addEventListener("change",function(){state.sort=this.value;state.shown=PAGE;renderGrid();});
+      var debounce;
+      searchEl.addEventListener("input",function(){clearTimeout(debounce);var v=this.value.trim();
+        debounce=setTimeout(function(){state.query=v;state.shown=PAGE;syncUrl();renderGrid();},150);});
+      sortEl.addEventListener("change",function(){state.sort=this.value;state.shown=PAGE;syncUrl();renderGrid();});
       moreBtn.addEventListener("click",function(){state.shown+=PAGE;renderGrid();});
       document.querySelectorAll("[data-collect]").forEach(function(b){b.addEventListener("click",function(){
-        state.collection=this.getAttribute("data-collect");state.cat="all";state.shown=PAGE;render();
+        state.collection=this.getAttribute("data-collect");state.cat="all";state.shown=PAGE;syncUrl();render();
         document.getElementById("shop").scrollIntoView({behavior:"smooth"});
       });});
-      fetch("products.json").then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
-        .then(function(d){CATEGORIES=d.categories;PRODUCTS=d.products;COLLECTIONS=d.collections;fillCounts();render();})
+      fetch("data/index.json").then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+        .then(function(d){CATEGORIES=d.categories;SEARCH=d.search;COLLECTIONS=d.collections;COUNTS=d.counts;
+          if(state.cat!=="all"&&!CATEGORIES.some(function(c){return c.id===state.cat;}))state.cat="all";
+          fillCounts();render();})
         .catch(function(){grid.innerHTML='<div class="empty">The picks could not load just now. Please refresh the page.</div>';});
     </script>
   </body>
