@@ -311,13 +311,14 @@
    "img": "images/airthings-wave-plus-2930.svg"
   },
   {
-   "id": "phyn-plus-2nd-gen",
+   "id": "zooz-titan-zac36",
    "cat": "climate",
-   "name": "Phyn Plus Smart Water Assistant and Shutoff (2nd Gen)",
-   "solve": "A hidden plumbing leak that keeps running until someone gets home.",
-   "why": "Pressure-wave monitoring with leak alerts and automatic main-line shutoff.",
-   "q": "Phyn Plus 2nd Gen smart water assistant shutoff",
-   "img": "images/phyn-plus-2nd-gen.svg"
+   "name": "Zooz Titan ZAC36 Z-Wave Long Range Water Valve Actuator with Leak Probe",
+   "solve": "A leak anywhere in the house keeps flowing from the main until someone gets home to close the shutoff by hand.",
+   "why": "Clamp-on motorized actuator retrofits your existing quarter-turn ball valve — no pipe cutting, no plumber. The included wired leak probe closes the valve even with no hub or internet; app control and wireless-sensor automation need a compatible Z-Wave hub (sold separately).",
+   "q": "Zooz Titan ZAC36 water valve actuator",
+   "img": "images/zooz-titan-zac36.svg",
+   "url": "https://www.amazon.com/dp/B09G82YM3B?tag=stickexplains-20"
   }
  ]
 }

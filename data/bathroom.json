@@ -3,20 +3,22 @@
   {
    "id": "shower-caddy",
    "cat": "bathroom",
-   "name": "No-Drill Adhesive Shower Caddy Shelves",
-   "solve": "Shampoo bottles leave the tub edge for wall shelves that stick on with adhesive — no drill, no holes, no rust-prone suction cups.",
-   "why": "A staple of our bathroom demos. Clean and dry the tile first, press, and wait a day before loading them up.",
-   "q": "adhesive shower caddy shelves no drill",
-   "img": "images/shower-caddy.svg"
+   "name": "KINCMAX Premium Shower Caddy 2-Pack, Matte Black",
+   "solve": "Shampoo bottles leave the tub edge for two adhesive stainless-steel shelves — no drill, no holes, no rust-prone suction cups.",
+   "why": "Rustproof open-wire shelves hold up to 15 lb each and drain freely, with hooks for razors and loofahs. Clean and dry smooth tile first, press, and wait a day before loading.",
+   "q": "KINCMAX Premium Shower Caddy 2-Pack Adhesive No Drill Matte Black",
+   "img": "images/shower-caddy.svg",
+   "url": "https://www.amazon.com/dp/B08LKVM3D1?tag=stickexplains-20"
   },
   {
    "id": "toilet-rack",
    "cat": "bathroom",
-   "name": "Over-the-Toilet Storage Rack (3-Tier)",
-   "solve": "The empty wall space above the tank becomes three shelves for towels, paper, and the plant every bathroom deserves.",
-   "why": "Measure from the tank top to your ceiling and check the crossbar clears your plumbing. Wall anchors keep it steady.",
-   "q": "over the toilet storage shelf 3 tier",
-   "img": "images/toilet-rack.svg"
+   "name": "SONGMICS 3-Tier Over-The-Toilet Storage, Cloud White (UBTS01WT)",
+   "solve": "The empty wall space above the tank becomes three bamboo shelves for towels, paper, and the plant every bathroom deserves.",
+   "why": "Adjustable shelf and bottom bar fit most toilets, with hooks, a toilet-paper holder, and an anti-tip kit. Measure from the tank top to your ceiling first.",
+   "q": "SONGMICS Over The Toilet Storage 3-Tier UBTS01WT Cloud White",
+   "img": "images/toilet-rack.svg",
+   "url": "https://www.amazon.com/dp/B07TBDS9BC?tag=stickexplains-20"
   },
   {
    "id": "withings-body-smart-white",

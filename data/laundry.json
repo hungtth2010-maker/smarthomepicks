@@ -26,11 +26,12 @@
    "id": "shutoff-valve",
    "cat": "laundry",
    "featured": true,
-   "name": "Automatic Washing Machine Shutoff Valve with Leak Sensor",
+   "name": "FloodStop FS3/4H-90 Washing Machine Leak Detector Kit, 3/4\" 90° Hot & Cold Valves",
    "solve": "Detects a leak or a burst hose and cuts the water supply on its own — protection that works even when nobody is home.",
-   "why": "The third layer of the kit, and the one that saves the floor. Fits between the wall valves and the hoses; the washer plugs into the unit.",
-   "q": "washing machine automatic water shutoff valve leak sensor",
-   "img": "images/shutoff-valve.svg"
+   "why": "Floor sensor trips motorized solid-brass ball valves on both hot and cold supplies, with an 87 dB alarm. Valves thread onto existing 3/4-inch laundry valves — no soldering. Local alarm only; no app or phone alerts.",
+   "q": "FloodStop FS3/4H-90 washing machine leak detector kit",
+   "img": "images/shutoff-valve.svg",
+   "url": "https://www.amazon.com/dp/B00PM9A3TC?tag=stickexplains-20"
   },
   {
    "id": "comfee-portable-washer-16-gray",

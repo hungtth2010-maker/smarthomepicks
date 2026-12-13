@@ -3,11 +3,12 @@
   {
    "id": "led-lights",
    "cat": "safety",
-   "name": "Motion-Sensor LED Light Bars (Rechargeable)",
+   "name": "EZVALO 8\" Rechargeable Motion Sensor Light Bars, 30 LED, 3-Pack (White)",
    "solve": "Under cabinets, in hallways, on stairs: light that switches itself on when you walk by and off when you leave.",
-   "why": "Stick-on magnetic mounts and USB charging — no electrician, no batteries to keep buying. Warm white is easier on sleepy eyes at 2 a.m.",
-   "q": "motion sensor LED light bar rechargeable",
-   "img": "images/led-lights.svg"
+   "why": "Three slim rechargeable bars with magnetic mounts, dimming, and three color temperatures — no electrician, no batteries to keep buying. Motion mode triggers in low light; indoor use.",
+   "q": "EZVALO 8 inch motion sensor light 3 pack rechargeable",
+   "img": "images/led-lights.svg",
+   "url": "https://www.amazon.com/dp/B0D3BZ8F9V?tag=stickexplains-20"
   },
   {
    "id": "kidde-smart-smoke-co-ring-hardwired-rgcuar",

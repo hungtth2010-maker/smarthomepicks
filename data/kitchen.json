@@ -3,20 +3,22 @@
   {
    "id": "dish-rack",
    "cat": "kitchen",
-   "name": "Roll-Up Dish Drying Rack (Over the Sink)",
+   "name": "Seropy Roll-Up Dish Drying Rack, 17.5\" × 11.8\" — Gray (1-Pack)",
    "solve": "Dishes dry over the sink instead of eating half your counter — then the rack rolls up and disappears into a drawer.",
-   "why": "Doubles as a trivet and a produce-rinsing station. Stainless rods with silicone edges grip the sink without scratching.",
-   "q": "roll up dish drying rack over sink",
-   "img": "images/dish-rack.svg"
+   "why": "15 silicone-fixed stainless tubes with a stated 33 lb load limit; heat-resistant silicone doubles as a trivet. Sized for sink openings up to about 16.5 inches — measure first.",
+   "q": "Seropy roll up dish drying rack 17.5 x 11.8 gray",
+   "img": "images/dish-rack.svg",
+   "url": "https://www.amazon.com/dp/B08S6M3NXV?tag=stickexplains-20"
   },
   {
    "id": "undersink",
    "cat": "kitchen",
-   "name": "Under-Sink Organizer with Sliding Basket",
-   "solve": "Turns the pipe-tangled cave under the sink into two tidy tiers — the lower basket slides out so nothing hides at the back.",
-   "why": "Measure your cabinet height and pipe layout first; the two-tier frame is built to work around standard plumbing.",
-   "q": "under sink organizer sliding basket",
-   "img": "images/undersink.svg"
+   "name": "REALINN L-Shaped 2-Tier Pull-Out Under-Sink Organizer — White, 2-Pack",
+   "solve": "Turns the pipe-tangled cave under the sink into two tidy tiers — the lower basket slides out so nothing hides at the back. Two organizers cover kitchen and bathroom.",
+   "why": "L-shaped frame with a narrow top basket that mounts left or right to clear plumbing; metal frame rated 50 lbs. Measure cabinet height and pipe layout first.",
+   "q": "REALINN under sink organizer 2 tier pull out white 2 pack",
+   "img": "images/undersink.svg",
+   "url": "https://www.amazon.com/dp/B0CFQFMC4F?tag=stickexplains-20"
   },
   {
    "id": "oggi-grease",

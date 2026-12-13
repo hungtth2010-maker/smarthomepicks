@@ -3,20 +3,22 @@
   {
    "id": "spin-scrubber",
    "cat": "cleaning",
-   "name": "Cordless Electric Spin Scrubber",
+   "name": "Leebein Electric Spin Scrubber, 8 Brush Heads, White (ANS-8050)",
    "solve": "A motorized brush does the elbow work on grout, tubs, and stovetops — with an extension handle so your knees and back sit this one out.",
-   "why": "Look for interchangeable brush heads and USB charging; the flat head is for floors, the corner head earns its keep in showers.",
-   "q": "electric spin scrubber cordless",
-   "img": "images/spin-scrubber.svg"
+   "why": "Telescopic handle adjusts 12–54 inches, 8 interchangeable heads cover flat, corner, and glass surfaces, two speeds, IPX7, about 90 minutes per USB-C charge.",
+   "q": "Leebein Electric Spin Scrubber Cordless 8 Brush Heads Extension Handle ANS-8050",
+   "img": "images/spin-scrubber.svg",
+   "url": "https://www.amazon.com/dp/B09P51V2LH?tag=stickexplains-20"
   },
   {
    "id": "spray-mop",
    "cat": "cleaning",
-   "name": "Spray Mop with Refillable Bottle",
+   "name": "O-Cedar ProMist MAX Microfiber Spray Mop, Red",
    "solve": "No bucket, no wringing: fill the bottle with your own cleaner, pull the trigger, and mop. The microfiber pad goes in the wash.",
-   "why": "The mop from our home-cleaning demos. A refillable bottle means no expensive proprietary refill cartridges, ever.",
-   "q": "spray mop refillable bottle",
-   "img": "images/spray-mop.svg"
+   "why": "Dual-sided head flips 180 degrees to double the cleaning area, and a refillable bottle means no expensive proprietary refill cartridges, ever. Cleaner not included.",
+   "q": "O-Cedar ProMist MAX Microfiber Spray Mop Refillable Bottle Red",
+   "img": "images/spray-mop.svg",
+   "url": "https://www.amazon.com/dp/B01MYNBGQJ?tag=stickexplains-20"
   },
   {
    "id": "irobot-roomba-j7-plus",

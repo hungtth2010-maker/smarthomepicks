@@ -3,20 +3,22 @@
   {
    "id": "vacuum-bags",
    "cat": "storage",
-   "name": "Vacuum Storage Bags (Space Saver)",
+   "name": "Spacesaver Vacuum Storage Bags, Variety 10-Pack with Electric Pump (4 Medium, 3 Large, 3 XL)",
    "solve": "Comforters, winter coats, and spare bedding shrink to a flat stack that slides under the bed or onto a closet shelf.",
-   "why": "Seal, vacuum, done. The double-zip seal and a hand pump in the box are the two details worth paying for.",
-   "q": "vacuum storage bags space saver",
-   "img": "images/vacuum-bags.svg"
+   "why": "Double-zip seal plus triple-seal turbo valve, thick reusable bags, and a medium/large/XL mix so one set covers clothes through comforters. Pump included.",
+   "q": "Spacesaver vacuum storage bags variety 10 pack electric pump",
+   "img": "images/vacuum-bags.svg",
+   "url": "https://www.amazon.com/dp/B08HQTVGB5?tag=stickexplains-20"
   },
   {
    "id": "shoe-boxes",
    "cat": "storage",
-   "name": "Clear Stackable Shoe Boxes",
+   "name": "Kuject X-Large Clear Stackable Shoe Boxes, 12-Pack — Black",
    "solve": "Shoes stop living in a pile by the door — each pair gets a clear, stackable box with a drop-front door.",
-   "why": "You see every pair at a glance, and the stack stays stable. Check the box length against your largest shoes before ordering a set.",
-   "q": "clear stackable shoe storage boxes",
-   "img": "images/shoe-boxes.svg"
+   "why": "X-Large boxes rated for men’s shoes up to size 11 and women’s up to 12, ventilated backs, stable stacking. Assembly required; check box length against your largest shoes.",
+   "q": "Kuject X-Large shoe storage boxes 12 pack clear stackable black",
+   "img": "images/shoe-boxes.svg",
+   "url": "https://www.amazon.com/dp/B09VC2TWQ8?tag=stickexplains-20"
   },
   {
    "id": "vtopmart-drawer-organizers-25pcs",
