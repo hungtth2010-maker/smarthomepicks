@@ -1,313 +1,314 @@
 {
- "products": [
-  {
-   "id": "goveelife-leak",
-   "cat": "smart",
-   "name": "GoveeLife Smart Water Leak Detector 1s (3-Pack)",
-   "solve": "A leak texts you before it becomes a flood — even when you're not home.",
-   "why": "Pairs with the washer-hose picks: the hoses stop the leak, this one tells you about it.",
-   "q": "GoveeLife smart water leak detector 1s 3 pack",
-   "url": "https://www.amazon.com/dp/B0DQLDBXWF?tag=stickexplains-20",
-   "img": "images/goveelife-leak.svg"
-  },
-  {
-   "id": "kasa-plug",
-   "cat": "smart",
-   "name": "Kasa Smart Plug Mini (4-Pack)",
-   "solve": "Turn lamps, fans and the coffee maker on/off from your phone or by voice.",
-   "why": "The cheapest way into a smart home — schedules and timers included, no hub needed.",
-   "q": "Kasa smart plug mini 4 pack EP10P4",
-   "url": "https://www.amazon.com/dp/B091FXLMS8?tag=stickexplains-20",
-   "img": "images/kasa-plug.svg"
-  },
-  {
-   "id": "ring-doorbell",
-   "cat": "smart",
-   "name": "Ring Video Doorbell Wired",
-   "solve": "See who's at the door and talk to them from your phone.",
-   "why": "HD video, two-way talk and motion alerts — the doorbell most US streets already own.",
-   "q": "Ring Video Doorbell Wired",
-   "url": "https://www.amazon.com/dp/B08CKHPP52?tag=stickexplains-20",
-   "img": "images/ring-doorbell.svg"
-  },
-  {
-   "id": "schlage-lock",
-   "cat": "smart",
-   "name": "Schlage Encode Smart Wi-Fi Deadbolt (Satin Nickel)",
-   "solve": "Keyless entry with codes for family, guests and the cleaner — no spare key under the mat.",
-   "why": "Built-in Wi-Fi, Grade 1 security, and guest codes you can text.",
-   "q": "Schlage Encode smart Wi-Fi deadbolt satin nickel",
-   "url": "https://www.amazon.com/dp/B07HXFKMYR?tag=stickexplains-20",
-   "img": "images/schlage-lock.svg"
-  },
-  {
-   "id": "nest-thermostat",
-   "cat": "smart",
-   "name": "Google Nest Thermostat (Snow)",
-   "solve": "It turns itself down when you leave, so you stop heating an empty house.",
-   "why": "Energy Star certified, pays for itself in months on most US heating/cooling bills.",
-   "q": "Google Nest Thermostat Snow",
-   "url": "https://www.amazon.com/dp/B08HRPDYTP?tag=stickexplains-20",
-   "img": "images/nest-thermostat.svg"
-  },
-  {
-   "id": "roborock-vacuum",
-   "cat": "smart",
-   "name": "Roborock Q7 L5 Robot Vacuum and Mop",
-   "solve": "Floors cleaned every day without you touching a vacuum.",
-   "why": "Vacuum + mop in one, the best-selling robot vacuum on Amazon at a mid-range price.",
-   "q": "Roborock Q7 L5 Robot Vacuum and Mop",
-   "img": "images/roborock-vacuum.svg"
-  },
-  {
-   "id": "kasa-smart-plug-power-strip-kp303",
-   "cat": "smart",
-   "name": "Kasa Smart Plug Power Strip KP303, 3 Outlets and 2 USB Ports",
-   "solve": "A desk or bedside cluster where every device needs its own timer or voice switch.",
-   "why": "Three individually controlled outlets plus two USB ports, with surge protection built in.",
-   "q": "Kasa Smart Plug Power Strip KP303",
-   "url": "https://www.amazon.com/dp/B083JKSSR5?tag=stickexplains-20",
-   "img": "images/kasa-smart-plug-power-strip-kp303.svg"
-  },
-  {
-   "id": "kasa-smart-dimmer-hs220",
-   "cat": "smart",
-   "name": "Kasa Smart Dimmer Switch HS220, Single Pole, Needs Neutral Wire",
-   "solve": "Ceiling lights stuck at full blast because the wall switch cannot dim or schedule.",
-   "why": "Swap the switch once and dim, schedule, or voice-control the lights you already own.",
-   "q": "Kasa Smart Dimmer Switch HS220",
-   "url": "https://www.amazon.com/dp/B079775ZZQ?tag=stickexplains-20",
-   "img": "images/kasa-smart-dimmer-hs220.svg"
-  },
-  {
-   "id": "lutron-caseta-dimmer-starter-kit",
-   "cat": "smart",
-   "name": "Lutron Caseta Original Smart Dimmer Switch Starter Kit P-BDG-PKG1W",
-   "solve": "Older homes with no neutral wire, where most smart switches will not work.",
-   "why": "Caseta needs no neutral and includes the hub and Pico remote for a reliable 3-way setup.",
-   "q": "Lutron Caseta dimmer starter kit P-BDG-PKG1W",
-   "url": "https://www.amazon.com/dp/B00MXCRAX8?tag=stickexplains-20",
-   "img": "images/lutron-caseta-dimmer-starter-kit.svg"
-  },
-  {
-   "id": "leviton-decora-smart-dimmer-d26hd",
-   "cat": "smart",
-   "name": "Leviton Decora Smart Dimmer Switch Wi-Fi 2nd Gen D26HD-2RW",
-   "solve": "A dimmer that looks out of place next to the Decora switches already on your wall.",
-   "why": "It matches the Decora look and adds Matter, Alexa, Google, and Apple Home control.",
-   "q": "Leviton Decora Smart Dimmer D26HD-2RW",
-   "url": "https://www.amazon.com/dp/B08RRM8VH5?tag=stickexplains-20",
-   "img": "images/leviton-decora-smart-dimmer-d26hd.svg"
-  },
-  {
-   "id": "amazon-smart-plug",
-   "cat": "smart",
-   "name": "Amazon Smart Plug, Works with Alexa",
-   "solve": "A lamp, fan, or coffee maker you keep wishing Alexa could switch for you.",
-   "why": "Amazon's own plug sets up in the Alexa app with schedules and routines, no extra hub.",
-   "q": "Amazon Smart Plug works with Alexa",
-   "url": "https://www.amazon.com/dp/B089DR29T6?tag=stickexplains-20",
-   "img": "images/amazon-smart-plug.svg"
-  },
-  {
-   "id": "tapo-p125m-matter-plug-3pack",
-   "cat": "smart",
-   "name": "TP-Link Tapo P125M Matter Smart Plug Mini, 3-Pack",
-   "solve": "Smart plugs that only talk to one ecosystem when you use Apple Home and Alexa together.",
-   "why": "Matter support covers Apple Home, Alexa, and Google Home in a compact 15A mini plug.",
-   "q": "Tapo P125M Matter smart plug 3 pack",
-   "url": "https://www.amazon.com/dp/B0BXMNJDW3?tag=stickexplains-20",
-   "img": "images/tapo-p125m-matter-plug-3pack.svg"
-  },
-  {
-   "id": "meross-smart-plug-mini-4pack",
-   "cat": "smart",
-   "name": "meross Smart Plug Mini MSS110HK, HomeKit Compatible, 4 Pack",
-   "solve": "Apple Home households where most budget plugs simply will not show up in the Home app.",
-   "why": "These support HomeKit and Siri alongside Alexa and Google, with timers and no hub.",
-   "q": "meross Smart Plug Mini MSS110HK 4 pack",
-   "url": "https://www.amazon.com/dp/B084JHJBQT?tag=stickexplains-20",
-   "img": "images/meross-smart-plug-mini-4pack.svg"
-  },
-  {
-   "id": "switchbot-bot-white",
-   "cat": "smart",
-   "name": "SwitchBot Bot Smart Switch Button Pusher, White",
-   "solve": "Rentals and odd buttons where you cannot rewire a switch or replace an appliance.",
-   "why": "A tiny robot finger physically presses the switch or button on a timer or by app.",
-   "q": "SwitchBot Bot smart switch button pusher white",
-   "url": "https://www.amazon.com/dp/B07B7NXV4R?tag=stickexplains-20",
-   "img": "images/switchbot-bot-white.svg"
-  },
-  {
-   "id": "switchbot-blind-tilt",
-   "cat": "smart",
-   "name": "SwitchBot Blind Tilt Motorized Blinds Kit — Solar Powered",
-   "solve": "Motorizes existing venetian blinds so they open with sunrise and close for afternoon glare.",
-   "why": "No new blinds to buy; light sensing plus schedules, hub adds voice control.",
-   "q": "SwitchBot Blind Tilt motorized blinds solar",
-   "url": "https://www.amazon.com/dp/B0BMLFZ4CP?tag=stickexplains-20",
-   "img": "images/switchbot-blind-tilt.svg"
-  },
-  {
-   "id": "aqara-mini-switch",
-   "cat": "smart",
-   "name": "Aqara Wireless Mini Switch Smart Button (Zigbee)",
-   "solve": "Puts a physical press/double-press/long-press button by the bed or door for lights and scenes.",
-   "why": "Tiny, battery lasts ages, works with HomeKit/Google/Alexa via an Aqara hub (required).",
-   "q": "Aqara wireless mini switch Zigbee smart button",
-   "url": "https://www.amazon.com/dp/B07D19YXND?tag=stickexplains-20",
-   "img": "images/aqara-mini-switch.svg"
-  },
-  {
-   "id": "aeotec-smartthings-hub",
-   "cat": "smart",
-   "name": "Aeotec Smart Home Hub for SmartThings (Z-Wave, Zigbee, Matter)",
-   "solve": "Unifies Zigbee, Z-Wave and Matter devices into one SmartThings automation system.",
-   "why": "The hub to pick when devices outgrow a single brand's app.",
-   "q": "Aeotec Smart Home Hub SmartThings Z-Wave Zigbee Matter",
-   "url": "https://www.amazon.com/dp/B08TWDNQ5Q?tag=stickexplains-20",
-   "img": "images/aeotec-smartthings-hub.svg"
-  },
-  {
-   "id": "switchbot-hub-2",
-   "cat": "smart",
-   "name": "SwitchBot Hub 2 Smart Hub with Thermometer, Hygrometer and IR Remote",
-   "solve": "Links SwitchBot gadgets to Wi-Fi and voice assistants while reporting room temperature and humidity.",
-   "why": "Also blasts IR to control a TV or AC — three jobs in one small hub.",
-   "q": "SwitchBot Hub 2 thermometer hygrometer IR remote",
-   "url": "https://www.amazon.com/dp/B0BM8VS13P?tag=stickexplains-20",
-   "img": "images/switchbot-hub-2.svg"
-  },
-  {
-   "id": "philips-hue-smart-button",
-   "cat": "smart",
-   "name": "Philips Hue Smart Button Wireless Light Switch — White",
-   "solve": "Adds a stick-anywhere physical button for Hue lights where there's no wall switch.",
-   "why": "Press for scenes, hold to dim; magnetic mount moves from wall to nightstand. Requires Hue Bridge.",
-   "q": "Philips Hue smart button wireless switch white",
-   "url": "https://www.amazon.com/dp/B0FCZRXH8Z?tag=stickexplains-20",
-   "img": "images/philips-hue-smart-button.svg"
-  },
-  {
-   "id": "aqara-hub-m3",
-   "cat": "smart",
-   "name": "Aqara Smart Home Hub M3, Matter Controller and Thread Border Router",
-   "solve": "Zigbee, Thread, and Matter devices that refuse to talk to each other in one home.",
-   "why": "One hub that bridges Aqara Zigbee gear to Matter and adds PoE and IR control.",
-   "q": "Aqara Hub M3 Matter controller",
-   "url": "https://www.amazon.com/dp/B0CWLHSKYC?tag=stickexplains-20",
-   "img": "images/aqara-hub-m3.svg"
-  },
-  {
-   "id": "aqara-presence-sensor-fp2",
-   "cat": "smart",
-   "name": "Aqara Presence Sensor FP2, mmWave Radar Presence Sensor",
-   "solve": "Lights and automations that turn off while someone is still sitting quietly in the room.",
-   "why": "Zone-based presence detection goes well beyond a basic motion sensor.",
-   "q": "Aqara Presence Sensor FP2",
-   "url": "https://www.amazon.com/dp/B0BXWZMQJ3?tag=stickexplains-20",
-   "img": "images/aqara-presence-sensor-fp2.svg"
-  },
-  {
-   "id": "eve-energy-matter-2pack",
-   "cat": "smart",
-   "name": "Eve Energy (Matter) Smart Plug and Power Meter, 2-Pack",
-   "solve": "Appliances you want to schedule and measure without handing data to another cloud account.",
-   "why": "Matter-over-Thread plugs with energy metering and a privacy-first design.",
-   "q": "Eve Energy Matter smart plug 2 pack",
-   "url": "https://www.amazon.com/dp/B0C1CL2MV3?tag=stickexplains-20",
-   "img": "images/eve-energy-matter-2pack.svg"
-  },
-  {
-   "id": "switchbot-curtain-3-rod",
-   "cat": "smart",
-   "name": "SwitchBot Curtain 3 Automatic Curtain Opener, Rod Type",
-   "solve": "Curtains you open and close by hand every morning and night.",
-   "why": "Clamps onto the existing rod, so the curtains you already own become scheduled.",
-   "q": "SwitchBot Curtain 3 rod automatic opener",
-   "url": "https://www.amazon.com/dp/B0C6XVXPCC?tag=stickexplains-20",
-   "img": "images/switchbot-curtain-3-rod.svg"
-  },
-  {
-   "id": "kasa-smart-switch-hs200",
-   "cat": "smart",
-   "name": "Kasa Smart Light Switch HS200, Single Pole, Neutral Wire Required",
-   "solve": "A wall switch that should run on a schedule even when the bulb itself is not smart.",
-   "why": "The classic hub-free Kasa switch for plain on/off circuits.",
-   "q": "Kasa HS200 smart light switch",
-   "url": "https://www.amazon.com/dp/B01EZV35QU?tag=stickexplains-20",
-   "img": "images/kasa-smart-switch-hs200.svg"
-  },
-  {
-   "id": "lutron-caseta-switch-pd-6ans-wh",
-   "cat": "smart",
-   "name": "Lutron Caseta Original Smart Light Switch PD-6ANS-WH, White",
-   "solve": "Fans and non-dimmable lights that a smart dimmer cannot safely control.",
-   "why": "Caseta's on/off switch handles loads dimmers should not touch.",
-   "q": "Lutron Caseta PD-6ANS-WH smart switch",
-   "url": "https://www.amazon.com/dp/B017LRCG38?tag=stickexplains-20",
-   "img": "images/lutron-caseta-switch-pd-6ans-wh.svg"
-  },
-  {
-   "id": "hubitat-elevation-c8-pro",
-   "cat": "smart",
-   "name": "Hubitat Elevation C-8 Pro Smart Home Hub",
-   "solve": "Automations that stop working every time the internet or a cloud service hiccups.",
-   "why": "Local-first hub for Zigbee, Z-Wave, and Matter power users.",
-   "q": "Hubitat Elevation C-8 Pro hub",
-   "url": "https://www.amazon.com/dp/B0CR4G1G8M?tag=stickexplains-20",
-   "img": "images/hubitat-elevation-c8-pro.svg"
-  },
-  {
-   "id": "aqara-roller-shade-driver-e1",
-   "cat": "smart",
-   "name": "Aqara Roller Shade Driver E1, Smart Blind Motor",
-   "solve": "Roller shades with a bead chain that you pull up and down twice a day.",
-   "why": "Motorizes the shade you already have instead of replacing the whole blind.",
-   "q": "Aqara Roller Shade Driver E1",
-   "url": "https://www.amazon.com/dp/B097YFL7RS?tag=stickexplains-20",
-   "img": "images/aqara-roller-shade-driver-e1.svg"
-  },
-  {
-   "id": "shelly-plus-1pm",
-   "cat": "smart",
-   "name": "Shelly Plus 1PM Wi-Fi Smart Relay Switch with Power Metering",
-   "solve": "A dumb switch or appliance circuit you want to automate and measure from inside the box.",
-   "why": "Tiny in-wall relay with power metering for DIY smart-home builds.",
-   "q": "Shelly Plus 1PM relay switch",
-   "url": "https://www.amazon.com/dp/B0965J4HT5?tag=stickexplains-20",
-   "img": "images/shelly-plus-1pm.svg"
-  },
-  {
-   "id": "thirdreality-zigbee-motion-sensor-2pack",
-   "cat": "smart",
-   "name": "THIRDREALITY Zigbee Motion Sensor, 2-Pack",
-   "solve": "Hallways and closets where lights should react to movement without a camera watching.",
-   "why": "Pet-friendly Zigbee motion sensing for Home Assistant, SmartThings, and Hubitat setups.",
-   "q": "THIRDREALITY Zigbee motion sensor 2 pack",
-   "url": "https://www.amazon.com/dp/B09MVKWBFF?tag=stickexplains-20",
-   "img": "images/thirdreality-zigbee-motion-sensor-2pack.svg"
-  },
-  {
-   "id": "petlibro-granary-camera-feeder",
-   "cat": "smart",
-   "name": "PETLIBRO Granary Automatic Cat Feeder with Camera, 5L",
-   "solve": "Feeds on schedule and lets you watch the bowl from your phone.",
-   "why": "Camera version of the Granary feeder with night vision and two-way audio.",
-   "q": "PETLIBRO Granary automatic cat feeder camera 5L",
-   "url": "https://www.amazon.com/dp/B0B5ZGGWBQ?tag=stickexplains-20",
-   "img": "images/petlibro-granary-camera-feeder.svg"
-  },
-  {
-   "id": "surefeed-microchip-feeder-connect",
-   "cat": "smart",
-   "name": "SureFeed Microchip Pet Feeder Connect (Hub Sold Separately)",
-   "solve": "Opens only for the pet whose microchip it recognizes, stopping other pets from stealing prescription or portioned food.",
-   "why": "App-connected feeding records help multi-pet homes track who ate, unlike the timed PETLIBRO feeder already listed.",
-   "q": "SureFeed Microchip Pet Feeder Connect hub sold separately",
-   "url": "https://www.amazon.com/dp/B07RHZHHGN?tag=stickexplains-20",
-   "img": "images/surefeed-microchip-feeder-connect.svg"
-  }
- ]
+  "products": [
+    {
+      "id": "goveelife-leak",
+      "cat": "smart",
+      "name": "GoveeLife Smart Water Leak Detector 1s (3-Pack)",
+      "solve": "A leak texts you before it becomes a flood — even when you're not home.",
+      "why": "Pairs with the washer-hose picks: the hoses stop the leak, this one tells you about it.",
+      "q": "GoveeLife smart water leak detector 1s 3 pack",
+      "url": "https://www.amazon.com/dp/B0DQLDBXWF?tag=stickexplains-20",
+      "img": "images/goveelife-leak.svg"
+    },
+    {
+      "id": "kasa-plug",
+      "cat": "smart",
+      "name": "Kasa Smart Plug Mini (4-Pack)",
+      "solve": "Turn lamps, fans and the coffee maker on/off from your phone or by voice.",
+      "why": "The cheapest way into a smart home — schedules and timers included, no hub needed.",
+      "q": "Kasa smart plug mini 4 pack EP10P4",
+      "url": "https://www.amazon.com/dp/B091FXLMS8?tag=stickexplains-20",
+      "img": "images/kasa-plug.svg"
+    },
+    {
+      "id": "ring-doorbell",
+      "cat": "smart",
+      "name": "Ring Video Doorbell Wired",
+      "solve": "See who's at the door and talk to them from your phone.",
+      "why": "HD video, two-way talk and motion alerts — the doorbell most US streets already own.",
+      "q": "Ring Video Doorbell Wired",
+      "url": "https://www.amazon.com/dp/B08CKHPP52?tag=stickexplains-20",
+      "img": "images/ring-doorbell.svg"
+    },
+    {
+      "id": "schlage-lock",
+      "cat": "smart",
+      "name": "Schlage Encode Smart Wi-Fi Deadbolt (Satin Nickel)",
+      "solve": "Keyless entry with codes for family, guests and the cleaner — no spare key under the mat.",
+      "why": "Built-in Wi-Fi, Grade 1 security, and guest codes you can text.",
+      "q": "Schlage Encode smart Wi-Fi deadbolt satin nickel",
+      "url": "https://www.amazon.com/dp/B07HXFKMYR?tag=stickexplains-20",
+      "img": "images/schlage-lock.svg"
+    },
+    {
+      "id": "nest-thermostat",
+      "cat": "smart",
+      "name": "Google Nest Thermostat (Snow)",
+      "solve": "It turns itself down when you leave, so you stop heating an empty house.",
+      "why": "Energy Star certified, pays for itself in months on most US heating/cooling bills.",
+      "q": "Google Nest Thermostat Snow",
+      "url": "https://www.amazon.com/dp/B08HRPDYTP?tag=stickexplains-20",
+      "img": "images/nest-thermostat.svg"
+    },
+    {
+      "id": "roborock-vacuum",
+      "cat": "smart",
+      "name": "Roborock Q7 L5 Robot Vacuum and Mop",
+      "solve": "Floors cleaned every day without you touching a vacuum.",
+      "why": "Vacuum + mop in one, the best-selling robot vacuum on Amazon at a mid-range price.",
+      "q": "Roborock Q7 L5 Robot Vacuum and Mop",
+      "img": "images/roborock-vacuum.svg",
+      "url": "https://www.amazon.com/dp/B0F3337BV7?tag=stickexplains-20"
+    },
+    {
+      "id": "kasa-smart-plug-power-strip-kp303",
+      "cat": "smart",
+      "name": "Kasa Smart Plug Power Strip KP303, 3 Outlets and 2 USB Ports",
+      "solve": "A desk or bedside cluster where every device needs its own timer or voice switch.",
+      "why": "Three individually controlled outlets plus two USB ports, with surge protection built in.",
+      "q": "Kasa Smart Plug Power Strip KP303",
+      "url": "https://www.amazon.com/dp/B083JKSSR5?tag=stickexplains-20",
+      "img": "images/kasa-smart-plug-power-strip-kp303.svg"
+    },
+    {
+      "id": "kasa-smart-dimmer-hs220",
+      "cat": "smart",
+      "name": "Kasa Smart Dimmer Switch HS220, Single Pole, Needs Neutral Wire",
+      "solve": "Ceiling lights stuck at full blast because the wall switch cannot dim or schedule.",
+      "why": "Swap the switch once and dim, schedule, or voice-control the lights you already own.",
+      "q": "Kasa Smart Dimmer Switch HS220",
+      "url": "https://www.amazon.com/dp/B079775ZZQ?tag=stickexplains-20",
+      "img": "images/kasa-smart-dimmer-hs220.svg"
+    },
+    {
+      "id": "lutron-caseta-dimmer-starter-kit",
+      "cat": "smart",
+      "name": "Lutron Caseta Original Smart Dimmer Switch Starter Kit P-BDG-PKG1W",
+      "solve": "Older homes with no neutral wire, where most smart switches will not work.",
+      "why": "Caseta needs no neutral and includes the hub and Pico remote for a reliable 3-way setup.",
+      "q": "Lutron Caseta dimmer starter kit P-BDG-PKG1W",
+      "url": "https://www.amazon.com/dp/B00MXCRAX8?tag=stickexplains-20",
+      "img": "images/lutron-caseta-dimmer-starter-kit.svg"
+    },
+    {
+      "id": "leviton-decora-smart-dimmer-d26hd",
+      "cat": "smart",
+      "name": "Leviton Decora Smart Dimmer Switch Wi-Fi 2nd Gen D26HD-2RW",
+      "solve": "A dimmer that looks out of place next to the Decora switches already on your wall.",
+      "why": "It matches the Decora look and adds Matter, Alexa, Google, and Apple Home control.",
+      "q": "Leviton Decora Smart Dimmer D26HD-2RW",
+      "url": "https://www.amazon.com/dp/B08RRM8VH5?tag=stickexplains-20",
+      "img": "images/leviton-decora-smart-dimmer-d26hd.svg"
+    },
+    {
+      "id": "amazon-smart-plug",
+      "cat": "smart",
+      "name": "Amazon Smart Plug, Works with Alexa",
+      "solve": "A lamp, fan, or coffee maker you keep wishing Alexa could switch for you.",
+      "why": "Amazon's own plug sets up in the Alexa app with schedules and routines, no extra hub.",
+      "q": "Amazon Smart Plug works with Alexa",
+      "url": "https://www.amazon.com/dp/B089DR29T6?tag=stickexplains-20",
+      "img": "images/amazon-smart-plug.svg"
+    },
+    {
+      "id": "tapo-p125m-matter-plug-3pack",
+      "cat": "smart",
+      "name": "TP-Link Tapo P125M Matter Smart Plug Mini, 3-Pack",
+      "solve": "Smart plugs that only talk to one ecosystem when you use Apple Home and Alexa together.",
+      "why": "Matter support covers Apple Home, Alexa, and Google Home in a compact 15A mini plug.",
+      "q": "Tapo P125M Matter smart plug 3 pack",
+      "url": "https://www.amazon.com/dp/B0BXMNJDW3?tag=stickexplains-20",
+      "img": "images/tapo-p125m-matter-plug-3pack.svg"
+    },
+    {
+      "id": "meross-smart-plug-mini-4pack",
+      "cat": "smart",
+      "name": "meross Smart Plug Mini MSS110HK, HomeKit Compatible, 4 Pack",
+      "solve": "Apple Home households where most budget plugs simply will not show up in the Home app.",
+      "why": "These support HomeKit and Siri alongside Alexa and Google, with timers and no hub.",
+      "q": "meross Smart Plug Mini MSS110HK 4 pack",
+      "url": "https://www.amazon.com/dp/B084JHJBQT?tag=stickexplains-20",
+      "img": "images/meross-smart-plug-mini-4pack.svg"
+    },
+    {
+      "id": "switchbot-bot-white",
+      "cat": "smart",
+      "name": "SwitchBot Bot Smart Switch Button Pusher, White",
+      "solve": "Rentals and odd buttons where you cannot rewire a switch or replace an appliance.",
+      "why": "A tiny robot finger physically presses the switch or button on a timer or by app.",
+      "q": "SwitchBot Bot smart switch button pusher white",
+      "url": "https://www.amazon.com/dp/B07B7NXV4R?tag=stickexplains-20",
+      "img": "images/switchbot-bot-white.svg"
+    },
+    {
+      "id": "switchbot-blind-tilt",
+      "cat": "smart",
+      "name": "SwitchBot Blind Tilt Motorized Blinds Kit — Solar Powered",
+      "solve": "Motorizes existing venetian blinds so they open with sunrise and close for afternoon glare.",
+      "why": "No new blinds to buy; light sensing plus schedules, hub adds voice control.",
+      "q": "SwitchBot Blind Tilt motorized blinds solar",
+      "url": "https://www.amazon.com/dp/B0BMLFZ4CP?tag=stickexplains-20",
+      "img": "images/switchbot-blind-tilt.svg"
+    },
+    {
+      "id": "aqara-mini-switch",
+      "cat": "smart",
+      "name": "Aqara Wireless Mini Switch Smart Button (Zigbee)",
+      "solve": "Puts a physical press/double-press/long-press button by the bed or door for lights and scenes.",
+      "why": "Tiny, battery lasts ages, works with HomeKit/Google/Alexa via an Aqara hub (required).",
+      "q": "Aqara wireless mini switch Zigbee smart button",
+      "url": "https://www.amazon.com/dp/B07D19YXND?tag=stickexplains-20",
+      "img": "images/aqara-mini-switch.svg"
+    },
+    {
+      "id": "aeotec-smartthings-hub",
+      "cat": "smart",
+      "name": "Aeotec Smart Home Hub for SmartThings (Z-Wave, Zigbee, Matter)",
+      "solve": "Unifies Zigbee, Z-Wave and Matter devices into one SmartThings automation system.",
+      "why": "The hub to pick when devices outgrow a single brand's app.",
+      "q": "Aeotec Smart Home Hub SmartThings Z-Wave Zigbee Matter",
+      "url": "https://www.amazon.com/dp/B08TWDNQ5Q?tag=stickexplains-20",
+      "img": "images/aeotec-smartthings-hub.svg"
+    },
+    {
+      "id": "switchbot-hub-2",
+      "cat": "smart",
+      "name": "SwitchBot Hub 2 Smart Hub with Thermometer, Hygrometer and IR Remote",
+      "solve": "Links SwitchBot gadgets to Wi-Fi and voice assistants while reporting room temperature and humidity.",
+      "why": "Also blasts IR to control a TV or AC — three jobs in one small hub.",
+      "q": "SwitchBot Hub 2 thermometer hygrometer IR remote",
+      "url": "https://www.amazon.com/dp/B0BM8VS13P?tag=stickexplains-20",
+      "img": "images/switchbot-hub-2.svg"
+    },
+    {
+      "id": "philips-hue-smart-button",
+      "cat": "smart",
+      "name": "Philips Hue Smart Button Wireless Light Switch — White",
+      "solve": "Adds a stick-anywhere physical button for Hue lights where there's no wall switch.",
+      "why": "Press for scenes, hold to dim; magnetic mount moves from wall to nightstand. Requires Hue Bridge.",
+      "q": "Philips Hue smart button wireless switch white",
+      "url": "https://www.amazon.com/dp/B0FCZRXH8Z?tag=stickexplains-20",
+      "img": "images/philips-hue-smart-button.svg"
+    },
+    {
+      "id": "aqara-hub-m3",
+      "cat": "smart",
+      "name": "Aqara Smart Home Hub M3, Matter Controller and Thread Border Router",
+      "solve": "Zigbee, Thread, and Matter devices that refuse to talk to each other in one home.",
+      "why": "One hub that bridges Aqara Zigbee gear to Matter and adds PoE and IR control.",
+      "q": "Aqara Hub M3 Matter controller",
+      "url": "https://www.amazon.com/dp/B0CWLHSKYC?tag=stickexplains-20",
+      "img": "images/aqara-hub-m3.svg"
+    },
+    {
+      "id": "aqara-presence-sensor-fp2",
+      "cat": "smart",
+      "name": "Aqara Presence Sensor FP2, mmWave Radar Presence Sensor",
+      "solve": "Lights and automations that turn off while someone is still sitting quietly in the room.",
+      "why": "Zone-based presence detection goes well beyond a basic motion sensor.",
+      "q": "Aqara Presence Sensor FP2",
+      "url": "https://www.amazon.com/dp/B0BXWZMQJ3?tag=stickexplains-20",
+      "img": "images/aqara-presence-sensor-fp2.svg"
+    },
+    {
+      "id": "eve-energy-matter-2pack",
+      "cat": "smart",
+      "name": "Eve Energy (Matter) Smart Plug and Power Meter, 2-Pack",
+      "solve": "Appliances you want to schedule and measure without handing data to another cloud account.",
+      "why": "Matter-over-Thread plugs with energy metering and a privacy-first design.",
+      "q": "Eve Energy Matter smart plug 2 pack",
+      "url": "https://www.amazon.com/dp/B0C1CL2MV3?tag=stickexplains-20",
+      "img": "images/eve-energy-matter-2pack.svg"
+    },
+    {
+      "id": "switchbot-curtain-3-rod",
+      "cat": "smart",
+      "name": "SwitchBot Curtain 3 Automatic Curtain Opener, Rod Type",
+      "solve": "Curtains you open and close by hand every morning and night.",
+      "why": "Clamps onto the existing rod, so the curtains you already own become scheduled.",
+      "q": "SwitchBot Curtain 3 rod automatic opener",
+      "url": "https://www.amazon.com/dp/B0C6XVXPCC?tag=stickexplains-20",
+      "img": "images/switchbot-curtain-3-rod.svg"
+    },
+    {
+      "id": "kasa-smart-switch-hs200",
+      "cat": "smart",
+      "name": "Kasa Smart Light Switch HS200, Single Pole, Neutral Wire Required",
+      "solve": "A wall switch that should run on a schedule even when the bulb itself is not smart.",
+      "why": "The classic hub-free Kasa switch for plain on/off circuits.",
+      "q": "Kasa HS200 smart light switch",
+      "url": "https://www.amazon.com/dp/B01EZV35QU?tag=stickexplains-20",
+      "img": "images/kasa-smart-switch-hs200.svg"
+    },
+    {
+      "id": "lutron-caseta-switch-pd-6ans-wh",
+      "cat": "smart",
+      "name": "Lutron Caseta Original Smart Light Switch PD-6ANS-WH, White",
+      "solve": "Fans and non-dimmable lights that a smart dimmer cannot safely control.",
+      "why": "Caseta's on/off switch handles loads dimmers should not touch.",
+      "q": "Lutron Caseta PD-6ANS-WH smart switch",
+      "url": "https://www.amazon.com/dp/B017LRCG38?tag=stickexplains-20",
+      "img": "images/lutron-caseta-switch-pd-6ans-wh.svg"
+    },
+    {
+      "id": "hubitat-elevation-c8-pro",
+      "cat": "smart",
+      "name": "Hubitat Elevation C-8 Pro Smart Home Hub",
+      "solve": "Automations that stop working every time the internet or a cloud service hiccups.",
+      "why": "Local-first hub for Zigbee, Z-Wave, and Matter power users.",
+      "q": "Hubitat Elevation C-8 Pro hub",
+      "url": "https://www.amazon.com/dp/B0CR4G1G8M?tag=stickexplains-20",
+      "img": "images/hubitat-elevation-c8-pro.svg"
+    },
+    {
+      "id": "aqara-roller-shade-driver-e1",
+      "cat": "smart",
+      "name": "Aqara Roller Shade Driver E1, Smart Blind Motor",
+      "solve": "Roller shades with a bead chain that you pull up and down twice a day.",
+      "why": "Motorizes the shade you already have instead of replacing the whole blind.",
+      "q": "Aqara Roller Shade Driver E1",
+      "url": "https://www.amazon.com/dp/B097YFL7RS?tag=stickexplains-20",
+      "img": "images/aqara-roller-shade-driver-e1.svg"
+    },
+    {
+      "id": "shelly-plus-1pm",
+      "cat": "smart",
+      "name": "Shelly Plus 1PM Wi-Fi Smart Relay Switch with Power Metering",
+      "solve": "A dumb switch or appliance circuit you want to automate and measure from inside the box.",
+      "why": "Tiny in-wall relay with power metering for DIY smart-home builds.",
+      "q": "Shelly Plus 1PM relay switch",
+      "url": "https://www.amazon.com/dp/B0965J4HT5?tag=stickexplains-20",
+      "img": "images/shelly-plus-1pm.svg"
+    },
+    {
+      "id": "thirdreality-zigbee-motion-sensor-2pack",
+      "cat": "smart",
+      "name": "THIRDREALITY Zigbee Motion Sensor, 2-Pack",
+      "solve": "Hallways and closets where lights should react to movement without a camera watching.",
+      "why": "Pet-friendly Zigbee motion sensing for Home Assistant, SmartThings, and Hubitat setups.",
+      "q": "THIRDREALITY Zigbee motion sensor 2 pack",
+      "url": "https://www.amazon.com/dp/B09MVKWBFF?tag=stickexplains-20",
+      "img": "images/thirdreality-zigbee-motion-sensor-2pack.svg"
+    },
+    {
+      "id": "petlibro-granary-camera-feeder",
+      "cat": "smart",
+      "name": "PETLIBRO Granary Automatic Cat Feeder with Camera, 5L",
+      "solve": "Feeds on schedule and lets you watch the bowl from your phone.",
+      "why": "Camera version of the Granary feeder with night vision and two-way audio.",
+      "q": "PETLIBRO Granary automatic cat feeder camera 5L",
+      "url": "https://www.amazon.com/dp/B0B5ZGGWBQ?tag=stickexplains-20",
+      "img": "images/petlibro-granary-camera-feeder.svg"
+    },
+    {
+      "id": "surefeed-microchip-feeder-connect",
+      "cat": "smart",
+      "name": "SureFeed Microchip Pet Feeder Connect (Hub Sold Separately)",
+      "solve": "Opens only for the pet whose microchip it recognizes, stopping other pets from stealing prescription or portioned food.",
+      "why": "App-connected feeding records help multi-pet homes track who ate, unlike the timed PETLIBRO feeder already listed.",
+      "q": "SureFeed Microchip Pet Feeder Connect hub sold separately",
+      "url": "https://www.amazon.com/dp/B07RHZHHGN?tag=stickexplains-20",
+      "img": "images/surefeed-microchip-feeder-connect.svg"
+    }
+  ]
 }
