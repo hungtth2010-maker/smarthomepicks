@@ -52,6 +52,46 @@
    "q": "Panda PAN760SF-001 compact portable dryer 3.5 cu ft",
    "url": "https://www.amazon.com/dp/B0F19HXZXH?tag=stickexplains-20",
    "img": "images/panda-compact-dryer-pan760sf-001.svg"
+  },
+  {
+   "id": "joseph-joseph-tota-90l-gray",
+   "cat": "laundry",
+   "name": "Joseph Joseph Tota 90 Liter/23.8 Gallon Laundry Hamper Separation Basket with Lid, 2 Removable Washing Bags, Gray",
+   "solve": "Sorts lights and darks as you drop laundry in, instead of sorting a mixed pile on wash day.",
+   "why": "Two removable bags with handles lift straight out to carry to the machine.",
+   "q": "Joseph Joseph Tota 90L laundry hamper gray",
+   "url": "https://www.amazon.com/dp/B08QMNY7QM?tag=stickexplains-20",
+   "img": "images/joseph-joseph-tota-90l-gray.svg"
+  },
+  {
+   "id": "honey-can-do-gullwing-drying-rack-white",
+   "cat": "laundry",
+   "name": "Honey-Can-Do Heavy-Duty Foldable Gullwing Laundry Drying Rack, White (DRY-01610)",
+   "solve": "Air-dries delicates, sweaters and shoes without draping them over chairs and doors.",
+   "why": "Gullwing wings adjust for flat or hanging drying and the rack folds flat to store.",
+   "q": "Honey-Can-Do gullwing drying rack DRY-01610 white",
+   "url": "https://www.amazon.com/dp/B00383O2UU?tag=stickexplains-20",
+   "img": "images/honey-can-do-gullwing-drying-rack-white.svg"
+  },
+  {
+   "id": "conair-turbo-extremesteam-white-champagne",
+   "cat": "laundry",
+   "name": "Conair Handheld Garment Steamer Turbo ExtremeSteam 1875W, White/Champagne (GS59X)",
+   "solve": "Removes wrinkles from hanging clothes quickly without setting up an ironing board.",
+   "why": "Strong handheld steam handles everyday shirts and dresses between washes.",
+   "q": "Conair Turbo ExtremeSteam GS59X white champagne steamer",
+   "url": "https://www.amazon.com/dp/B07V91437Y?tag=stickexplains-20",
+   "img": "images/conair-turbo-extremesteam-white-champagne.svg"
+  },
+  {
+   "id": "smart-sheep-wool-dryer-balls-6pack",
+   "cat": "laundry",
+   "name": "Smart Sheep Wool Dryer Balls 6-Pack XL Premium Natural Fabric Softener, White",
+   "solve": "Softens laundry and separates loads in the dryer without single-use dryer sheets.",
+   "why": "Reusable wool balls are a simple swap for households avoiding fragranced sheets.",
+   "q": "Smart Sheep wool dryer balls 6 pack XL white",
+   "url": "https://www.amazon.com/dp/B00GA9P5P0?tag=stickexplains-20",
+   "img": "images/smart-sheep-wool-dryer-balls-6pack.svg"
   }
  ]
 }

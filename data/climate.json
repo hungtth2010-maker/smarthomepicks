@@ -319,6 +319,106 @@
    "q": "Zooz Titan ZAC36 water valve actuator",
    "img": "images/zooz-titan-zac36.svg",
    "url": "https://www.amazon.com/dp/B09G82YM3B?tag=stickexplains-20"
+  },
+  {
+   "id": "amazon-smart-thermostat-s6ed3r",
+   "cat": "climate",
+   "name": "Amazon Smart Thermostat, Works with Alexa and Ring, C-Wire Required (S6ED3R), White",
+   "solve": "Replaces a basic thermostat so heating and cooling can be scheduled and adjusted from the Alexa app instead of only at the wall.",
+   "why": "A low-cost, Energy Star certified smart thermostat for Alexa and Ring homes.",
+   "q": "Amazon Smart Thermostat S6ED3R",
+   "url": "https://www.amazon.com/dp/B08J4C8871?tag=stickexplains-20",
+   "img": "images/amazon-smart-thermostat-s6ed3r.svg"
+  },
+  {
+   "id": "coway-airmega-400-white",
+   "cat": "climate",
+   "name": "Coway Airmega 400 Smart Air Purifier AP-2015F, White",
+   "solve": "Filters dust, pollen, pet dander and odors in large living rooms and open-plan spaces.",
+   "why": "A proven large-room HEPA purifier with air-quality sensing and auto mode.",
+   "q": "Coway Airmega 400 AP-2015F white",
+   "url": "https://www.amazon.com/dp/B01C9RIACG?tag=stickexplains-20",
+   "img": "images/coway-airmega-400-white.svg"
+  },
+  {
+   "id": "levoit-core-600s-p-white",
+   "cat": "climate",
+   "name": "LEVOIT Core 600S-P Smart Air Purifier, White (LAP-C601S-WUS)",
+   "solve": "Cleans air in extra-large rooms and open floor plans where a small purifier cannot keep up.",
+   "why": "Levoit's most powerful Core model, with app/Alexa control and a PM2.5 display.",
+   "q": "LEVOIT Core 600S-P LAP-C601S-WUS",
+   "url": "https://www.amazon.com/dp/B09BJMY8HL?tag=stickexplains-20",
+   "img": "images/levoit-core-600s-p-white.svg"
+  },
+  {
+   "id": "blueair-blue-pure-311i-max",
+   "cat": "climate",
+   "name": "Blueair Blue Pure 311i Max Smart Air Purifier",
+   "solve": "Quietly filters bedroom and living-room air for dust, pollen, pet dander and smoke odors.",
+   "why": "Compact HEPASilent design with app control and auto mode for medium rooms.",
+   "q": "Blueair Blue Pure 311i Max",
+   "url": "https://www.amazon.com/dp/B0BN2LZ9JH?tag=stickexplains-20",
+   "img": "images/blueair-blue-pure-311i-max.svg"
+  },
+  {
+   "id": "medify-ma-40-white-1pack",
+   "cat": "climate",
+   "name": "Medify MA-40 Air Purifier with HEPA Filter, White, 1-Pack",
+   "solve": "Filters smoke, dust, pollen and pet dander in large rooms without smart-home setup.",
+   "why": "Simple touch controls and a long-running, well-reviewed large-room HEPA design.",
+   "q": "Medify MA-40 air purifier white 1-pack",
+   "url": "https://www.amazon.com/dp/B07LGDYV3C?tag=stickexplains-20",
+   "img": "images/medify-ma-40-white-1pack.svg"
+  },
+  {
+   "id": "levoit-oasismist-450s-white",
+   "cat": "climate",
+   "name": "LEVOIT OasisMist 450S Smart Warm and Cool Mist Humidifier 4.5L, White (LUH-O451S-WUS)",
+   "solve": "Adds moisture to dry bedroom air in winter, with warm or cool mist from one top-fill tank.",
+   "why": "App/Alexa control with auto humidity targeting and an easy top-fill design.",
+   "q": "LEVOIT OasisMist 450S LUH-O451S-WUS",
+   "url": "https://www.amazon.com/dp/B0B1DQ8KV3?tag=stickexplains-20",
+   "img": "images/levoit-oasismist-450s-white.svg"
+  },
+  {
+   "id": "midea-u-window-ac-8000btu",
+   "cat": "climate",
+   "name": "Midea 8,000 BTU U-Shaped Smart Inverter Window Air Conditioner, Cools up to 350 Sq. Ft. (MAW08V1QWT), Updated",
+   "solve": "Cools a bedroom quietly while the U-shaped design still lets the window open for fresh air.",
+   "why": "Inverter efficiency and much quieter operation than a standard window AC, with Alexa/Google control.",
+   "q": "Midea 8000 BTU U shaped window air conditioner MAW08V1QWT",
+   "url": "https://www.amazon.com/dp/B0FDQGPCG7?tag=stickexplains-20",
+   "img": "images/midea-u-window-ac-8000btu.svg"
+  },
+  {
+   "id": "vornado-660-black",
+   "cat": "climate",
+   "name": "Vornado 660 Large Whole Room Air Circulator Fan, 4 Speeds, Black (CR1-0121-06)",
+   "solve": "Moves air across a whole room to even out hot and cold spots and make AC or heating feel more effective.",
+   "why": "A durable, long-running circulator design with 4 speeds and a tilting head.",
+   "q": "Vornado 660 large air circulator black CR1-0121-06",
+   "url": "https://www.amazon.com/dp/B0025QKUE8?tag=stickexplains-20",
+   "img": "images/vornado-660-black.svg"
+  },
+  {
+   "id": "airthings-wave-mini-292",
+   "cat": "climate",
+   "name": "Airthings Wave Mini 292 Indoor Air Quality Monitor (TVOCs, Humidity, Temperature)",
+   "solve": "Shows when indoor chemicals (TVOCs), humidity or temperature drift into unhealthy ranges so you can ventilate or adjust.",
+   "why": "Small battery-powered monitor with app history and mold-risk indication.",
+   "q": "Airthings Wave Mini 292",
+   "url": "https://www.amazon.com/dp/B07S1Y7559?tag=stickexplains-20",
+   "img": "images/airthings-wave-mini-292.svg"
+  },
+  {
+   "id": "aquatru-classic-countertop-ro",
+   "cat": "climate",
+   "name": "AquaTru Classic Countertop Water Purifier, 4-Stage Reverse Osmosis, No Plumbing Required",
+   "solve": "Filters drinking water at the counter without under-sink plumbing or a faucet installation.",
+   "why": "Certified 4-stage reverse-osmosis system in a renter-friendly countertop form.",
+   "q": "AquaTru Classic countertop reverse osmosis",
+   "url": "https://www.amazon.com/dp/B0F2GRXV71?tag=stickexplains-20",
+   "img": "images/aquatru-classic-countertop-ro.svg"
   }
  ]
 }

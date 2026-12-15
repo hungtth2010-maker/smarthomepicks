@@ -409,6 +409,106 @@
    "q": "ecobee Smart Video Doorbell Camera wired EB-CAMSDB-01",
    "url": "https://www.amazon.com/dp/B0C424CVZ8?tag=stickexplains-20",
    "img": "images/ecobee-smart-doorbell-wired.svg"
+  },
+  {
+   "id": "ring-battery-doorbell-4k-pro",
+   "cat": "security",
+   "name": "Ring Battery Doorbell 4K Pro (Newest Model), Deep Silver",
+   "solve": "See and talk to visitors at the front door from your phone, even when you are not home.",
+   "why": "Ring's flagship battery doorbell with Retinal 4K head-to-toe video and a quick-release battery.",
+   "q": "Ring Battery Doorbell 4K Pro",
+   "url": "https://www.amazon.com/dp/B0FPPWKMGK?tag=stickexplains-20",
+   "img": "images/ring-battery-doorbell-4k-pro.svg"
+  },
+  {
+   "id": "arlo-essential-outdoor-2k-2nd-gen",
+   "cat": "security",
+   "name": "Arlo Essential Wireless Outdoor Security Camera 2K (2nd Gen, 2023 Release), 1 Cam, White (VMC3050)",
+   "solve": "Watch a driveway or yard wirelessly without running power cables to the camera.",
+   "why": "2K battery camera with color night vision, spotlight and direct Wi-Fi, no hub required.",
+   "q": "Arlo Essential Outdoor Camera 2K 2nd Gen",
+   "url": "https://www.amazon.com/dp/B0C67X3J5F?tag=stickexplains-20",
+   "img": "images/arlo-essential-outdoor-2k-2nd-gen.svg"
+  },
+  {
+   "id": "eufy-solocam-s340",
+   "cat": "security",
+   "name": "eufy Security SoloCam S340 3K Dual-Lens Solar Security Camera, 360 Pan and Tilt (T8170)",
+   "solve": "Cover a wide yard from one spot without wiring or frequent battery charging.",
+   "why": "Dual-lens 3K solar camera that pans and tilts, with local storage and no monthly fee.",
+   "q": "eufy SoloCam S340",
+   "url": "https://www.amazon.com/dp/B0CCYP6KFM?tag=stickexplains-20",
+   "img": "images/eufy-solocam-s340.svg"
+  },
+  {
+   "id": "wyze-battery-cam-pro",
+   "cat": "security",
+   "name": "Wyze Battery Cam Pro 2.5K Wireless Outdoor/Indoor Security Camera, White (WYZECOP)",
+   "solve": "Put a camera where there is no outlet and still get alerts and two-way talk.",
+   "why": "2.5K HDR, color night vision, spotlight, siren and removable battery at a budget price.",
+   "q": "Wyze Battery Cam Pro",
+   "url": "https://www.amazon.com/dp/B0B9ZTZRBX?tag=stickexplains-20",
+   "img": "images/wyze-battery-cam-pro.svg"
+  },
+  {
+   "id": "google-nest-cam-floodlight",
+   "cat": "security",
+   "name": "Google Nest Cam with Floodlight, Outdoor Wired Security Camera, White (GA02411-US)",
+   "solve": "Light up and record a dark driveway or side yard when motion is detected.",
+   "why": "Combines a Nest Cam with bright dual floodlights in one wired fixture.",
+   "q": "Google Nest Cam with floodlight",
+   "url": "https://www.amazon.com/dp/B09J9ZWZ9Q?tag=stickexplains-20",
+   "img": "images/google-nest-cam-floodlight.svg"
+  },
+  {
+   "id": "aqara-smart-lock-u50-black",
+   "cat": "security",
+   "name": "Aqara Smart Lock U50, Apple Home Key, Keyless Entry Deadbolt, Black (DL-D05D)",
+   "solve": "Stop carrying a house key and let family in with a code or Apple Home Key.",
+   "why": "Matter-ready deadbolt with touchscreen keypad and Apple Home Key at a lower price than the U100.",
+   "q": "Aqara Smart Lock U50",
+   "url": "https://www.amazon.com/dp/B0CZNZGGS7?tag=stickexplains-20",
+   "img": "images/aqara-smart-lock-u50-black.svg"
+  },
+  {
+   "id": "reolink-video-doorbell-poe",
+   "cat": "security",
+   "name": "REOLINK Video Doorbell PoE 2K Wired Outdoor Security Camera with Chime V2",
+   "solve": "Get a reliable wired doorbell camera that records locally without a subscription.",
+   "why": "PoE power and data on one cable, 2K 4:3 head-to-toe view and local storage options.",
+   "q": "Reolink Video Doorbell PoE",
+   "url": "https://www.amazon.com/dp/B0B7S1HMPC?tag=stickexplains-20",
+   "img": "images/reolink-video-doorbell-poe.svg"
+  },
+  {
+   "id": "tapo-c120",
+   "cat": "security",
+   "name": "TP-Link Tapo C120 2K+ Indoor/Outdoor Wired Security Camera, White",
+   "solve": "Watch a porch, garage or nursery with clear video and phone alerts on a budget.",
+   "why": "PCMag Editors' Choice pick with person/pet/vehicle detection and subscription-free local storage.",
+   "q": "Tapo C120 security camera",
+   "url": "https://www.amazon.com/dp/B0CH45HPZT?tag=stickexplains-20",
+   "img": "images/tapo-c120.svg"
+  },
+  {
+   "id": "eufy-indoor-cam-s350",
+   "cat": "security",
+   "name": "eufy Security 4K Indoor Cam S350 Dual Cameras, 8x Zoom, 360 Pan and Tilt, White, 1-Pack (T8416121)",
+   "solve": "Check on kids, pets or a whole room and zoom in on details from your phone.",
+   "why": "Dual 4K wide + 2K telephoto lenses with AI tracking and no required subscription.",
+   "q": "eufy Indoor Cam S350",
+   "url": "https://www.amazon.com/dp/B0CD7F1M9R?tag=stickexplains-20",
+   "img": "images/eufy-indoor-cam-s350.svg"
+  },
+  {
+   "id": "switchbot-smart-lock-pro",
+   "cat": "security",
+   "name": "SwitchBot Smart Lock Pro Keyless Entry Door Lock, Retrofit for Existing Deadbolt",
+   "solve": "Make an existing deadbolt smart without replacing the lock or drilling, good for renters.",
+   "why": "Retrofit design keeps your current key while adding auto-lock and app control.",
+   "q": "SwitchBot Smart Lock Pro",
+   "url": "https://www.amazon.com/dp/B0CYNVQ19H?tag=stickexplains-20",
+   "img": "images/switchbot-smart-lock-pro.svg"
   }
  ]
 }

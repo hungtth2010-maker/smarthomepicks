@@ -39,6 +39,86 @@
    "q": "YouCopia StoraLid expandable lid organizer 40 lid premium",
    "url": "https://www.amazon.com/dp/B0FS45N6KL?tag=stickexplains-20",
    "img": "images/youcopia-storalid-premium-40.svg"
+  },
+  {
+   "id": "stori-simplesort-10pc",
+   "cat": "storage",
+   "name": "STORi SimpleSort 10-Piece Stackable Clear Drawer Organizer Set",
+   "solve": "Junk drawers turn into sorted trays you can see into at a glance.",
+   "why": "Multi-size clear trays stack or tile side by side in kitchen, bath or desk drawers.",
+   "q": "STORi SimpleSort 10 piece clear drawer organizer",
+   "url": "https://www.amazon.com/dp/B082YFS8N3?tag=stickexplains-20",
+   "img": "images/stori-simplesort-10pc.svg"
+  },
+  {
+   "id": "idesign-open-front-bins-4pack",
+   "cat": "storage",
+   "name": "iDesign Stackable Open-Front Storage Bins with Handles for Kitchen and Pantry - Set of 4 - Clear",
+   "solve": "Stops pantry and cabinet items from getting lost at the back of deep shelves.",
+   "why": "Open fronts and handles let you pull a whole category out at once while clear walls show what is inside.",
+   "q": "iDesign stackable open front storage bins set of 4 clear",
+   "url": "https://www.amazon.com/dp/B0DSM1CQ83?tag=stickexplains-20",
+   "img": "images/idesign-open-front-bins-4pack.svg"
+  },
+  {
+   "id": "iris-usa-3-drawer-rolling-cart-white-clear",
+   "cat": "storage",
+   "name": "IRIS USA Plastic Drawer Storage Organizer Rolling Cart, 3-Drawers, White/Clear",
+   "solve": "Adds movable drawer storage to a closet, bathroom or laundry room with no free shelf space.",
+   "why": "Three clear drawers on casters roll out of the way and keep small items sorted by type.",
+   "q": "IRIS USA 3 drawer rolling storage cart white clear",
+   "url": "https://www.amazon.com/dp/B08S9RS12R?tag=stickexplains-20",
+   "img": "images/iris-usa-3-drawer-rolling-cart-white-clear.svg"
+  },
+  {
+   "id": "command-variety-pack-hooks-strips",
+   "cat": "storage",
+   "name": "Command Variety Pack, 10 Pairs of Picture Hanging Strips, 6 Wire Hooks and 8 Utility Hooks, 1 Kit",
+   "solve": "Hangs pictures, keys and light gear on walls without nails or holes, useful for renters.",
+   "why": "One kit covers several hanging jobs and the strips remove cleanly when you rearrange.",
+   "q": "Command variety pack picture hanging strips wire utility hooks",
+   "url": "https://www.amazon.com/dp/B07712H557?tag=stickexplains-20",
+   "img": "images/command-variety-pack-hooks-strips.svg"
+  },
+  {
+   "id": "youcopia-upspace-bottle-organizer-2shelf",
+   "cat": "storage",
+   "name": "YouCopia UpSpace Water Bottle and Travel Mug Cabinet Organizer, 2 Shelf Classic Edition",
+   "solve": "Stops water bottles and travel mugs from toppling and rolling around inside a cabinet.",
+   "why": "Adjustable shelves use vertical cabinet space so bottles sit in rows you can actually reach.",
+   "q": "YouCopia UpSpace water bottle organizer 2 shelf",
+   "url": "https://www.amazon.com/dp/B07T1JH79J?tag=stickexplains-20",
+   "img": "images/youcopia-upspace-bottle-organizer-2shelf.svg"
+  },
+  {
+   "id": "copco-lazy-susan-12in-white-gray",
+   "cat": "storage",
+   "name": "Copco Basics Non-Skid Pantry Cabinet Lazy Susan Turntable, 12-Inch, White/Gray",
+   "solve": "Brings spices, oils and jars at the back of a cabinet or fridge to the front with one spin.",
+   "why": "A simple non-skid turntable fixes deep-shelf digging without any installation.",
+   "q": "Copco Basics non skid lazy susan turntable 12 inch white gray",
+   "url": "https://www.amazon.com/dp/B0036OQWTU?tag=stickexplains-20",
+   "img": "images/copco-lazy-susan-12in-white-gray.svg"
+  },
+  {
+   "id": "simple-houseware-over-door-shoe-organizer-24",
+   "cat": "storage",
+   "name": "Simple Houseware 24 Pockets Large Clear Pockets Over The Door Hanging Shoe Organizer, Gray (56\" x 22.5\")",
+   "solve": "Turns the back of a closet or bedroom door into shoe and small-item storage.",
+   "why": "24 clear extra-wide pockets keep pairs visible and off the floor with no tools needed.",
+   "q": "Simple Houseware 24 pockets over door shoe organizer gray",
+   "url": "https://www.amazon.com/dp/B07CG2R9ST?tag=stickexplains-20",
+   "img": "images/simple-houseware-over-door-shoe-organizer-24.svg"
+  },
+  {
+   "id": "joseph-joseph-drawerstore-expanding-grey",
+   "cat": "storage",
+   "name": "Joseph Joseph DrawerStore Expanding Flatware Cutlery, Utensil & Gadgets Organizer, Grey",
+   "solve": "Fits cutlery and utensils into a narrow or cluttered kitchen drawer without wasted space.",
+   "why": "Angled tiered compartments stack flatware in less width and the tray expands to the drawer.",
+   "q": "Joseph Joseph DrawerStore expanding cutlery organizer grey",
+   "url": "https://www.amazon.com/dp/B08QH2RRDY?tag=stickexplains-20",
+   "img": "images/joseph-joseph-drawerstore-expanding-grey.svg"
   }
  ]
 }

@@ -159,6 +159,76 @@
    "q": "Sonos Era 300 wireless smart speaker Black Dolby Atmos",
    "url": "https://www.amazon.com/dp/B0BW2LV57K?tag=stickexplains-20",
    "img": "images/sonos-era-300-black.svg"
+  },
+  {
+   "id": "apple-tv-4k-64gb-3rd-gen",
+   "cat": "entertainment",
+   "name": "Apple 2022 Apple TV 4K Wi-Fi with 64GB Storage (3rd Generation) MN873LL/A",
+   "solve": "Turns a TV into a fast streaming hub with AirPlay and Apple Home control.",
+   "why": "Polished tvOS experience and Siri Remote for Apple households.",
+   "q": "Apple TV 4K Wi-Fi 64GB 3rd generation",
+   "url": "https://www.amazon.com/dp/B0BJLDVJTC?tag=stickexplains-20",
+   "img": "images/apple-tv-4k-64gb-3rd-gen.svg"
+  },
+  {
+   "id": "amazon-fire-tv-cube-3rd-gen",
+   "cat": "entertainment",
+   "name": "Amazon Fire TV Cube (3rd Gen) Hands-Free Streaming Device with Alexa, Wi-Fi 6E, 4K Ultra HD, Black",
+   "solve": "Adds hands-free Alexa streaming and control of TV and soundbar without hunting for remotes.",
+   "why": "Amazon's most powerful Fire TV, with Ethernet and HDMI-in for a cable box or console.",
+   "q": "Amazon Fire TV Cube 3rd Gen 4K Wi-Fi 6E",
+   "url": "https://www.amazon.com/dp/B09BZZ3MM7?tag=stickexplains-20",
+   "img": "images/amazon-fire-tv-cube-3rd-gen.svg"
+  },
+  {
+   "id": "amazon-echo-studio-graphite-newest",
+   "cat": "entertainment",
+   "name": "Amazon Echo Studio (Newest Model) Smart Speaker with Dolby Atmos, Built-in Smart Home Hub, Designed for Alexa+, Graphite",
+   "solve": "Fills a living room with spatial audio while doubling as a smart-home hub.",
+   "why": "Redesigned compact Studio with Dolby Atmos and Zigbee/Matter/Thread hub built in.",
+   "q": "Amazon Echo Studio newest model Graphite Dolby Atmos",
+   "url": "https://www.amazon.com/dp/B0DMQ1QMVV?tag=stickexplains-20",
+   "img": "images/amazon-echo-studio-graphite-newest.svg"
+  },
+  {
+   "id": "sonos-arc-ultra-black",
+   "cat": "entertainment",
+   "name": "Sonos Arc Ultra Soundbar with Dolby Atmos and Voice Control - 9.1.4 Surround Sound for TV and Music - Black (ARCG2US1BLK)",
+   "solve": "Replaces thin TV speakers with room-filling Dolby Atmos sound from one bar.",
+   "why": "Flagship single-bar Sonos option that can expand with Sub and Era rears later.",
+   "q": "Sonos Arc Ultra soundbar Dolby Atmos black",
+   "url": "https://www.amazon.com/dp/B0DFK28LBB?tag=stickexplains-20",
+   "img": "images/sonos-arc-ultra-black.svg"
+  },
+  {
+   "id": "sonos-move-2-black",
+   "cat": "entertainment",
+   "name": "Sonos Move 2 - Black - Wireless Portable Bluetooth Speaker (MOVE2US1BLK)",
+   "solve": "Moves stereo sound from living room to patio without a second speaker system.",
+   "why": "Wi-Fi at home, Bluetooth away, with long battery life and weather resistance.",
+   "q": "Sonos Move 2 black portable speaker",
+   "url": "https://www.amazon.com/dp/B0CGGYYK2D?tag=stickexplains-20",
+   "img": "images/sonos-move-2-black.svg"
+  },
+  {
+   "id": "jbl-flip-6-black",
+   "cat": "entertainment",
+   "name": "JBL Flip 6 Portable Bluetooth Speaker, Powerful Sound and Deep Bass, IPX7 Waterproof, 12 Hours Playtime, Black (JBLFLIP6BLKAM)",
+   "solve": "Brings waterproof, pocketable sound to the kitchen, bathroom, yard or travel bag.",
+   "why": "Proven compact JBL with strong bass for its size and PartyBoost pairing.",
+   "q": "JBL Flip 6 portable Bluetooth speaker black",
+   "url": "https://www.amazon.com/dp/B09GJVTRNZ?tag=stickexplains-20",
+   "img": "images/jbl-flip-6-black.svg"
+  },
+  {
+   "id": "amazon-echo-show-15-2nd-gen",
+   "cat": "entertainment",
+   "name": "Amazon Echo Show 15 (2nd Gen) Full HD 15.6-Inch Smart Display with Built-in Fire TV and Alexa Voice Remote, Black",
+   "solve": "Puts family calendars, smart-home controls and kitchen TV on one wall display.",
+   "why": "Large Fire TV display that works as both household hub and small TV.",
+   "q": "Amazon Echo Show 15 2nd Gen Fire TV smart display",
+   "url": "https://www.amazon.com/dp/B0C5DPSW5Y?tag=stickexplains-20",
+   "img": "images/amazon-echo-show-15-2nd-gen.svg"
   }
  ]
 }

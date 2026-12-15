@@ -49,6 +49,76 @@
    "q": "Resideo CHW3610W8001 WiFi water leak freeze detector",
    "url": "https://www.amazon.com/dp/B0DP7W92XQ?tag=stickexplains-20",
    "img": "images/resideo-l1-wifi-leak-freeze-chw3610w8001.svg"
+  },
+  {
+   "id": "first-alert-co615-plug-in-co",
+   "cat": "safety",
+   "name": "First Alert CO615 Dual-Power Plug-In Carbon Monoxide Detector with Battery Backup and Digital Display, White",
+   "solve": "Warns of invisible carbon monoxide near bedrooms or fuel-burning appliances, even during a power outage.",
+   "why": "Plug-in simplicity with a digital readout and battery backup from a major alarm brand.",
+   "q": "First Alert CO615 plug-in carbon monoxide alarm",
+   "url": "https://www.amazon.com/dp/B000Q5VMKG?tag=stickexplains-20",
+   "img": "images/first-alert-co615-plug-in-co.svg"
+  },
+  {
+   "id": "kidde-30cua10-v-hardwired-smoke-co",
+   "cat": "safety",
+   "name": "Kidde Smoke and Carbon Monoxide Detector, Hardwired with 10-Year Battery Backup, Voice Alerts, LED Status Lights, Interconnected, 30CUA10-V, 1 Pack",
+   "solve": "Replaces an aging hardwired alarm with combined smoke and CO protection and no yearly battery swaps.",
+   "why": "Current Kidde model with voice alerts, sealed 10-year backup and wired interconnection; no recall naming this model found in search.",
+   "q": "Kidde 30CUA10-V hardwired smoke carbon monoxide detector",
+   "url": "https://www.amazon.com/dp/B0CX6B86QS?tag=stickexplains-20",
+   "img": "images/kidde-30cua10-v-hardwired-smoke-co.svg"
+  },
+  {
+   "id": "first-alert-home1-fire-extinguisher",
+   "cat": "safety",
+   "name": "First Alert Fire Extinguisher for Home, Standard Rechargeable Compliance Unit, UL Rated 1-A:10-B:C, HOME1, Red, 1-Pack",
+   "solve": "Gives a kitchen, garage or hallway a ready extinguisher for small wood, liquid and electrical fires.",
+   "why": "Rechargeable all-metal HOME1 is a long-running, UL-rated home standard.",
+   "q": "First Alert HOME1 fire extinguisher 1-A:10-B:C",
+   "url": "https://www.amazon.com/dp/B01LTICQYE?tag=stickexplains-20",
+   "img": "images/first-alert-home1-fire-extinguisher.svg"
+  },
+  {
+   "id": "kidde-kl-2s-fire-escape-ladder",
+   "cat": "safety",
+   "name": "Kidde Fire Escape Ladder, 2-Story Rope Ladder, Extends to 13-Feet, Anti-Slip Rungs (KL-2S)",
+   "solve": "Provides a second-story window escape route when stairs are blocked by fire or smoke.",
+   "why": "Compact, tangle-resistant ladder from Kidde that stores under a bed or in a closet.",
+   "q": "Kidde KL-2S 2-story fire escape ladder 13 feet",
+   "url": "https://www.amazon.com/dp/B00005OU7B?tag=stickexplains-20",
+   "img": "images/kidde-kl-2s-fire-escape-ladder.svg"
+  },
+  {
+   "id": "apc-back-ups-be650g1",
+   "cat": "safety",
+   "name": "APC Battery Backup 650VA/390W Uninterruptible Power Supply for PC, BE650G1",
+   "solve": "Keeps a router, modem or PC running briefly through outages and protects against surges.",
+   "why": "Compact APC UPS sized for home-office and network gear, with surge protection.",
+   "q": "APC BE650G1 650VA battery backup surge protector",
+   "url": "https://www.amazon.com/dp/B005GZRUZW?tag=stickexplains-20",
+   "img": "images/apc-back-ups-be650g1.svg"
+  },
+  {
+   "id": "x-sense-sc07-wx-3pack",
+   "cat": "safety",
+   "name": "X-Sense Smart Smoke Detector Carbon Monoxide Detector Combo, SC07-WX, 3-Pack, Wi-Fi with App Notifications, Replaceable Battery",
+   "solve": "Adds phone alerts for smoke and CO in several rooms without hardwiring.",
+   "why": "Three Wi-Fi combo alarms make whole-home coverage affordable.",
+   "q": "X-Sense SC07-WX smart smoke carbon monoxide 3 pack",
+   "url": "https://www.amazon.com/dp/B0CFKNFTC7?tag=stickexplains-20",
+   "img": "images/x-sense-sc07-wx-3pack.svg"
+  },
+  {
+   "id": "prepared-hero-fire-blanket-2pack",
+   "cat": "safety",
+   "name": "Prepared Hero Emergency Fire Blanket - 2 Pack - Fire Suppression for Kitchen, 40 x 40 Inch Fiberglass Fire Blanket for Home",
+   "solve": "Smothers a small pan or stovetop fire quickly without extinguisher mess.",
+   "why": "Two blankets let one live in the kitchen and one in the garage or near a grill.",
+   "q": "Prepared Hero emergency fire blanket 2 pack kitchen",
+   "url": "https://www.amazon.com/dp/B08TYT543Y?tag=stickexplains-20",
+   "img": "images/prepared-hero-fire-blanket-2pack.svg"
   }
  ]
 }

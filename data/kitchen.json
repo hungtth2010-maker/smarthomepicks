@@ -229,6 +229,126 @@
    "q": "Ninja Professional Plus blender BN701",
    "url": "https://www.amazon.com/dp/B0855B5Z6F?tag=stickexplains-20",
    "img": "images/ninja-professional-plus-blender-bn701.svg"
+  },
+  {
+   "id": "ninja-creami-nc301-silver",
+   "cat": "kitchen",
+   "name": "Ninja NC301 CREAMi Ice Cream Maker, 7 One-Touch Programs, with (2) Pint Containers & Lids, Silver",
+   "solve": "Turns frozen bases into ice cream, gelato, sorbet and smoothie bowls at home without a big churner.",
+   "why": "Compact, hugely popular countertop treat maker with two pints included.",
+   "q": "Ninja CREAMi NC301 ice cream maker silver",
+   "url": "https://www.amazon.com/dp/B08QXB9BH5?tag=stickexplains-20",
+   "img": "images/ninja-creami-nc301-silver.svg"
+  },
+  {
+   "id": "ge-profile-opal-2-nugget-ice-xpio23scss",
+   "cat": "kitchen",
+   "name": "GE Profile Opal 2.0 Countertop Nugget Ice Maker with WiFi, Stainless Steel (XPIO23SCSS)",
+   "solve": "Makes chewable nugget ice at home instead of relying on freezer trays or store bags.",
+   "why": "The best-known nugget-ice machine, with WiFi scheduling via SmartHQ.",
+   "q": "GE Profile Opal 2.0 nugget ice maker XPIO23SCSS",
+   "url": "https://www.amazon.com/dp/B09SBW246Y?tag=stickexplains-20",
+   "img": "images/ge-profile-opal-2-nugget-ice-xpio23scss.svg"
+  },
+  {
+   "id": "vitamix-vx1-black-64oz",
+   "cat": "kitchen",
+   "name": "Vitamix VX1 Blender, 10-Speeds, 64 Oz Classic Container, Black (075804)",
+   "solve": "Blends smoothies, soups and frozen drinks that stall weaker blenders.",
+   "why": "Current entry Vitamix replacing the phased-out E310, with the big 64 oz container.",
+   "q": "Vitamix VX1 blender 64 oz black",
+   "url": "https://www.amazon.com/dp/B0G6FR8V9Y?tag=stickexplains-20",
+   "img": "images/vitamix-vx1-black-64oz.svg"
+  },
+  {
+   "id": "oxo-pop-container-10-piece",
+   "cat": "kitchen",
+   "name": "OXO Good Grips 10-Piece POP Food Storage Container Set, White",
+   "solve": "Keeps flour, sugar, pasta and snacks sealed and visible instead of in torn bags.",
+   "why": "Stackable one-push-seal pantry system in varied staple sizes.",
+   "q": "OXO Good Grips 10 piece POP container set",
+   "url": "https://www.amazon.com/dp/B07TBBL1C2?tag=stickexplains-20",
+   "img": "images/oxo-pop-container-10-piece.svg"
+  },
+  {
+   "id": "fullstar-pro-chopper-4-in-1-white",
+   "cat": "kitchen",
+   "name": "Fullstar The Original Pro Chopper Vegetable Chopper and Spiralizer, 4 in 1, White",
+   "solve": "Dices onions and vegetables into a catch container, cutting prep time and mess.",
+   "why": "The original viral manual chopper, simple and easy to store.",
+   "q": "Fullstar original pro vegetable chopper 4 in 1 white",
+   "url": "https://www.amazon.com/dp/B0764HS4SL?tag=stickexplains-20",
+   "img": "images/fullstar-pro-chopper-4-in-1-white.svg"
+  },
+  {
+   "id": "cuisinart-14-cup-dfp-14bcny",
+   "cat": "kitchen",
+   "name": "Cuisinart Food Processor 14-Cup, 720-Watt, Stainless Steel (DFP-14BCNY)",
+   "solve": "Slices, shreds, chops and kneads dough in large batches without hand work.",
+   "why": "Long-running full-size workhorse with a wide feed tube.",
+   "q": "Cuisinart 14 cup food processor DFP-14BCNY",
+   "url": "https://www.amazon.com/dp/B01AXM4WV2?tag=stickexplains-20",
+   "img": "images/cuisinart-14-cup-dfp-14bcny.svg"
+  },
+  {
+   "id": "rubbermaid-brilliance-44-piece",
+   "cat": "kitchen",
+   "name": "Rubbermaid Brilliance BPA Free 44-Piece Food Storage Containers Set with Lids (22 containers)",
+   "solve": "Stores leftovers and meal prep in clear leak-resistant containers that stack neatly.",
+   "why": "Big family-size set with latching lids and clear bases.",
+   "q": "Rubbermaid Brilliance 44 piece food storage containers",
+   "url": "https://www.amazon.com/dp/B07X64Z8RM?tag=stickexplains-20",
+   "img": "images/rubbermaid-brilliance-44-piece.svg"
+  },
+  {
+   "id": "sodastream-terra-black-starter",
+   "cat": "kitchen",
+   "name": "SodaStream Terra Sparkling Water Maker Starter Kit with CO2 and Bubly Drop, Black",
+   "solve": "Carbonates tap water at home, cutting cans, bottles and store trips.",
+   "why": "No-power, snap-lock bottle design that is simple to use daily.",
+   "q": "SodaStream Terra sparkling water maker black starter kit",
+   "url": "https://www.amazon.com/dp/B0B2X132WK?tag=stickexplains-20",
+   "img": "images/sodastream-terra-black-starter.svg"
+  },
+  {
+   "id": "ember-mug-2-14oz-black",
+   "cat": "kitchen",
+   "name": "Ember Temperature Control Smart Mug 2, 14 Oz, App-Controlled Heated Coffee Mug, Black (CM191400US)",
+   "solve": "Keeps coffee or tea at a chosen drinking temperature instead of going cold at a desk.",
+   "why": "The original smart heated mug with app temperature control.",
+   "q": "Ember Mug 2 14 oz black smart mug",
+   "url": "https://www.amazon.com/dp/B07Z5H4TF5?tag=stickexplains-20",
+   "img": "images/ember-mug-2-14oz-black.svg"
+  },
+  {
+   "id": "breville-smart-oven-air-fryer-pro-bov900bss",
+   "cat": "kitchen",
+   "name": "Breville Smart Oven Air Fryer Pro, Brushed Stainless Steel (BOV900BSS)",
+   "solve": "Replaces a toaster oven and air fryer for pizza, roasts and family-size trays.",
+   "why": "Large 1 cu ft cavity with 13 functions, a proven premium countertop oven.",
+   "q": "Breville Smart Oven Air Fryer Pro BOV900BSS",
+   "url": "https://www.amazon.com/dp/B01N5UPTZS?tag=stickexplains-20",
+   "img": "images/breville-smart-oven-air-fryer-pro-bov900bss.svg"
+  },
+  {
+   "id": "foodsaver-fm2100-vacuum-sealer",
+   "cat": "kitchen",
+   "name": "FoodSaver FM2100 Vacuum Sealer Machine with Starter Bags and Roll, Black (FM2100-000)",
+   "solve": "Vacuum-seals meat and bulk food for the freezer to slow freezer burn and waste.",
+   "why": "Name-brand sealer with built-in roll storage, cutter and accessory hose.",
+   "q": "FoodSaver FM2100 vacuum sealer machine",
+   "url": "https://www.amazon.com/dp/B00LUGK5QW?tag=stickexplains-20",
+   "img": "images/foodsaver-fm2100-vacuum-sealer.svg"
+  },
+  {
+   "id": "joseph-joseph-folio-4-piece-sage-60197",
+   "cat": "kitchen",
+   "name": "Joseph Joseph Folio 4-Piece Colour-Coded Cutting Board Set with Slimline Case, Sage Green (60197)",
+   "solve": "Keeps separate boards for meat, fish, vegetables and cooked food in one slim case.",
+   "why": "Colour-coded boards that store upright without taking a drawer.",
+   "q": "Joseph Joseph Folio 4 piece cutting board set sage 60197",
+   "url": "https://www.amazon.com/dp/B0986BVJX5?tag=stickexplains-20",
+   "img": "images/joseph-joseph-folio-4-piece-sage-60197.svg"
   }
  ]
 }

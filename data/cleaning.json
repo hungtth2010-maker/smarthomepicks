@@ -219,6 +219,86 @@
    "q": "BISSELL Little Green Pet Deluxe 3353 portable carpet cleaner",
    "url": "https://www.amazon.com/dp/B09XFGWM2B?tag=stickexplains-20",
    "img": "images/bissell-little-green-pet-deluxe-3353.svg"
+  },
+  {
+   "id": "shark-ai-ultra-av2501s",
+   "cat": "cleaning",
+   "name": "Shark AV2501S AI Ultra Robot Vacuum with Matrix Clean, Home Mapping, 30-Day HEPA Bagless Self-Empty Base, Dark Grey",
+   "solve": "Vacuums pet hair and daily dirt on a schedule and empties itself into a bagless base.",
+   "why": "Self-emptying robot with no dust-bag refills to buy.",
+   "q": "Shark AV2501S AI Ultra robot vacuum",
+   "url": "https://www.amazon.com/dp/B09H8CWFNK?tag=stickexplains-20",
+   "img": "images/shark-ai-ultra-av2501s.svg"
+  },
+  {
+   "id": "roborock-s8-maxv-ultra-black",
+   "cat": "cleaning",
+   "name": "Roborock S8 MaxV Ultra Robot Vacuum and Sonic Mop with Self-Emptying/Washing/Drying Dock, Black",
+   "solve": "Vacuums and mops, then empties, washes and dries itself at the dock.",
+   "why": "Flagship hands-off cleaning with strong suction and obstacle avoidance.",
+   "q": "Roborock S8 MaxV Ultra robot vacuum black",
+   "url": "https://www.amazon.com/dp/B0CQLPNB2X?tag=stickexplains-20",
+   "img": "images/roborock-s8-maxv-ultra-black.svg"
+  },
+  {
+   "id": "dyson-v8-cordless-silver-nickel-sv25",
+   "cat": "cleaning",
+   "name": "Dyson V8 Cordless Vacuum, Silver/Nickel (SV25)",
+   "solve": "Handles floors, stairs and quick spills cord-free and converts to a handheld.",
+   "why": "Light, proven Dyson stick at a lower tier than the V15 already in the shop.",
+   "q": "Dyson V8 cordless vacuum silver nickel SV25",
+   "url": "https://www.amazon.com/dp/B09YS9N7H2?tag=stickexplains-20",
+   "img": "images/dyson-v8-cordless-silver-nickel-sv25.svg"
+  },
+  {
+   "id": "ocedar-easywring-spin-mop-bucket",
+   "cat": "cleaning",
+   "name": "O-Cedar EasyWring Microfiber Spin Mop and Bucket Floor Cleaning System, Red/Gray, Standard (153185)",
+   "solve": "Mops hard floors with foot-pedal wringing, so hands stay out of dirty water.",
+   "why": "The best-known spin mop system, simple and effective for weekly floors.",
+   "q": "O-Cedar EasyWring spin mop bucket system",
+   "url": "https://www.amazon.com/dp/B00WSWGVZQ?tag=stickexplains-20",
+   "img": "images/ocedar-easywring-spin-mop-bucket.svg"
+  },
+  {
+   "id": "bissell-pet-hair-eraser-handheld-2390a",
+   "cat": "cleaning",
+   "name": "BISSELL Pet Hair Eraser Cordless Hand Vacuum, Lithium Ion, with Upholstery, Brush and Crevice Tools (2390A)",
+   "solve": "Picks pet hair off sofas, stairs, pet beds and car seats between full vacuums.",
+   "why": "Purpose-built handheld with a motorised upholstery tool.",
+   "q": "BISSELL Pet Hair Eraser cordless hand vacuum 2390A",
+   "url": "https://www.amazon.com/dp/B07CB6RBSP?tag=stickexplains-20",
+   "img": "images/bissell-pet-hair-eraser-handheld-2390a.svg"
+  },
+  {
+   "id": "hoover-smartwash-fh52000",
+   "cat": "cleaning",
+   "name": "Hoover SmartWash+ Automatic Carpet Cleaner Machine, Turquoise (FH52000)",
+   "solve": "Deep-cleans carpets and upholstery by pushing forward to wash and pulling back to dry.",
+   "why": "Trigger-free automatic carpet shampooer that is easy for first-time users.",
+   "q": "Hoover SmartWash automatic carpet cleaner FH52000",
+   "url": "https://www.amazon.com/dp/B07DTKXTXV?tag=stickexplains-20",
+   "img": "images/hoover-smartwash-fh52000.svg"
+  },
+  {
+   "id": "lg-cordzero-a949-a949ktms",
+   "cat": "cleaning",
+   "name": "LG CordZero A949 Cordless Stick Vacuum with Auto-Empty Base, Extra Battery and Power Mop (A949KTMS)",
+   "solve": "Cleans a whole home cord-free, then empties and charges in its tower.",
+   "why": "Two batteries and an auto-empty tower suit larger homes and pet hair.",
+   "q": "LG CordZero A949 cordless stick vacuum A949KTMS",
+   "url": "https://www.amazon.com/dp/B0CS45SYW7?tag=stickexplains-20",
+   "img": "images/lg-cordzero-a949-a949ktms.svg"
+  },
+  {
+   "id": "black-decker-dustbuster-advancedclean-plus-hhvk515j00ff",
+   "cat": "cleaning",
+   "name": "BLACK+DECKER dustbuster Portable Cordless Handheld Vacuum, 20V AdvancedClean+ (HHVK515J00FF), Black",
+   "solve": "Grabs crumbs, litter and car dirt quickly without dragging out a full vacuum.",
+   "why": "Strong, compact handheld for kitchens, dorms and cars.",
+   "q": "BLACK+DECKER dustbuster 20V AdvancedClean+ HHVK515J00FF",
+   "url": "https://www.amazon.com/dp/B07T17TDLR?tag=stickexplains-20",
+   "img": "images/black-decker-dustbuster-advancedclean-plus-hhvk515j00ff.svg"
   }
  ]
 }

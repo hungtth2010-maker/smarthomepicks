@@ -39,6 +39,86 @@
    "q": "TOTO Washlet C5 SW3084 elongated cotton white",
    "url": "https://www.amazon.com/dp/B08S473TPS?tag=stickexplains-20",
    "img": "images/toto-washlet-c5-sw3084.svg"
+  },
+  {
+   "id": "madesmart-2-tier-bath-organizer-frost",
+   "cat": "bathroom",
+   "name": "madesmart 2 Tier Bath Organizer, Undersink Storage with Sliding Drawers, Frost",
+   "solve": "Tames the jumble of bottles and cleaning supplies under a bathroom sink.",
+   "why": "Two sliding baskets with adjustable dividers pull out so back items stay reachable.",
+   "q": "madesmart 2 tier bath organizer frost sliding drawers",
+   "url": "https://www.amazon.com/dp/B06Y2FS8FK?tag=stickexplains-20",
+   "img": "images/madesmart-2-tier-bath-organizer-frost.svg"
+  },
+  {
+   "id": "joseph-joseph-easystore-compact-toothbrush-caddy",
+   "cat": "bathroom",
+   "name": "Joseph Joseph EasyStore Compact Toothbrush Holder Caddy Bathroom Storage, Grey/White (70509)",
+   "solve": "Keeps toothbrushes, toothpaste and razors upright and drained instead of lying in sink puddles.",
+   "why": "Compact divided caddy separates brushes and comes apart for rinsing clean.",
+   "q": "Joseph Joseph EasyStore compact toothbrush holder 70509",
+   "url": "https://www.amazon.com/dp/B0797B4NJQ?tag=stickexplains-20",
+   "img": "images/joseph-joseph-easystore-compact-toothbrush-caddy.svg"
+  },
+  {
+   "id": "luxe-bidet-neo-185-white",
+   "cat": "bathroom",
+   "name": "LUXE Bidet NEO 185 Self-Cleaning Dual Nozzle Non-Electric Bidet Attachment, White",
+   "solve": "Adds a bidet wash to an existing toilet without replacing the toilet or adding electricity.",
+   "why": "Dual nozzles with adjustable pressure give an affordable, renter-friendly bathroom upgrade.",
+   "q": "LUXE Bidet NEO 185 white bidet attachment",
+   "url": "https://www.amazon.com/dp/B00P2XZIP2?tag=stickexplains-20",
+   "img": "images/luxe-bidet-neo-185-white.svg"
+  },
+  {
+   "id": "delta-in2ition-58480pk-chrome",
+   "cat": "bathroom",
+   "name": "Delta Faucet 5-Spray In2ition Dual Shower Head with Handheld Spray, H2Okinetic Chrome 58480-PK",
+   "solve": "Gives both a fixed shower head and a handheld sprayer for rinsing, kids and tub cleaning.",
+   "why": "The handheld docks magnetically in the center, so one fitting does both jobs.",
+   "q": "Delta In2ition 58480-PK chrome dual shower head",
+   "url": "https://www.amazon.com/dp/B00TA85LM0?tag=stickexplains-20",
+   "img": "images/delta-in2ition-58480pk-chrome.svg"
+  },
+  {
+   "id": "tubshroom-ultra-stainless-single",
+   "cat": "bathroom",
+   "name": "TubShroom Ultra Revolutionary Bath Tub Drain Protector Hair Catcher, Stainless Steel, Single Pack",
+   "solve": "Catches hair inside the tub drain before it builds into a slow-draining clog.",
+   "why": "Stainless mushroom design sits in the drain and wipes clean after each shower.",
+   "q": "TubShroom Ultra stainless steel single pack",
+   "url": "https://www.amazon.com/dp/B07PB6ZX9Y?tag=stickexplains-20",
+   "img": "images/tubshroom-ultra-stainless-single.svg"
+  },
+  {
+   "id": "simplehuman-sensor-mirror-8in-brushed",
+   "cat": "bathroom",
+   "name": "simplehuman 8\" Round Sensor Makeup Mirror with Touch-Control Dual Light Settings, 5x Magnification, Rechargeable and Cordless, Brushed Stainless Steel",
+   "solve": "Lights up automatically for shaving or makeup in a dim bathroom and magnifies detail.",
+   "why": "Cordless rechargeable design keeps the counter free of cables while giving even light.",
+   "q": "simplehuman 8 inch round sensor mirror brushed stainless",
+   "url": "https://www.amazon.com/dp/B08FWPG4J7?tag=stickexplains-20",
+   "img": "images/simplehuman-sensor-mirror-8in-brushed.svg"
+  },
+  {
+   "id": "waterpik-aquarius-wp660-white",
+   "cat": "bathroom",
+   "name": "Waterpik Aquarius Water Flosser, 10 Settings, 7 Tips, White WP-660",
+   "solve": "Flushes food and plaque from between teeth and around braces where string floss is awkward.",
+   "why": "Countertop tank and 10 pressure settings suit multiple users sharing one bathroom.",
+   "q": "Waterpik Aquarius WP-660 white water flosser",
+   "url": "https://www.amazon.com/dp/B00HFQQ0VU?tag=stickexplains-20",
+   "img": "images/waterpik-aquarius-wp660-white.svg"
+  },
+  {
+   "id": "broan-nutone-ae80lk-bath-fan-led",
+   "cat": "bathroom",
+   "name": "Broan-NuTone AE80LK Bathroom Exhaust Fan with LED CleanCover, 80 CFM, 0.7 Sones, White",
+   "solve": "Pulls shower steam and odors out of a bathroom to help prevent mirror fog and mildew.",
+   "why": "Quiet 80 CFM fan with built-in LED light replaces a noisy, dim builder-grade fan.",
+   "q": "Broan NuTone AE80LK 80 CFM bath fan LED",
+   "url": "https://www.amazon.com/dp/B00NHJHTFU?tag=stickexplains-20",
+   "img": "images/broan-nutone-ae80lk-bath-fan-led.svg"
   }
  ]
 }

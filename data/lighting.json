@@ -219,6 +219,106 @@
    "q": "Govee Glide RGBIC wall lights H6062 6 pcs",
    "url": "https://www.amazon.com/dp/B091L21GZK?tag=stickexplains-20",
    "img": "images/govee-glide-wall-lights-h6062-6pcs.svg"
+  },
+  {
+   "id": "philips-hue-go-white-1pack",
+   "cat": "lighting",
+   "name": "Philips Hue Go Smart Portable Table Lamp, 1-Pack, White, White and Color Ambiance",
+   "solve": "Gives cordless, color-changing light you can carry between rooms, patio and bedside.",
+   "why": "Rechargeable Hue lamp that also joins a Hue system for app and voice control.",
+   "q": "Philips Hue Go portable table lamp white",
+   "url": "https://www.amazon.com/dp/B07Z8CNCLN?tag=stickexplains-20",
+   "img": "images/philips-hue-go-white-1pack.svg"
+  },
+  {
+   "id": "philips-hue-br30-color-2pack",
+   "cat": "lighting",
+   "name": "Philips Hue BR30 LED Smart Light Bulbs, White and Color Ambiance, 2-Pack (578096)",
+   "solve": "Turns recessed ceiling flood lights into dimmable, color-changing smart lights.",
+   "why": "Bright BR30 flood format for kitchens and living rooms already in the Hue ecosystem.",
+   "q": "Philips Hue BR30 white and color ambiance 2-pack 578096",
+   "url": "https://www.amazon.com/dp/B0B9ZXFBN1?tag=stickexplains-20",
+   "img": "images/philips-hue-br30-color-2pack.svg"
+  },
+  {
+   "id": "govee-neon-rope-light-2-16-4ft-white",
+   "cat": "lighting",
+   "name": "Govee Neon Rope Light 2 RGBIC, 16.4ft, White (H61D5)",
+   "solve": "Bends into custom wall shapes and outlines for accent lighting a straight strip cannot make.",
+   "why": "Matter support, shape mapping and segmented RGBIC color in a flexible neon-style rope.",
+   "q": "Govee Neon Rope Light 2 16.4ft white H61D5",
+   "url": "https://www.amazon.com/dp/B0CQN1B4JM?tag=stickexplains-20",
+   "img": "images/govee-neon-rope-light-2-16-4ft-white.svg"
+  },
+  {
+   "id": "govee-glide-hexa-10pack-h6061",
+   "cat": "lighting",
+   "name": "Govee Glide Hexa Light Panels RGBIC Hexagon LED Wall Lights, 10 Pack (H6061)",
+   "solve": "Builds a modular hexagon light wall for a gaming room, office or living-room feature wall.",
+   "why": "Ten panels on one Wi-Fi controller with music sync, for less than premium panel systems.",
+   "q": "Govee Glide Hexa light panels 10 pack H6061",
+   "url": "https://www.amazon.com/dp/B09FK1GSXY?tag=stickexplains-20",
+   "img": "images/govee-glide-hexa-10pack-h6061.svg"
+  },
+  {
+   "id": "nanoleaf-lines-9pack",
+   "cat": "lighting",
+   "name": "Nanoleaf Lines WiFi Smart RGBW Wall Lights Smarter Kit, 60 Degree, 9 Lines (NL59-K-0003LW-9PK)",
+   "solve": "Creates backlit geometric wall designs that double as ambient room lighting.",
+   "why": "Modular bars with music and screen sync in the Nanoleaf ecosystem.",
+   "q": "Nanoleaf Lines smarter kit 9 lines NL59",
+   "url": "https://www.amazon.com/dp/B09LWVWN8M?tag=stickexplains-20",
+   "img": "images/nanoleaf-lines-9pack.svg"
+  },
+  {
+   "id": "lifx-beam-6piece-kit",
+   "cat": "lighting",
+   "name": "LIFX Beam Smart Light Bar 6 Piece Kit, Multicolor (L3BEAMKITUS)",
+   "solve": "Frames a desk, TV or wall with modular color light bars instead of a plain strip.",
+   "why": "Wi-Fi bars with many color zones and no hub required.",
+   "q": "LIFX Beam 6 piece kit L3BEAMKITUS",
+   "url": "https://www.amazon.com/dp/B073177QS8?tag=stickexplains-20",
+   "img": "images/lifx-beam-6piece-kit.svg"
+  },
+  {
+   "id": "tapo-l535e-2pack",
+   "cat": "lighting",
+   "name": "TP-Link Tapo L535E Smart Light Bulbs A19 E26, 1100 Lumens, Matter, Multicolor, 2-Pack",
+   "solve": "Makes ordinary lamps smart and color-changing without a hub or rewiring.",
+   "why": "Bright 1100-lumen Matter bulbs that work across Alexa, Google and Apple Home.",
+   "q": "Tapo L535E smart bulb 2-pack",
+   "url": "https://www.amazon.com/dp/B0CFG9SHPQ?tag=stickexplains-20",
+   "img": "images/tapo-l535e-2pack.svg"
+  },
+  {
+   "id": "kasa-kl420l5-strip-16-4ft",
+   "cat": "lighting",
+   "name": "Kasa Smart LED Light Strip KL420L5, 50 Color Zones RGBIC, 16.4ft Wi-Fi",
+   "solve": "Adds segmented color accent light under cabinets, behind a TV or along a bed frame.",
+   "why": "50 RGBIC zones with Alexa/Google control and no hub, at a budget price.",
+   "q": "Kasa KL420L5 light strip 16.4ft",
+   "url": "https://www.amazon.com/dp/B09QBD5J7S?tag=stickexplains-20",
+   "img": "images/kasa-kl420l5-strip-16-4ft.svg"
+  },
+  {
+   "id": "benq-genie-ereading-lamp-silver",
+   "cat": "lighting",
+   "name": "BenQ Genie e-Reading Desk Lamp, Dimmable, Auto-Dimming, Matte Silver",
+   "solve": "Lights a whole desk evenly for reading and screen work without a harsh hotspot.",
+   "why": "Wide oval light coverage, ambient auto-dimming and high color rendering for a home office.",
+   "q": "BenQ Genie e-Reading desk lamp matte silver",
+   "url": "https://www.amazon.com/dp/B0CVKN82QR?tag=stickexplains-20",
+   "img": "images/benq-genie-ereading-lamp-silver.svg"
+  },
+  {
+   "id": "eve-flare-thread-lamp",
+   "cat": "lighting",
+   "name": "Eve Flare Portable Smart LED Lamp, Apple HomeKit, IP65, Wireless Charging, Bluetooth and Thread (20EBV9901)",
+   "solve": "Provides portable color light indoors or on a patio that can be carried where it is needed.",
+   "why": "Water-resistant orb lamp with Thread for responsive Apple Home control.",
+   "q": "Eve Flare portable smart lamp Thread 20EBV9901",
+   "url": "https://www.amazon.com/dp/B0C4VS6Y3L?tag=stickexplains-20",
+   "img": "images/eve-flare-thread-lamp.svg"
   }
  ]
 }

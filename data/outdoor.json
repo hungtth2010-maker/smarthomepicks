@@ -139,6 +139,66 @@
    "q": "Sonos Roam 2 portable waterproof speaker White",
    "url": "https://www.amazon.com/dp/B0CY6TTR3C?tag=stickexplains-20",
    "img": "images/sonos-roam-2-white.svg"
+  },
+  {
+   "id": "kasa-outdoor-plug-ep40",
+   "cat": "outdoor",
+   "name": "Kasa Outdoor Smart Plug, Smart Home Wi-Fi Outlet with 2 Sockets, EP40, IP64 Weather Resistance, Black",
+   "solve": "Schedules patio lights, holiday lights or a fountain and controls them from your phone.",
+   "why": "Two independently controlled outlets, no hub required, at a low price.",
+   "q": "Kasa EP40 outdoor smart plug 2 sockets",
+   "url": "https://www.amazon.com/dp/B091FXH2FR?tag=stickexplains-20",
+   "img": "images/kasa-outdoor-plug-ep40.svg"
+  },
+  {
+   "id": "govee-permanent-outdoor-lights-2-100ft-white",
+   "cat": "outdoor",
+   "name": "Govee Permanent Outdoor Lights 2, 100ft RGBIC Outdoor Lights with 72 LED Lights, IP67 Waterproof, 100 Scene Modes, Works with Alexa and Google Assistant, White (H705E)",
+   "solve": "Ends yearly ladder work for holiday lights with permanent eave lighting for every season.",
+   "why": "100ft RGBIC kit with app scenes and voice control for daily and holiday looks.",
+   "q": "Govee Permanent Outdoor Lights 2 100ft H705E white",
+   "url": "https://www.amazon.com/dp/B0D14WP9TB?tag=stickexplains-20",
+   "img": "images/govee-permanent-outdoor-lights-2-100ft-white.svg"
+  },
+  {
+   "id": "philips-hue-calla-pathway-extension",
+   "cat": "outdoor",
+   "name": "Philips Hue Calla Outdoor Pathway LED Light, 1-Pack, White and Color Ambiance, Weatherproof Low Voltage (802082)",
+   "solve": "Lights a dark walkway or garden bed with color-changing, app-controlled path lighting.",
+   "why": "Premium Hue bollard that joins existing Hue scenes and schedules.",
+   "q": "Philips Hue Calla outdoor pathway light 802082",
+   "url": "https://www.amazon.com/dp/B07DBLN17Z?tag=stickexplains-20",
+   "img": "images/philips-hue-calla-pathway-extension.svg"
+  },
+  {
+   "id": "birdfy-feeder-1-2k-camera",
+   "cat": "outdoor",
+   "name": "NETVUE by Birdfy Smart Bird Feeder with 2K Camera, Solar Powered, Auto Record, Notify and Save Videos, 2-Way Audio (Feeder 1)",
+   "solve": "Records and identifies backyard birds automatically so you never miss a visit.",
+   "why": "Solar 2K camera feeder with app alerts and free cloud clips for core use.",
+   "q": "NETVUE by Birdfy smart bird feeder 2K camera Feeder 1",
+   "url": "https://www.amazon.com/dp/B0B56BFH7P?tag=stickexplains-20",
+   "img": "images/birdfy-feeder-1-2k-camera.svg"
+  },
+  {
+   "id": "lutron-caseta-outdoor-plug-pd-15out-bl",
+   "cat": "outdoor",
+   "name": "Lutron Caseta Smart Outdoor Plug for Lights and Motors (Smart Hub Required), PD-15OUT-BL, Black",
+   "solve": "Automates patio lights, landscape lighting or a small motor on a reliable schedule.",
+   "why": "Rugged Lutron plug rated for lights and 1/2 HP motors, built for year-round outdoor use.",
+   "q": "Lutron Caseta outdoor smart plug PD-15OUT-BL",
+   "url": "https://www.amazon.com/dp/B08YPFFM58?tag=stickexplains-20",
+   "img": "images/lutron-caseta-outdoor-plug-pd-15out-bl.svg"
+  },
+  {
+   "id": "weatherflow-tempest-weather-station",
+   "cat": "outdoor",
+   "name": "WeatherFlow Tempest Weather Station with Built-in Wind Meter, Rain Gauge and Accurate Weather Forecasts, Wireless, App and Alexa Enabled",
+   "solve": "Shows hyper-local wind, rain and temperature at your house instead of a distant airport forecast.",
+   "why": "Solar, no-moving-parts station with app data for garden, patio and storm awareness.",
+   "q": "WeatherFlow Tempest weather station wireless",
+   "url": "https://www.amazon.com/dp/B0868WY7NY?tag=stickexplains-20",
+   "img": "images/weatherflow-tempest-weather-station.svg"
   }
  ]
 }
