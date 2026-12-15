@@ -409,6 +409,106 @@
    "q": "THIRDREALITY Zigbee smart plug energy monitoring 4 pack",
    "url": "https://www.amazon.com/dp/B0BPY5D1KC?tag=stickexplains-20",
    "img": "images/thirdreality-zigbee-plug-energy-4pack.svg"
+  },
+  {
+   "id": "lutron-caseta-fan-control-pd-fsqn-wh",
+   "cat": "smart",
+   "name": "Lutron Caseta Smart Fan Speed Control PD-FSQN-WH, White",
+   "solve": "A ceiling fan stuck on pull chains and a dumb wall switch.",
+   "why": "In-wall 4-speed fan control that joins Caseta scenes, schedules and voice control.",
+   "q": "Lutron Caseta fan speed control PD-FSQN-WH",
+   "url": "https://www.amazon.com/dp/B07N1GXM38?tag=stickexplains-20",
+   "img": "images/lutron-caseta-fan-control-pd-fsqn-wh.svg"
+  },
+  {
+   "id": "philips-hue-tap-dial-switch-white",
+   "cat": "smart",
+   "name": "Philips Hue Wall Tap Dial Light Switch, Portable, White, 1-Pack",
+   "solve": "Reaching for the phone every time Hue lights need adjusting.",
+   "why": "Four scene buttons plus a rotating dial for brightness, mountable or portable with no wiring.",
+   "q": "Philips Hue Tap Dial Switch white",
+   "url": "https://www.amazon.com/dp/B0B6LLKHTM?tag=stickexplains-20",
+   "img": "images/philips-hue-tap-dial-switch-white.svg"
+  },
+  {
+   "id": "bond-bridge-bd-1000",
+   "cat": "smart",
+   "name": "Bond Bridge BD-1000 RF Smart Controller for Ceiling Fans, Shades and Fireplaces",
+   "solve": "Remote-only ceiling fans and shades that cannot join Alexa/Google routines.",
+   "why": "Learns RF remotes to add app and voice control without rewiring the fan.",
+   "q": "Bond Bridge BD-1000 ceiling fan",
+   "url": "https://www.amazon.com/dp/B071GVGVVH?tag=stickexplains-20",
+   "img": "images/bond-bridge-bd-1000.svg"
+  },
+  {
+   "id": "broadlink-rm4-pro",
+   "cat": "smart",
+   "name": "BroadLink RM4 Pro IR and RF Universal Remote Hub",
+   "solve": "A pile of remotes for TV, AC and RF curtains or fans.",
+   "why": "One Wi-Fi hub that learns IR/RF remotes for app, Alexa and Google control.",
+   "q": "BroadLink RM4 Pro IR RF hub",
+   "url": "https://www.amazon.com/dp/B083LBMX64?tag=stickexplains-20",
+   "img": "images/broadlink-rm4-pro.svg"
+  },
+  {
+   "id": "kasa-hs210-kit",
+   "cat": "smart",
+   "name": "Kasa Smart 3-Way Switch HS210 KIT, White, 2-Pack",
+   "solve": "Hallway/stair lights controlled from two switches that cannot be automated.",
+   "why": "Wi-Fi 3-way kit for app, voice and schedules with no hub required.",
+   "q": "Kasa HS210 KIT 3 way switch",
+   "url": "https://www.amazon.com/dp/B07724HNTX?tag=stickexplains-20",
+   "img": "images/kasa-hs210-kit.svg"
+  },
+  {
+   "id": "aqara-cube-t1-pro",
+   "cat": "smart",
+   "name": "Aqara Cube T1 Pro Scene Controller (AQ-T1P-PRO)",
+   "solve": "Smart scenes buried in phone apps instead of one bedside control.",
+   "why": "Six-sided cube: flip, rotate, shake or tap to trigger scenes and dim lights.",
+   "q": "Aqara Cube T1 Pro",
+   "url": "https://www.amazon.com/dp/B0BHWS3VTZ?tag=stickexplains-20",
+   "img": "images/aqara-cube-t1-pro.svg"
+  },
+  {
+   "id": "eve-door-window-matter",
+   "cat": "smart",
+   "name": "Eve Door & Window (Matter) Smart Contact Sensor, 1-Pack (20EBN9901)",
+   "solve": "Not knowing if a door or window was left open.",
+   "why": "Matter-over-Thread contact sensor for alerts and automations across major platforms.",
+   "q": "Eve Door Window Matter sensor",
+   "url": "https://www.amazon.com/dp/B0BZ8YV5GW?tag=stickexplains-20",
+   "img": "images/eve-door-window-matter.svg"
+  },
+  {
+   "id": "switchbot-meter-pro-co2",
+   "cat": "smart",
+   "name": "SwitchBot Meter Pro CO2 Monitor (W4900010)",
+   "solve": "Stuffy rooms and poor sleep with no idea CO2 is building up.",
+   "why": "NDIR CO2 plus temperature/humidity display with app alerts via a SwitchBot hub.",
+   "q": "SwitchBot Meter Pro CO2 Monitor",
+   "url": "https://www.amazon.com/dp/B0DLN46519?tag=stickexplains-20",
+   "img": "images/switchbot-meter-pro-co2.svg"
+  },
+  {
+   "id": "emporia-smart-plug-4pack",
+   "cat": "smart",
+   "name": "Emporia Energy Monitoring Smart Plug, Wi-Fi, 4-Pack (EMSO1-4)",
+   "solve": "No idea which appliances are quietly driving the power bill.",
+   "why": "Four energy-monitoring plugs with detailed usage graphs in the Emporia app.",
+   "q": "Emporia smart plug energy monitoring 4 pack",
+   "url": "https://www.amazon.com/dp/B0CLVRZ2QL?tag=stickexplains-20",
+   "img": "images/emporia-smart-plug-4pack.svg"
+  },
+  {
+   "id": "leviton-decora-fan-d24sf-1rw",
+   "cat": "smart",
+   "name": "Leviton Decora Smart Fan Speed Controller Wi-Fi 2nd Gen D24SF-1RW, White",
+   "solve": "Ceiling fan speed changes mean getting up or hunting for a remote.",
+   "why": "Wi-Fi 4-speed fan controller with app, voice and multi-location companion options.",
+   "q": "Leviton D24SF smart fan speed controller",
+   "url": "https://www.amazon.com/dp/B0C6BPTQ36?tag=stickexplains-20",
+   "img": "images/leviton-decora-fan-d24sf-1rw.svg"
   }
  ]
 }

@@ -199,6 +199,66 @@
    "q": "WeatherFlow Tempest weather station wireless",
    "url": "https://www.amazon.com/dp/B0868WY7NY?tag=stickexplains-20",
    "img": "images/weatherflow-tempest-weather-station.svg"
+  },
+  {
+   "id": "segway-navimow-i105n",
+   "cat": "outdoor",
+   "name": "Segway Navimow i105N Robot Lawn Mower, Perimeter Wire Free, 1/8 Acre",
+   "solve": "Mowing a small yard every week eats weekend time.",
+   "why": "Wire-free RTK+vision robot mower with app control and multi-zone management for small lawns.",
+   "q": "Segway Navimow i105N robot mower",
+   "url": "https://www.amazon.com/dp/B0CX8LL2PC?tag=stickexplains-20",
+   "img": "images/segway-navimow-i105n.svg"
+  },
+  {
+   "id": "anker-solix-c300-dc",
+   "cat": "outdoor",
+   "name": "Anker SOLIX C300 DC Portable Power Station, 288Wh, 300W DC",
+   "solve": "Phones, lights and a mini fridge die during outages and camping trips.",
+   "why": "Compact LiFePO4 station with fast USB-C charging powers devices and 12V gear anywhere.",
+   "q": "Anker SOLIX C300 DC 288Wh power station",
+   "url": "https://www.amazon.com/dp/B0D62PMB3R?tag=stickexplains-20",
+   "img": "images/anker-solix-c300-dc.svg"
+  },
+  {
+   "id": "thermacell-e55-riverbed",
+   "cat": "outdoor",
+   "name": "Thermacell E55 E-Series Rechargeable Mosquito Repeller, Riverbed, with 12-Hour Refill",
+   "solve": "Mosquitoes ruin patio evenings and bug spray is sticky and smelly.",
+   "why": "Rechargeable scent-free repeller creates a 20-foot protection zone with no flame or spray.",
+   "q": "Thermacell E55 rechargeable mosquito repeller riverbed",
+   "url": "https://www.amazon.com/dp/B0BFFPM912?tag=stickexplains-20",
+   "img": "images/thermacell-e55-riverbed.svg"
+  },
+  {
+   "id": "solo-stove-bonfire-2-stand",
+   "cat": "outdoor",
+   "name": "Solo Stove Bonfire 2.0 with Stand, 19.5-Inch Smokeless Fire Pit, Stainless Steel",
+   "solve": "Traditional fire pits smoke out everyone sitting around them.",
+   "why": "Smokeless stainless fire pit with removable ash pan for cleaner backyard fires for 4-6 people.",
+   "q": "Solo Stove Bonfire 2.0 with stand stainless",
+   "url": "https://www.amazon.com/dp/B0B7BFJ5Y6?tag=stickexplains-20",
+   "img": "images/solo-stove-bonfire-2-stand.svg"
+  },
+  {
+   "id": "rachio-smart-hose-timer-kit",
+   "cat": "outdoor",
+   "name": "Rachio Smart Hose Timer (1 Valve + 1 WiFi Hub), SHVK001",
+   "solve": "Forgetting to water, or watering before rain, wastes plants and water.",
+   "why": "App-controlled faucet timer with scheduling, flow monitoring and rain skips, expandable to more valves.",
+   "q": "Rachio Smart Hose Timer 1 valve WiFi hub",
+   "url": "https://www.amazon.com/dp/B0BWXZWJ1C?tag=stickexplains-20",
+   "img": "images/rachio-smart-hose-timer-kit.svg"
+  },
+  {
+   "id": "tapo-p400m-outdoor-plug",
+   "cat": "outdoor",
+   "name": "TP-Link Tapo P400M Matter Outdoor Smart Plug, 2 Outlets, IP65",
+   "solve": "Outdoor lights and decorations need manual plugging in bad weather.",
+   "why": "Two individually controlled weatherproof outlets with Matter, Alexa, Google and Apple Home support.",
+   "q": "TP-Link Tapo P400M outdoor smart plug",
+   "url": "https://www.amazon.com/dp/B0CVN3CNCD?tag=stickexplains-20",
+   "img": "images/tapo-p400m-outdoor-plug.svg"
   }
  ]
 }

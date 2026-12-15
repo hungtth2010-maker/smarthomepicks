@@ -319,6 +319,116 @@
    "q": "Eve Flare portable smart lamp Thread 20EBV9901",
    "url": "https://www.amazon.com/dp/B0C4VS6Y3L?tag=stickexplains-20",
    "img": "images/eve-flare-thread-lamp.svg"
+  },
+  {
+   "id": "govee-table-lamp-2-h6022",
+   "cat": "lighting",
+   "name": "Govee RGBIC Smart Table Lamp 2, Corded (H6022)",
+   "solve": "A plain bedside lamp cannot do dim night light, reading light and color ambience.",
+   "why": "Matter-compatible RGBIC lamp with touch control, scenes and tunable white for bedside or desk.",
+   "q": "Govee Table Lamp 2 H6022 RGBIC",
+   "url": "https://www.amazon.com/dp/B0D41XL87F?tag=stickexplains-20",
+   "img": "images/govee-table-lamp-2-h6022.svg"
+  },
+  {
+   "id": "philips-hue-signe-floor-black",
+   "cat": "lighting",
+   "name": "Philips Hue Signe Gradient Smart Floor Lamp, Black, White and Color Ambiance, 1-Pack",
+   "solve": "Corners stay dark and a normal floor lamp cannot wash a wall with gradient color.",
+   "why": "Slim gradient floor lamp that blends multiple colors at once for ambience behind TVs, desks and sofas.",
+   "q": "Philips Hue Signe gradient floor lamp black",
+   "url": "https://www.amazon.com/dp/B09BDLV9BV?tag=stickexplains-20",
+   "img": "images/philips-hue-signe-floor-black.svg"
+  },
+  {
+   "id": "nanoleaf-elements-hexagons-7pack",
+   "cat": "lighting",
+   "name": "Nanoleaf Elements Wood Look Hexagons Smarter Kit, 7 Panels",
+   "solve": "Smart light panels often look like gaming gear, not living-room decor.",
+   "why": "Wood-look modular hexagons give warm tunable-white ambience that blends with furniture.",
+   "q": "Nanoleaf Elements wood look hexagons 7 pack",
+   "url": "https://www.amazon.com/dp/B09B83GQKR?tag=stickexplains-20",
+   "img": "images/nanoleaf-elements-hexagons-7pack.svg"
+  },
+  {
+   "id": "nanoleaf-blocks-squares-6pack",
+   "cat": "lighting",
+   "name": "Nanoleaf Blocks Squares Smart LED Wall Light Panels, 6-Pack Smarter Kit (N8100K03-6BS)",
+   "solve": "Bare walls in offices and gaming rooms look flat and uninspiring on camera.",
+   "why": "Modular square RGBW panels with music/screen sync that can expand with shelves and pegboards.",
+   "q": "Nanoleaf Blocks Squares 6 pack smarter kit",
+   "url": "https://www.amazon.com/dp/B0DGLRFYMN?tag=stickexplains-20",
+   "img": "images/nanoleaf-blocks-squares-6pack.svg"
+  },
+  {
+   "id": "aqara-ceiling-light-t1m",
+   "cat": "lighting",
+   "name": "Aqara LED Ceiling Light T1M, 40W RGBIC Gradient Ring (CL-L02D)",
+   "solve": "A basic ceiling fixture gives one harsh white light and no ambience.",
+   "why": "Tunable-white main panel plus a separate RGBIC gradient ring for everyday light and scenes/notifications.",
+   "q": "Aqara Ceiling Light T1M CL-L02D",
+   "url": "https://www.amazon.com/dp/B0CS2X8JMM?tag=stickexplains-20",
+   "img": "images/aqara-ceiling-light-t1m.svg"
+  },
+  {
+   "id": "elgato-key-light-air-10lab9901",
+   "cat": "lighting",
+   "name": "Elgato Key Light Air Professional LED Panel, 1400 Lumens (10LAB9901)",
+   "solve": "Webcam video looks dark and grainy under normal room lighting.",
+   "why": "App-adjustable soft panel light with desk clamp for streaming, calls and home-office video.",
+   "q": "Elgato Key Light Air 10LAB9901",
+   "url": "https://www.amazon.com/dp/B082QHRZFW?tag=stickexplains-20",
+   "img": "images/elgato-key-light-air-10lab9901.svg"
+  },
+  {
+   "id": "benq-wit-ereading-lamp-silver",
+   "cat": "lighting",
+   "name": "BenQ WiT e-Reading Desk Lamp, Matte Silver",
+   "solve": "Narrow desk lamps create glare and uneven light across books and screens.",
+   "why": "Ultrawide curved head, auto-dimming sensor and screen/paper modes light a whole desk evenly.",
+   "q": "BenQ WiT e-Reading desk lamp matte silver",
+   "url": "https://www.amazon.com/dp/B017NOD2PU?tag=stickexplains-20",
+   "img": "images/benq-wit-ereading-lamp-silver.svg"
+  },
+  {
+   "id": "hatch-restore-3-putty",
+   "cat": "lighting",
+   "name": "Hatch Restore 3 Sunrise Alarm Clock and Sound Machine, Putty (RESTORE05)",
+   "solve": "Phone alarms and harsh overhead light make waking up abrupt.",
+   "why": "Gradual sunrise light, sound machine and screen-free routines help wind down and wake gently.",
+   "q": "Hatch Restore 3 Putty RESTORE05",
+   "url": "https://www.amazon.com/dp/B0DLLSCVZW?tag=stickexplains-20",
+   "img": "images/hatch-restore-3-putty.svg"
+  },
+  {
+   "id": "lifx-candle-color-e12",
+   "cat": "lighting",
+   "name": "LIFX Candle Color Wi-Fi Smart LED Bulb, E12 Base (CC25L3AE12)",
+   "solve": "Chandeliers and sconces with small sockets are usually left out of smart lighting.",
+   "why": "Multi-zone color candle bulb with Wi-Fi app/voice control and no hub required.",
+   "q": "LIFX Candle Color E12 CC25L3AE12",
+   "url": "https://www.amazon.com/dp/B0DHNFT3KV?tag=stickexplains-20",
+   "img": "images/lifx-candle-color-e12.svg"
+  },
+  {
+   "id": "blisslights-sky-lite-evolve-blue-stars",
+   "cat": "lighting",
+   "name": "BlissLights Sky Lite Evolve Galaxy Projector, Blue Stars (SKY-EVOLVE-B-RCWB)",
+   "solve": "Bedrooms and media rooms feel plain at night with only a ceiling light.",
+   "why": "App/voice-controlled nebula clouds plus laser stars with timers for sleep, gaming and movie ambience.",
+   "q": "BlissLights Sky Lite Evolve blue stars SKY-EVOLVE-B-RCWB",
+   "url": "https://www.amazon.com/dp/B0B4V3JQG9?tag=stickexplains-20",
+   "img": "images/blisslights-sky-lite-evolve-blue-stars.svg"
+  },
+  {
+   "id": "logitech-litra-glow-graphite",
+   "cat": "lighting",
+   "name": "Logitech for Creators Litra Glow Premium LED Streaming Light, Graphite (946-000001)",
+   "solve": "Laptop webcams look washed out in dim home offices.",
+   "why": "Compact monitor-mounted TrueSoft light with brightness/color-temperature control for calls and streaming.",
+   "q": "Logitech Litra Glow graphite 946-000001",
+   "url": "https://www.amazon.com/dp/B097QZGRCQ?tag=stickexplains-20",
+   "img": "images/logitech-litra-glow-graphite.svg"
   }
  ]
 }

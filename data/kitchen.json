@@ -349,6 +349,126 @@
    "q": "Joseph Joseph Folio 4 piece cutting board set sage 60197",
    "url": "https://www.amazon.com/dp/B0986BVJX5?tag=stickexplains-20",
    "img": "images/joseph-joseph-folio-4-piece-sage-60197.svg"
+  },
+  {
+   "id": "lodge-cast-iron-skillet-1025-l8sk3",
+   "cat": "kitchen",
+   "name": "Lodge 10.25-Inch Pre-Seasoned Cast Iron Skillet (L8SK3), Black",
+   "solve": "Thin pans hotspot and warp, so sears and cornbread cook unevenly.",
+   "why": "Pre-seasoned cast iron holds heat for stovetop-to-oven cooking and lasts for decades.",
+   "q": "Lodge 10.25 inch cast iron skillet L8SK3",
+   "url": "https://www.amazon.com/dp/B00006JSUA?tag=stickexplains-20",
+   "img": "images/lodge-cast-iron-skillet-1025-l8sk3.svg"
+  },
+  {
+   "id": "victorinox-fibrox-pro-chef-knife-8in",
+   "cat": "kitchen",
+   "name": "Victorinox Fibrox Pro Chef's Knife, 8 Inch, Black (45520 / 5.2063.20)",
+   "solve": "Dull, slippery-handled knives make everyday prep slow and unsafe.",
+   "why": "A grippy Fibrox handle and thin stainless blade give pro-level control at a budget price.",
+   "q": "Victorinox Fibrox Pro 8 inch chef knife",
+   "url": "https://www.amazon.com/dp/B008M5U1C2?tag=stickexplains-20",
+   "img": "images/victorinox-fibrox-pro-chef-knife-8in.svg"
+  },
+  {
+   "id": "aeropress-original-coffee-maker",
+   "cat": "kitchen",
+   "name": "AeroPress Original Coffee Press, Manual Brewer, Gray (85A01)",
+   "solve": "Bulky brewers and bitter drip coffee waste counter space and beans.",
+   "why": "Immersion-plus-pressure brewing makes smooth coffee or espresso-style shots in about two minutes, anywhere.",
+   "q": "AeroPress Original coffee maker",
+   "url": "https://www.amazon.com/dp/B0047BIWSK?tag=stickexplains-20",
+   "img": "images/aeropress-original-coffee-maker.svg"
+  },
+  {
+   "id": "baratza-encore-grinder-zcg485blk",
+   "cat": "kitchen",
+   "name": "Baratza Encore Coffee Grinder ZCG485BLK, Black",
+   "solve": "Pre-ground coffee goes stale fast and blade grinders chop unevenly.",
+   "why": "40mm conical burrs give consistent grounds for drip, pour-over and French press.",
+   "q": "Baratza Encore coffee grinder black",
+   "url": "https://www.amazon.com/dp/B007F183LK?tag=stickexplains-20",
+   "img": "images/baratza-encore-grinder-zcg485blk.svg"
+  },
+  {
+   "id": "breville-barista-express-bes870xl",
+   "cat": "kitchen",
+   "name": "Breville Barista Express Espresso Machine BES870XL, Brushed Stainless Steel",
+   "solve": "Cafe drinks add up, but separate grinder-plus-machine setups eat counter space.",
+   "why": "Built-in conical burr grinder, 15-bar pump and steam wand make espresso and lattes in one footprint.",
+   "q": "Breville Barista Express BES870XL",
+   "url": "https://www.amazon.com/dp/B00CH9QWOU?tag=stickexplains-20",
+   "img": "images/breville-barista-express-bes870xl.svg"
+  },
+  {
+   "id": "cuisinart-perfectemp-kettle-cpk17p1",
+   "cat": "kitchen",
+   "name": "Cuisinart PerfecTemp 1.7-Liter Cordless Electric Kettle, Stainless Steel (CPK-17P1)",
+   "solve": "Guessing water temperature scorches tea and slows pour-over coffee.",
+   "why": "Six preset temperatures with 30-minute keep-warm heat 1.7L fast at 1500W.",
+   "q": "Cuisinart PerfecTemp electric kettle CPK-17",
+   "url": "https://www.amazon.com/dp/B003KYSLNQ?tag=stickexplains-20",
+   "img": "images/cuisinart-perfectemp-kettle-cpk17p1.svg"
+  },
+  {
+   "id": "dash-mini-waffle-maker-red-dmw001rd",
+   "cat": "kitchen",
+   "name": "Dash Mini Waffle Maker, 4-Inch, Red (DMW001RD)",
+   "solve": "Full-size waffle irons are bulky for one quick breakfast or snack.",
+   "why": "A compact nonstick mini iron makes single waffles, chaffles and hash browns and stores in a drawer.",
+   "q": "Dash Mini Waffle Maker red",
+   "url": "https://www.amazon.com/dp/B010TCP3SC?tag=stickexplains-20",
+   "img": "images/dash-mini-waffle-maker-red-dmw001rd.svg"
+  },
+  {
+   "id": "hamilton-beach-breakfast-sandwich-maker-25475",
+   "cat": "kitchen",
+   "name": "Hamilton Beach Breakfast Sandwich Maker with Egg Cooker Ring, Silver (25475 / 25475MN)",
+   "solve": "Drive-thru breakfast sandwiches are costly and hard to customize.",
+   "why": "Layered rings cook egg, cheese and muffin together into a hot sandwich in about five minutes.",
+   "q": "Hamilton Beach breakfast sandwich maker 25475",
+   "url": "https://www.amazon.com/dp/B00BTIUYOO?tag=stickexplains-20",
+   "img": "images/hamilton-beach-breakfast-sandwich-maker-25475.svg"
+  },
+  {
+   "id": "stasher-silicone-bags-4pack-clear",
+   "cat": "kitchen",
+   "name": "Stasher Silicone Reusable Storage Bags, 4-Pack Bundle, Clear (MP01-A)",
+   "solve": "Single-use zip bags leak, tear and pile up as plastic waste.",
+   "why": "Food-grade silicone bags seal airtight for freezer, sous vide, microwave and dishwasher reuse.",
+   "q": "Stasher silicone reusable storage bags 4 pack clear",
+   "url": "https://www.amazon.com/dp/B087XBR564?tag=stickexplains-20",
+   "img": "images/stasher-silicone-bags-4pack-clear.svg"
+  },
+  {
+   "id": "oxo-good-grips-salad-spinner-large",
+   "cat": "kitchen",
+   "name": "OXO Good Grips Salad Spinner, Large 6.22-Quart, White (32480)",
+   "solve": "Wet greens wilt fast and water down dressing.",
+   "why": "One-touch pump spins lettuce and herbs dry, with a bowl that doubles for serving.",
+   "q": "OXO Good Grips large salad spinner",
+   "url": "https://www.amazon.com/dp/B00004OCKR?tag=stickexplains-20",
+   "img": "images/oxo-good-grips-salad-spinner-large.svg"
+  },
+  {
+   "id": "temppro-tp19h-instant-read-thermometer",
+   "cat": "kitchen",
+   "name": "TempPro TP19H Waterproof Instant-Read Digital Meat Thermometer (Previously ThermoPro)",
+   "solve": "Guessing doneness overcooks meat or risks undercooking it.",
+   "why": "A folding probe with backlit rotating display reads temperatures in seconds for grill, oven and frying.",
+   "q": "TempPro TP19H instant read thermometer",
+   "url": "https://www.amazon.com/dp/B07XXSYLL8?tag=stickexplains-20",
+   "img": "images/temppro-tp19h-instant-read-thermometer.svg"
+  },
+  {
+   "id": "cuisinart-airfryer-toaster-oven-toa60",
+   "cat": "kitchen",
+   "name": "Cuisinart Convection AirFryer Toaster Oven, Stainless Steel (TOA-60)",
+   "solve": "Heating a full oven for toast, pizza or fries wastes time and energy.",
+   "why": "1800W 7-in-1 oven air-fries, bakes, broils and toasts family-size portions on the counter.",
+   "q": "Cuisinart TOA-60 air fryer toaster oven",
+   "url": "https://www.amazon.com/dp/B01K0W8LTE?tag=stickexplains-20",
+   "img": "images/cuisinart-airfryer-toaster-oven-toa60.svg"
   }
  ]
 }

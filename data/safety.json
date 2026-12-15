@@ -119,6 +119,76 @@
    "q": "Prepared Hero emergency fire blanket 2 pack kitchen",
    "url": "https://www.amazon.com/dp/B08TYT543Y?tag=stickexplains-20",
    "img": "images/prepared-hero-fire-blanket-2pack.svg"
+  },
+  {
+   "id": "midland-er310-emergency-radio",
+   "cat": "safety",
+   "name": "Midland ER310 Emergency Crank Weather AM/FM Radio, Red/Black",
+   "solve": "Phones die and networks fail in storms, leaving no weather alerts.",
+   "why": "Crank, solar and USB power keep NOAA alerts and a flashlight working in an outage.",
+   "q": "Midland ER310 emergency crank weather radio",
+   "url": "https://www.amazon.com/dp/B015QIC1PW?tag=stickexplains-20",
+   "img": "images/midland-er310-emergency-radio.svg"
+  },
+  {
+   "id": "noco-boost-plus-gb40",
+   "cat": "safety",
+   "name": "NOCO Boost Plus GB40 1000A 12V UltraSafe Lithium Jump Starter",
+   "solve": "A dead car battery strands you waiting for a jump from a stranger.",
+   "why": "Compact 1000A pack jump-starts up to 6.0L gas engines and doubles as a power bank/flashlight.",
+   "q": "NOCO Boost Plus GB40 1000A jump starter",
+   "url": "https://www.amazon.com/dp/B015TKUPIC?tag=stickexplains-20",
+   "img": "images/noco-boost-plus-gb40.svg"
+  },
+  {
+   "id": "cyberpower-cp1500pfclcd-ups",
+   "cat": "safety",
+   "name": "CyberPower CP1500PFCLCD PFC Sinewave UPS, 1500VA/1000W, 12 Outlets, Black",
+   "solve": "Outages and surges can corrupt files and damage a PC, NAS or router.",
+   "why": "Pure sine-wave battery backup with AVR keeps gear running long enough for a safe shutdown.",
+   "q": "CyberPower CP1500PFCLCD 1500VA UPS",
+   "url": "https://www.amazon.com/dp/B00429N19W?tag=stickexplains-20",
+   "img": "images/cyberpower-cp1500pfclcd-ups.svg"
+  },
+  {
+   "id": "sentrysafe-sfw123gdc-safe",
+   "cat": "safety",
+   "name": "SentrySafe SFW123GDC Waterproof and Fireproof Digital Safe, 1.23 Cu Ft, Black",
+   "solve": "Passports, cash and drives are lost in a house fire or flood.",
+   "why": "Fireproof/waterproof steel safe with keypad, interior light and shelf protects documents at home.",
+   "q": "SentrySafe SFW123GDC fireproof waterproof safe",
+   "url": "https://www.amazon.com/dp/B005P12C5A?tag=stickexplains-20",
+   "img": "images/sentrysafe-sfw123gdc-safe.svg"
+  },
+  {
+   "id": "master-lock-270ec-door-bar",
+   "cat": "safety",
+   "name": "Master Lock 270EC Compact Folding Door Security Bar, White, 1-Pack",
+   "solve": "A standard deadbolt alone is weak against forced entry, especially for renters.",
+   "why": "Folding adjustable bar braces hinged and sliding doors with no installation and travels well.",
+   "q": "Master Lock 270EC folding door security bar",
+   "url": "https://www.amazon.com/dp/B09X6BT44D?tag=stickexplains-20",
+   "img": "images/master-lock-270ec-door-bar.svg"
+  },
+  {
+   "id": "kidde-fa110g-extinguisher",
+   "cat": "safety",
+   "name": "Kidde FA110G Multi-Purpose Fire Extinguisher, 1-A:10-B:C, 1-Pack",
+   "solve": "Small kitchen or garage fires grow fast without an extinguisher within reach.",
+   "why": "UL-rated ABC extinguisher covers wood/paper, liquid and electrical fires with a pressure gauge.",
+   "q": "Kidde FA110G fire extinguisher 1A10BC",
+   "url": "https://www.amazon.com/dp/B00002ND64?tag=stickexplains-20",
+   "img": "images/kidde-fa110g-extinguisher.svg"
+  },
+  {
+   "id": "x-sense-xs01-wx-smoke-detector",
+   "cat": "safety",
+   "name": "X-Sense XS01-WX Smart Wi-Fi Smoke Detector, 1-Pack",
+   "solve": "A basic smoke alarm cannot warn you when nobody is home.",
+   "why": "Wi-Fi photoelectric alarm sends app alerts for smoke while you are away, no base station needed.",
+   "q": "X-Sense XS01-WX WiFi smoke detector",
+   "url": "https://www.amazon.com/dp/B0BN32RMQH?tag=stickexplains-20",
+   "img": "images/x-sense-xs01-wx-smoke-detector.svg"
   }
  ]
 }

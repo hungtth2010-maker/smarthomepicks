@@ -119,6 +119,86 @@
    "q": "Joseph Joseph DrawerStore expanding cutlery organizer grey",
    "url": "https://www.amazon.com/dp/B08QH2RRDY?tag=stickexplains-20",
    "img": "images/joseph-joseph-drawerstore-expanding-grey.svg"
+  },
+  {
+   "id": "spaceaid-bag-organizer-1box-4slots",
+   "cat": "storage",
+   "name": "SpaceAid Bag Storage Organizer for Kitchen Drawer, Bamboo, 1 Box 4 Slots (Gallon/Quart/Sandwich/Snack)",
+   "solve": "Loose food-storage bag boxes waste drawer space and hide sizes.",
+   "why": "One labeled bamboo box keeps four bag sizes visible and grabbable.",
+   "q": "SpaceAid bag storage organizer bamboo 4 slots",
+   "url": "https://www.amazon.com/dp/B09F9LHD91?tag=stickexplains-20",
+   "img": "images/spaceaid-bag-organizer-1box-4slots.svg"
+  },
+  {
+   "id": "lynk-pull-out-spice-rack-430422ds",
+   "cat": "storage",
+   "name": "LYNK PROFESSIONAL Pull Out Spice Rack Organizer, 4-3/8\" Wide Double Tier, Chrome (430422DS)",
+   "solve": "Spice jars get lost at the back of narrow cabinets.",
+   "why": "The two-tier slide-out brings every jar forward in a slim cabinet gap.",
+   "q": "Lynk Professional pull out spice rack 4 inch double",
+   "url": "https://www.amazon.com/dp/B07NDZWMXF?tag=stickexplains-20",
+   "img": "images/lynk-pull-out-spice-rack-430422ds.svg"
+  },
+  {
+   "id": "zober-5-shelf-hanging-closet-organizer-gray",
+   "cat": "storage",
+   "name": "ZOBER Hanging Closet Organizer, 5-Shelf with 6 Side Mesh Pockets, Gray (ZO-NW103)",
+   "solve": "Closets without shelves leave folded clothes in piles.",
+   "why": "It adds five hanging shelves plus side pockets with no installation.",
+   "q": "Zober 5 shelf hanging closet organizer gray",
+   "url": "https://www.amazon.com/dp/B01KOQQT4K?tag=stickexplains-20",
+   "img": "images/zober-5-shelf-hanging-closet-organizer-gray.svg"
+  },
+  {
+   "id": "seville-classics-3-tier-shoe-rack-she15882",
+   "cat": "storage",
+   "name": "Seville Classics 3-Tier Resin Slatted Shoe Rack, Espresso Slat, New Model (SHE15882)",
+   "solve": "Shoes pile up by the door and crush each other in closets.",
+   "why": "A stackable steel-and-resin rack holds shoes on three ventilated tiers.",
+   "q": "Seville Classics 3 tier shoe rack espresso",
+   "url": "https://www.amazon.com/dp/B09RM2D3BL?tag=stickexplains-20",
+   "img": "images/seville-classics-3-tier-shoe-rack-she15882.svg"
+  },
+  {
+   "id": "rubbermaid-roughneck-18gal-6pack-dark-indigo",
+   "cat": "storage",
+   "name": "Rubbermaid Roughneck Tote 18 Gal, 6 Pack, Dark Indigo Metallic (RMRT180051)",
+   "solve": "Seasonal and garage gear needs tough, stackable, lidded bins.",
+   "why": "Six rugged 18-gallon totes stack and nest for bulk storage.",
+   "q": "Rubbermaid Roughneck 18 gallon tote 6 pack",
+   "url": "https://www.amazon.com/dp/B07KBJ46LK?tag=stickexplains-20",
+   "img": "images/rubbermaid-roughneck-18gal-6pack-dark-indigo.svg"
+  },
+  {
+   "id": "closetmaid-cubeicals-6-cube-white-8996",
+   "cat": "storage",
+   "name": "ClosetMaid Cubeicals 6 Cube Storage Shelf Organizer, White Finish (8996)",
+   "solve": "Open floor space goes unused while books and bins clutter rooms.",
+   "why": "Six cubes work vertically or horizontally and accept fabric bins.",
+   "q": "ClosetMaid Cubeicals 6 cube organizer white",
+   "url": "https://www.amazon.com/dp/B002IT6E9C?tag=stickexplains-20",
+   "img": "images/closetmaid-cubeicals-6-cube-white-8996.svg"
+  },
+  {
+   "id": "simple-houseware-chrome-stackable-rack-cb007",
+   "cat": "storage",
+   "name": "Simple Houseware Chrome Metal Stackable Storage Rack, 16.75\" x 10.8\" x 10.25\" (CB-007-1)",
+   "solve": "Cabinet vertical space is wasted above plates and pans.",
+   "why": "A chrome riser shelf doubles usable cabinet height and stacks.",
+   "q": "Simple Houseware chrome stackable storage rack",
+   "url": "https://www.amazon.com/dp/B01LZUM4D4?tag=stickexplains-20",
+   "img": "images/simple-houseware-chrome-stackable-rack-cb007.svg"
+  },
+  {
+   "id": "iris-usa-weatherpro-underbed-47qt-580092",
+   "cat": "storage",
+   "name": "IRIS USA WeatherPro Underbed 47 Qt Storage Bin with Lid, 1 Pack, Gray/Clear (580092)",
+   "solve": "Under-bed and garage storage lets in dust and moisture.",
+   "why": "A gasket-sealed, latching clear bin protects contents and shows what is inside.",
+   "q": "IRIS USA WeatherPro underbed 47 quart bin",
+   "url": "https://www.amazon.com/dp/B0DNLLDGLC?tag=stickexplains-20",
+   "img": "images/iris-usa-weatherpro-underbed-47qt-580092.svg"
   }
  ]
 }

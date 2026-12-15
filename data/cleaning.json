@@ -299,6 +299,86 @@
    "q": "BLACK+DECKER dustbuster 20V AdvancedClean+ HHVK515J00FF",
    "url": "https://www.amazon.com/dp/B07T17TDLR?tag=stickexplains-20",
    "img": "images/black-decker-dustbuster-advancedclean-plus-hhvk515j00ff.svg"
+  },
+  {
+   "id": "shark-navigator-lift-away-nv352",
+   "cat": "cleaning",
+   "name": "Shark Navigator Lift-Away Upright Vacuum, Lavender (NV352)",
+   "solve": "Weak vacuums leave pet hair and dust embedded in carpet and stairs.",
+   "why": "Sealed HEPA system, swivel steering and a detachable Lift-Away pod tackle floors, stairs and furniture.",
+   "q": "Shark Navigator Lift-Away NV352 vacuum",
+   "url": "https://www.amazon.com/dp/B004Q4DRJW?tag=stickexplains-20",
+   "img": "images/shark-navigator-lift-away-nv352.svg"
+  },
+  {
+   "id": "mcculloch-mc1275-steam-cleaner",
+   "cat": "cleaning",
+   "name": "McCulloch MC1275 Heavy-Duty Steam Cleaner with 18 Accessories",
+   "solve": "Grout, tile and appliance grime resist sprays and scrubbing.",
+   "why": "Pressurized chemical-free steam with mop head and brushes loosens dirt for up to 45 minutes per fill.",
+   "q": "McCulloch MC1275 steam cleaner",
+   "url": "https://www.amazon.com/dp/B0000DF0RB?tag=stickexplains-20",
+   "img": "images/mcculloch-mc1275-steam-cleaner.svg"
+  },
+  {
+   "id": "chomchom-roller-pet-hair-remover-white",
+   "cat": "cleaning",
+   "name": "ChomChom Roller Pet Hair Remover, Original Size, White Classic",
+   "solve": "Sticky lint rollers run out and barely lift fur from couches and bedding.",
+   "why": "A reusable roller traps cat and dog hair in its chamber with no refills or batteries.",
+   "q": "ChomChom Roller pet hair remover white",
+   "url": "https://www.amazon.com/dp/B00BAGTNAQ?tag=stickexplains-20",
+   "img": "images/chomchom-roller-pet-hair-remover-white.svg"
+  },
+  {
+   "id": "bona-hardwood-premium-spray-mop-wm710013617",
+   "cat": "cleaning",
+   "name": "Bona Hardwood Floor Premium Spray Mop with Cleaning Concentrate (WM710013617)",
+   "solve": "Buckets and harsh cleaners can dull or damage hardwood finishes.",
+   "why": "Dual-zone spray and a washable microfiber pad clean wood floors fast without a bucket.",
+   "q": "Bona hardwood floor premium spray mop",
+   "url": "https://www.amazon.com/dp/B09WGDP4WC?tag=stickexplains-20",
+   "img": "images/bona-hardwood-premium-spray-mop-wm710013617.svg"
+  },
+  {
+   "id": "dupray-neat-steam-cleaner-17piece",
+   "cat": "cleaning",
+   "name": "Dupray Neat Steam Cleaner with 17-Piece Kit, White (DUP020WNA)",
+   "solve": "Chemical cleaners struggle with grout, upholstery and sealed-floor grime.",
+   "why": "A compact cube steamer delivers chemical-free steam for floors, tile, cars and upholstery.",
+   "q": "Dupray Neat steam cleaner 17 piece",
+   "url": "https://www.amazon.com/dp/B07C44DM6D?tag=stickexplains-20",
+   "img": "images/dupray-neat-steam-cleaner-17piece.svg"
+  },
+  {
+   "id": "hoover-powerdash-pet-fh50700",
+   "cat": "cleaning",
+   "name": "Hoover PowerDash Pet Compact Carpet Cleaner (FH50700)",
+   "solve": "Pet stains and tracked-in dirt make carpets look dingy between deep cleans.",
+   "why": "Lightweight upright shampooer scrubs and extracts with HeatForce drying for faster room turnaround.",
+   "q": "Hoover PowerDash Pet FH50700 carpet cleaner",
+   "url": "https://www.amazon.com/dp/B078YZ586K?tag=stickexplains-20",
+   "img": "images/hoover-powerdash-pet-fh50700.svg"
+  },
+  {
+   "id": "karcher-wv1-plus-window-vacuum-white",
+   "cat": "cleaning",
+   "name": "Kärcher WV 1 Plus Electric Window Vacuum Squeegee, 10-Inch, White (1.633-609.0)",
+   "solve": "Spray-and-wipe glass cleaning leaves streaks and drips on windows and showers.",
+   "why": "A cordless electric squeegee vacuums dirty water off glass, mirrors and shower doors streak-free.",
+   "q": "Karcher WV 1 Plus window vacuum",
+   "url": "https://www.amazon.com/dp/B0CN1PY2CG?tag=stickexplains-20",
+   "img": "images/karcher-wv1-plus-window-vacuum-white.svg"
+  },
+  {
+   "id": "dyson-ball-animal-3-up30",
+   "cat": "cleaning",
+   "name": "Dyson Ball Animal 3 Upright Vacuum, Corded (UP30), Nickel/Silver",
+   "solve": "Pet hair tangles brush bars and weak suction leaves dander in deep carpet.",
+   "why": "290AW suction with a de-tangling Motorbar cleaner head and three modes for all floor types.",
+   "q": "Dyson Ball Animal 3 upright vacuum",
+   "url": "https://www.amazon.com/dp/B0B75Q388N?tag=stickexplains-20",
+   "img": "images/dyson-ball-animal-3-up30.svg"
   }
  ]
 }

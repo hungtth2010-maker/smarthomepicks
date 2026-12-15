@@ -92,6 +92,46 @@
    "q": "Smart Sheep wool dryer balls 6 pack XL white",
    "url": "https://www.amazon.com/dp/B00GA9P5P0?tag=stickexplains-20",
    "img": "images/smart-sheep-wool-dryer-balls-6pack.svg"
+  },
+  {
+   "id": "rowenta-focus-excel-dw5280",
+   "cat": "laundry",
+   "name": "Rowenta Focus Excel Steam Iron, Stainless Steel Soleplate, 400 Microsteam Holes, 1725W (DW5280)",
+   "solve": "Weak irons leave wrinkles and drip on clothes.",
+   "why": "High steam output through 400 holes presses faster with anti-drip protection.",
+   "q": "Rowenta Focus Excel steam iron DW5280",
+   "url": "https://www.amazon.com/dp/B08DZJX8L1?tag=stickexplains-20",
+   "img": "images/rowenta-focus-excel-dw5280.svg"
+  },
+  {
+   "id": "amazon-basics-velvet-hangers-50pack-black",
+   "cat": "laundry",
+   "name": "Amazon Basics Slim Velvet Non-Slip Suit Clothes Hangers, Black, 50-Pack (AQ-M0001)",
+   "solve": "Bulky hangers waste closet rod space and clothes slip off.",
+   "why": "Slim velvet hangers pack more clothes in and grip shoulders.",
+   "q": "Amazon Basics velvet hangers 50 pack black",
+   "url": "https://www.amazon.com/dp/B00FXNAAW2?tag=stickexplains-20",
+   "img": "images/amazon-basics-velvet-hangers-50pack-black.svg"
+  },
+  {
+   "id": "holikme-dryer-vent-cleaner-kit-30ft",
+   "cat": "laundry",
+   "name": "Holikme 30 Feet Dryer Vent Cleaner Kit, Flexible Lint Brush with Drill Attachment (BHOMEA-1001)",
+   "solve": "Lint buildup in dryer vents slows drying and is a fire risk.",
+   "why": "A 30-foot flexible brush clears the full vent run with or without a drill.",
+   "q": "Holikme 30 feet dryer vent cleaner kit",
+   "url": "https://www.amazon.com/dp/B07SQYX2FH?tag=stickexplains-20",
+   "img": "images/holikme-dryer-vent-cleaner-kit-30ft.svg"
+  },
+  {
+   "id": "clevermade-collapsible-laundry-tote-50l-2pack-charcoal",
+   "cat": "laundry",
+   "name": "CleverMade Collapsible Laundry Tote 2-Pack, 50L (13 Gal), Charcoal",
+   "solve": "Rigid laundry baskets eat closet space when empty.",
+   "why": "Two fold-flat totes carry full loads and store in a drawer.",
+   "q": "CleverMade collapsible laundry tote 50L 2 pack charcoal",
+   "url": "https://www.amazon.com/dp/B08BXX2NPF?tag=stickexplains-20",
+   "img": "images/clevermade-collapsible-laundry-tote-50l-2pack-charcoal.svg"
   }
  ]
 }

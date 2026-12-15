@@ -509,6 +509,106 @@
    "q": "SwitchBot Smart Lock Pro",
    "url": "https://www.amazon.com/dp/B0CYNVQ19H?tag=stickexplains-20",
    "img": "images/switchbot-smart-lock-pro.svg"
+  },
+  {
+   "id": "ring-indoor-cam-2nd-gen-white",
+   "cat": "security",
+   "name": "Ring Indoor Cam (2nd Gen), White, Plug-In",
+   "solve": "No view of pets, kids or a room while away from home.",
+   "why": "Compact plug-in indoor camera with a manual privacy cover for rooms you only check sometimes.",
+   "q": "Ring Indoor Cam 2nd Gen white",
+   "url": "https://www.amazon.com/dp/B0B6GLQJMV?tag=stickexplains-20",
+   "img": "images/ring-indoor-cam-2nd-gen-white.svg"
+  },
+  {
+   "id": "eufy-homebase-s380",
+   "cat": "security",
+   "name": "eufy Security HomeBase S380 (HomeBase 3) Smart Hub (T8030)",
+   "solve": "Cloud subscriptions and scattered camera storage for eufy devices.",
+   "why": "Central local-storage hub expandable up to 16TB for compatible eufy cameras, doorbells and locks.",
+   "q": "eufy HomeBase S380 HomeBase 3",
+   "url": "https://www.amazon.com/dp/B0BZCCB56G?tag=stickexplains-20",
+   "img": "images/eufy-homebase-s380.svg"
+  },
+  {
+   "id": "tapo-c520ws",
+   "cat": "security",
+   "name": "TP-Link Tapo C520WS 2K QHD Outdoor Pan/Tilt Wi-Fi Security Camera",
+   "solve": "A fixed outdoor camera leaves blind spots around a yard or driveway.",
+   "why": "Pan/tilt outdoor camera with motion tracking and color night vision, no hub required.",
+   "q": "Tapo C520WS outdoor pan tilt camera",
+   "url": "https://www.amazon.com/dp/B0C6FMSS7Y?tag=stickexplains-20",
+   "img": "images/tapo-c520ws.svg"
+  },
+  {
+   "id": "aqara-camera-hub-g3",
+   "cat": "security",
+   "name": "Aqara 2K Security Indoor Camera Hub G3 (CH-H03)",
+   "solve": "Needing both an indoor camera and a hub for Aqara sensors.",
+   "why": "Pan/tilt camera that doubles as a Zigbee hub and IR remote, with HomeKit Secure Video support.",
+   "q": "Aqara Camera Hub G3 CH-H03",
+   "url": "https://www.amazon.com/dp/B09J2CP8YS?tag=stickexplains-20",
+   "img": "images/aqara-camera-hub-g3.svg"
+  },
+  {
+   "id": "ring-stick-up-cam-pro-battery-black",
+   "cat": "security",
+   "name": "Ring Stick Up Cam Pro Battery, Black",
+   "solve": "Watching a side yard or garage where wiring a camera is impractical.",
+   "why": "Battery indoor/outdoor camera with 3D motion detection and color night vision.",
+   "q": "Ring Stick Up Cam Pro battery black",
+   "url": "https://www.amazon.com/dp/B09CK8PB8M?tag=stickexplains-20",
+   "img": "images/ring-stick-up-cam-pro-battery-black.svg"
+  },
+  {
+   "id": "eufycam-s3-pro-2cam-kit",
+   "cat": "security",
+   "name": "eufy Security eufyCam S3 Pro 2-Cam Kit with HomeBase 3 (T8892)",
+   "solve": "Outdoor cameras that die, miss faces at night, or force a monthly fee.",
+   "why": "4K solar cameras with MaxColor night vision and local HomeBase storage, no monthly fee.",
+   "q": "eufyCam S3 Pro 2 cam kit",
+   "url": "https://www.amazon.com/dp/B0DDPW1YK2?tag=stickexplains-20",
+   "img": "images/eufycam-s3-pro-2cam-kit.svg"
+  },
+  {
+   "id": "wyze-auto-lock-bolt-v2",
+   "cat": "security",
+   "name": "Wyze Auto-Lock Bolt v2 Wi-Fi Fingerprint Smart Deadbolt (WLCKB2), Black",
+   "solve": "Keys and codes are slow for family, guests and cleaners at the front door.",
+   "why": "Fingerprint deadbolt with built-in Wi-Fi, anti-peep keypad and backup keys at a budget price.",
+   "q": "Wyze Lock Bolt v2 fingerprint",
+   "url": "https://www.amazon.com/dp/B0FD3WMV2T?tag=stickexplains-20",
+   "img": "images/wyze-auto-lock-bolt-v2.svg"
+  },
+  {
+   "id": "reolink-argus-pt-ultra-solar",
+   "cat": "security",
+   "name": "REOLINK Argus PT Ultra 4K Solar Wireless Outdoor Camera with Solar Panel",
+   "solve": "Covering a wide outdoor area without running power or paying for cloud storage.",
+   "why": "4K pan/tilt solar camera with auto-tracking and local-storage options.",
+   "q": "Reolink Argus PT Ultra 4K solar",
+   "url": "https://www.amazon.com/dp/B0C2PY2KTJ?tag=stickexplains-20",
+   "img": "images/reolink-argus-pt-ultra-solar.svg"
+  },
+  {
+   "id": "aqara-video-doorbell-g4-gray",
+   "cat": "security",
+   "name": "Aqara Video Doorbell G4 with Chime, Gray (SVD-C01/SVD-C02)",
+   "solve": "Missing visitors and packages, especially in Apple Home homes.",
+   "why": "Battery or wired doorbell with HomeKit Secure Video, local face recognition and included chime.",
+   "q": "Aqara Video Doorbell G4 chime",
+   "url": "https://www.amazon.com/dp/B0BPHTL7MG?tag=stickexplains-20",
+   "img": "images/aqara-video-doorbell-g4-gray.svg"
+  },
+  {
+   "id": "eufy-smart-lock-c220-black",
+   "cat": "security",
+   "name": "eufy Security Smart Lock C220 Fingerprint Deadbolt, Black (T8506)",
+   "solve": "Fumbling for keys and no way to let someone in remotely.",
+   "why": "Fingerprint + keypad deadbolt with built-in Wi-Fi and physical key backup.",
+   "q": "eufy Smart Lock C220 fingerprint",
+   "url": "https://www.amazon.com/dp/B0C7C69FPS?tag=stickexplains-20",
+   "img": "images/eufy-smart-lock-c220-black.svg"
   }
  ]
 }

@@ -229,6 +229,76 @@
    "q": "Amazon Echo Show 15 2nd Gen Fire TV smart display",
    "url": "https://www.amazon.com/dp/B0C5DPSW5Y?tag=stickexplains-20",
    "img": "images/amazon-echo-show-15-2nd-gen.svg"
+  },
+  {
+   "id": "bose-soundlink-flex-2-black",
+   "cat": "entertainment",
+   "name": "Bose SoundLink Flex Bluetooth Speaker (2nd Gen), Black",
+   "solve": "Phone speakers sound thin in the kitchen, bathroom or yard.",
+   "why": "Waterproof/dustproof portable speaker with hi-fi audio and up to 12 hours battery.",
+   "q": "Bose SoundLink Flex 2nd Gen black",
+   "url": "https://www.amazon.com/dp/B0D6WD2QSQ?tag=stickexplains-20",
+   "img": "images/bose-soundlink-flex-2-black.svg"
+  },
+  {
+   "id": "jbl-charge-5-black",
+   "cat": "entertainment",
+   "name": "JBL Charge 5 Portable Waterproof Bluetooth Speaker, Black",
+   "solve": "Small speakers run flat and cannot charge a phone during a backyard day.",
+   "why": "IP67 speaker with deep bass, 20-hour playtime and built-in powerbank output.",
+   "q": "JBL Charge 5 black waterproof speaker",
+   "url": "https://www.amazon.com/dp/B08X4YMTPM?tag=stickexplains-20",
+   "img": "images/jbl-charge-5-black.svg"
+  },
+  {
+   "id": "ue-wonderboom-4-black",
+   "cat": "entertainment",
+   "name": "Ultimate Ears WONDERBOOM 4 Portable Waterproof Bluetooth Speaker, Black (984-001876)",
+   "solve": "Poolside music dies when a speaker gets splashed or dropped.",
+   "why": "Compact IP67 floating speaker with 360-degree sound and long Bluetooth range.",
+   "q": "Ultimate Ears WONDERBOOM 4 black",
+   "url": "https://www.amazon.com/dp/B0BRXJ9WTD?tag=stickexplains-20",
+   "img": "images/ue-wonderboom-4-black.svg"
+  },
+  {
+   "id": "wiim-mini-streamer",
+   "cat": "entertainment",
+   "name": "WiiM Mini AirPlay 2 Wireless Audio Streamer (ASR001), Black",
+   "solve": "A good old stereo cannot stream Spotify, Tidal or AirPlay.",
+   "why": "Tiny streamer adds AirPlay 2, Spotify/Tidal Connect and multiroom to existing speakers.",
+   "q": "WiiM Mini AirPlay 2 streamer ASR001",
+   "url": "https://www.amazon.com/dp/B09HC5GRKY?tag=stickexplains-20",
+   "img": "images/wiim-mini-streamer.svg"
+  },
+  {
+   "id": "nebula-capsule-3-laser",
+   "cat": "entertainment",
+   "name": "NEBULA Capsule 3 Laser Mini Smart TV Projector (D2426), Black",
+   "solve": "A TV cannot move to the backyard, bedroom ceiling or a trip.",
+   "why": "Soda-can 1080p laser projector with Google TV, autofocus and 2.5-hour built-in battery.",
+   "q": "Nebula Capsule 3 Laser projector D2426",
+   "url": "https://www.amazon.com/dp/B0BCWNQPQ7?tag=stickexplains-20",
+   "img": "images/nebula-capsule-3-laser.svg"
+  },
+  {
+   "id": "echo-spot-2024-black",
+   "cat": "entertainment",
+   "name": "Amazon Echo Spot Smart Alarm Clock with Alexa (2024 Release), Black",
+   "solve": "A phone alarm and harsh screen are a poor bedside clock.",
+   "why": "Compact Alexa clock with customizable display, vibrant sound and smart-home controls.",
+   "q": "Amazon Echo Spot 2024 black smart alarm clock",
+   "url": "https://www.amazon.com/dp/B0BFC7WQ6R?tag=stickexplains-20",
+   "img": "images/echo-spot-2024-black.svg"
+  },
+  {
+   "id": "marshall-emberton-iii-black-brass",
+   "cat": "entertainment",
+   "name": "Marshall Emberton III Portable Bluetooth Speaker, Black & Brass",
+   "solve": "Portable speakers often look cheap and need constant charging.",
+   "why": "IP67 retro-styled speaker with 32+ hours playtime and loud stereo sound.",
+   "q": "Marshall Emberton III black brass",
+   "url": "https://www.amazon.com/dp/B0DDCJMDJC?tag=stickexplains-20",
+   "img": "images/marshall-emberton-iii-black-brass.svg"
   }
  ]
 }

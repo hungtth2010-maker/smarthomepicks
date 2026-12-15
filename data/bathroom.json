@@ -119,6 +119,86 @@
    "q": "Broan NuTone AE80LK 80 CFM bath fan LED",
    "url": "https://www.amazon.com/dp/B00NHJHTFU?tag=stickexplains-20",
    "img": "images/broan-nutone-ae80lk-bath-fan-led.svg"
+  },
+  {
+   "id": "squatty-potty-adjustable-2-0-white",
+   "cat": "bathroom",
+   "name": "Squatty Potty The Original Bathroom Toilet Stool, Adjustable 2.0 Convertible 7\"/9\", White (SP-ADJUSTABLE)",
+   "solve": "Standard toilet posture makes bowel movements harder for many people.",
+   "why": "The adjustable foot stool raises knees to a squat-like position at two heights.",
+   "q": "Squatty Potty adjustable 2.0 toilet stool",
+   "url": "https://www.amazon.com/dp/B06Y2JMP7B?tag=stickexplains-20",
+   "img": "images/squatty-potty-adjustable-2-0-white.svg"
+  },
+  {
+   "id": "korky-beehivemax-hideaway-97-5a",
+   "cat": "bathroom",
+   "name": "Korky BeehiveMAX Hideaway Heavy Duty Toilet Plunger with Holder, White (97-5A)",
+   "solve": "A clogged toilet with a poor-sealing plunger becomes an emergency.",
+   "why": "The tiered beehive head seals varied bowl shapes and stores drip-free in its holder.",
+   "q": "Korky BeehiveMAX Hideaway plunger holder",
+   "url": "https://www.amazon.com/dp/B0BHL944WY?tag=stickexplains-20",
+   "img": "images/korky-beehivemax-hideaway-97-5a.svg"
+  },
+  {
+   "id": "fluidmaster-400a-fill-valve",
+   "cat": "bathroom",
+   "name": "Fluidmaster 400A Anti-Siphon Universal Toilet Tank Fill Valve, Black",
+   "solve": "A running or noisy toilet wastes water and signals a worn fill valve.",
+   "why": "This universal replacement valve is the standard fix for most tank toilets.",
+   "q": "Fluidmaster 400A toilet fill valve",
+   "url": "https://www.amazon.com/dp/B00002ND6R?tag=stickexplains-20",
+   "img": "images/fluidmaster-400a-fill-valve.svg"
+  },
+  {
+   "id": "philips-sonicare-4100-hx3681-23-white",
+   "cat": "bathroom",
+   "name": "Philips Sonicare 4100 Series Electric Toothbrush, White (HX3681/23)",
+   "solve": "Manual brushing often misses plaque and presses too hard.",
+   "why": "Sonic cleaning with a pressure sensor and timers improves daily brushing.",
+   "q": "Philips Sonicare 4100 HX3681/23",
+   "url": "https://www.amazon.com/dp/B09LD8T445?tag=stickexplains-20",
+   "img": "images/philips-sonicare-4100-hx3681-23-white.svg"
+  },
+  {
+   "id": "gorilla-grip-bath-mat-35x16-clear",
+   "cat": "bathroom",
+   "name": "GORILLA GRIP Patented Bath Tub Shower Mat, 35x16 Inch, Clear",
+   "solve": "Smooth tub floors are a slip hazard, especially for kids and seniors.",
+   "why": "Suction cups and drain holes grip the tub while staying soft underfoot.",
+   "q": "Gorilla Grip bath tub mat 35x16 clear",
+   "url": "https://www.amazon.com/dp/B01F5K9YNS?tag=stickexplains-20",
+   "img": "images/gorilla-grip-bath-mat-35x16-clear.svg"
+  },
+  {
+   "id": "high-sierra-classic-shower-head-1-5gpm-chrome",
+   "cat": "bathroom",
+   "name": "High Sierra Classic Solid Lead-Free Metal 1.5 GPM Low Flow Shower Head, Polished Chrome (FCS-100-CH-1.5)",
+   "solve": "Plastic shower heads clog with minerals and waste water.",
+   "why": "A solid-metal single-nozzle head resists clogging while using 1.5 GPM.",
+   "q": "High Sierra Classic 1.5 GPM shower head chrome",
+   "url": "https://www.amazon.com/dp/B001W2CEYA?tag=stickexplains-20",
+   "img": "images/high-sierra-classic-shower-head-1-5gpm-chrome.svg"
+  },
+  {
+   "id": "kohler-cachet-readylatch-elongated-4636-rl-0",
+   "cat": "bathroom",
+   "name": "KOHLER Cachet ReadyLatch Elongated Slow Close Toilet Seat, White (4636-RL-0)",
+   "solve": "Slamming, shifting toilet seats are noisy and hard to clean around.",
+   "why": "Quiet-close hinges, grip-tight bumpers and ReadyLatch removal fix all three.",
+   "q": "Kohler Cachet ReadyLatch elongated toilet seat white",
+   "url": "https://www.amazon.com/dp/B0B4X11K31?tag=stickexplains-20",
+   "img": "images/kohler-cachet-readylatch-elongated-4636-rl-0.svg"
+  },
+  {
+   "id": "toilettree-fogless-shower-mirror-tall",
+   "cat": "bathroom",
+   "name": "ToiletTree Products Fogless Shower Mirror with Squeegee, Adjustable Shaving Mirror, Tall (8541786504)",
+   "solve": "Bathroom mirrors fog up exactly when shaving in the shower.",
+   "why": "A warm-water reservoir keeps the mirror clear without coatings or batteries.",
+   "q": "ToiletTree fogless shower mirror tall",
+   "url": "https://www.amazon.com/dp/B07GDRN7YM?tag=stickexplains-20",
+   "img": "images/toilettree-fogless-shower-mirror-tall.svg"
   }
  ]
 }
