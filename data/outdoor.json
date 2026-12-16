@@ -259,6 +259,36 @@
    "q": "TP-Link Tapo P400M outdoor smart plug",
    "url": "https://www.amazon.com/dp/B0CVN3CNCD?tag=stickexplains-20",
    "img": "images/tapo-p400m-outdoor-plug.svg"
+  },
+  {
+   "id": "flexzilla-garden-hose-58-50ft",
+   "cat": "outdoor",
+   "name": "Flexzilla Garden Hose 5/8 in. x 50 ft, ZillaGreen (HFZG550YW-E)",
+   "solve": "Stiff rubber hoses kink, coil back and fight you around the yard.",
+   "why": "Hybrid-polymer hose lays flat with no memory and stays flexible in cold weather.",
+   "q": "Flexzilla garden hose 5/8 inch 50 ft HFZG550YW",
+   "img": "images/flexzilla-garden-hose-58-50ft.svg",
+   "url": "https://www.amazon.com/dp/B003TFE7ZM?tag=stickexplains-20"
+  },
+  {
+   "id": "keter-westwood-150gal-deck-box-brown",
+   "cat": "outdoor",
+   "name": "Keter Westwood 150 Gallon Resin Deck Box, Brown",
+   "solve": "Patio cushions, pool gear and garden tools clutter the deck and weather badly outside.",
+   "why": "A 150-gallon resin box stores it all under a lockable, piston-assisted lid that doubles as bench seating.",
+   "q": "Keter Westwood 150 gallon deck box brown",
+   "img": "images/keter-westwood-150gal-deck-box-brown.svg",
+   "url": "https://www.amazon.com/dp/B01HDPY7RG?tag=stickexplains-20"
+  },
+  {
+   "id": "gorilla-carts-gor4ps-dump-cart-black",
+   "cat": "outdoor",
+   "name": "Gorilla Carts Poly Garden Dump Cart, 4 Cu Ft, 600 lb Capacity, Black (GOR4PS)",
+   "solve": "Mulch, soil and yard waste take endless wheelbarrow trips that tip and strain your back.",
+   "why": "A four-wheel poly tub hauls up to 600 lb and dumps with a quick-release lever.",
+   "q": "Gorilla Carts GOR4PS poly garden dump cart black",
+   "img": "images/gorilla-carts-gor4ps-dump-cart-black.svg",
+   "url": "https://www.amazon.com/dp/B01BECQAWO?tag=stickexplains-20"
   }
  ]
 }

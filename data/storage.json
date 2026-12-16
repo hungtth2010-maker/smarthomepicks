@@ -199,6 +199,56 @@
    "q": "IRIS USA WeatherPro underbed 47 quart bin",
    "url": "https://www.amazon.com/dp/B0DNLLDGLC?tag=stickexplains-20",
    "img": "images/iris-usa-weatherpro-underbed-47qt-580092.svg"
+  },
+  {
+   "id": "akro-mils-10164-64-drawer-black",
+   "cat": "storage",
+   "name": "Akro-Mils 10164 64-Drawer Plastic Storage Cabinet, Black (20\" W x 6\" D x 16\" H)",
+   "solve": "Screws, anchors and small parts end up mixed in jars and junk drawers.",
+   "why": "64 clear labeled drawers in a wall-mountable cabinet keep every small part visible and sorted.",
+   "q": "Akro-Mils 10164 64 drawer cabinet black",
+   "img": "images/akro-mils-10164-64-drawer-black.svg",
+   "url": "https://www.amazon.com/dp/B000LDH3JC?tag=stickexplains-20"
+  },
+  {
+   "id": "youcopia-rollout-caddy-8in",
+   "cat": "storage",
+   "name": "YouCopia RollOut Caddy Rolling Storage Bin with 2 Adjustable Dividers and Removable Basket, 8\" Wide",
+   "solve": "Items at the back of a deep under-sink cabinet are hard to reach around pipes.",
+   "why": "The narrow wheeled caddy rolls the whole contents out to you and fits beside a P-trap.",
+   "q": "YouCopia RollOut Caddy 8 inch under sink organizer",
+   "img": "images/youcopia-rollout-caddy-8in.svg",
+   "url": "https://www.amazon.com/dp/B08B1T3KBN?tag=stickexplains-20"
+  },
+  {
+   "id": "clearspace-storage-bins-4pack-clear",
+   "cat": "storage",
+   "name": "ClearSpace Clear Plastic Storage Bins, 4-Pack (11 x 8 x 6 in)",
+   "solve": "Pantry and closet shelves turn into piles where items hide behind each other.",
+   "why": "Four deep clear bins with handles group items into grab-and-go categories you can see into.",
+   "q": "ClearSpace clear plastic storage bins 4 pack",
+   "img": "images/clearspace-storage-bins-4pack-clear.svg",
+   "url": "https://www.amazon.com/dp/B08BQBNXSQ?tag=stickexplains-20"
+  },
+  {
+   "id": "madesmart-interlocking-bin-8piece-white",
+   "cat": "storage",
+   "name": "madesmart 8-Piece Interlocking Bin Pack, White (PET16-100)",
+   "solve": "Junk and utensil drawers become a jumble of small loose items.",
+   "why": "Eight interlocking bins in assorted sizes lock together into a layout fitted to your drawer.",
+   "q": "madesmart 8 piece interlocking bin pack white",
+   "img": "images/madesmart-interlocking-bin-8piece-white.svg",
+   "url": "https://www.amazon.com/dp/B0098KJE1O?tag=stickexplains-20"
+  },
+  {
+   "id": "honey-can-do-5tier-shelf-white-shf01055",
+   "cat": "storage",
+   "name": "Honey-Can-Do 5-Tier Heavy-Duty Adjustable Shelving Unit, White, 24 x 18 x 72 in (SHF-01055)",
+   "solve": "Garages, pantries and laundry rooms run out of sturdy vertical storage.",
+   "why": "Five adjustable steel shelves rated 250 lb per shelf hold bulk supplies in a compact footprint.",
+   "q": "Honey-Can-Do 5 tier shelving unit white SHF-01055",
+   "img": "images/honey-can-do-5tier-shelf-white-shf01055.svg",
+   "url": "https://www.amazon.com/dp/B06X6H2HB4?tag=stickexplains-20"
   }
  ]
 }

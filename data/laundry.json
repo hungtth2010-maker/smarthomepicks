@@ -132,6 +132,46 @@
    "q": "CleverMade collapsible laundry tote 50L 2 pack charcoal",
    "url": "https://www.amazon.com/dp/B08BXX2NPF?tag=stickexplains-20",
    "img": "images/clevermade-collapsible-laundry-tote-50l-2pack-charcoal.svg"
+  },
+  {
+   "id": "beautural-fabric-shaver-gray",
+   "cat": "laundry",
+   "name": "BEAUTURAL Fabric Shaver and Lint Remover, Battery Operated, 2 Speeds, Gray (719NA-0001)",
+   "solve": "Sweaters and upholstery pill and look worn long before they wear out.",
+   "why": "The electric shaver trims fuzz and lint balls off clothes and furniture to make them look new again.",
+   "q": "BEAUTURAL fabric shaver lint remover gray",
+   "img": "images/beautural-fabric-shaver-gray.svg",
+   "url": "https://www.amazon.com/dp/B01NAQD0KD?tag=stickexplains-20"
+  },
+  {
+   "id": "bagail-mesh-laundry-bags-5pack",
+   "cat": "laundry",
+   "name": "BAGAIL Laundry Bags Mesh Wash Bag for Intimates Lingerie and Delicates, 5Pcs (1XL,2L,2M), Pearl White Fine Mesh",
+   "solve": "Delicates snag, stretch and tangle with heavier clothes in the wash.",
+   "why": "Five zippered fine-mesh bags in three sizes keep lingerie, socks and sweaters separated and protected.",
+   "q": "BAGAIL mesh laundry bags 5 pack delicates",
+   "img": "images/bagail-mesh-laundry-bags-5pack.svg",
+   "url": "https://www.amazon.com/dp/B017NEYOQQ?tag=stickexplains-20"
+  },
+  {
+   "id": "philips-fabric-shaver-gc026-80-black-gold",
+   "cat": "laundry",
+   "name": "Philips Fabric Shaver, Black/Gold (GC026/80)",
+   "solve": "Sweaters and upholstery look worn once fabric pills form.",
+   "why": "Its large shaving head with three hole sizes removes pills quickly from most garments.",
+   "q": "Philips fabric shaver GC026/80 black gold",
+   "img": "images/philips-fabric-shaver-gc026-80-black-gold.svg",
+   "url": "https://www.amazon.com/dp/B07M8J529S?tag=stickexplains-20"
+  },
+  {
+   "id": "steamfast-sf407-canister-steamer-white",
+   "cat": "laundry",
+   "name": "Steamfast SF-407 Canister Fabric Steamer with Telescopic Pole and Fabric Brush, 40-Ounce Tank, White",
+   "solve": "Ironing a week's shirts and curtains is slow and can scorch delicate fabrics.",
+   "why": "A 40-ounce canister steamer heats in about 45 seconds and steams garments hanging in place.",
+   "q": "Steamfast SF-407 canister fabric steamer white",
+   "img": "images/steamfast-sf407-canister-steamer-white.svg",
+   "url": "https://www.amazon.com/dp/B000BQRD0I?tag=stickexplains-20"
   }
  ]
 }

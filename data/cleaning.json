@@ -379,6 +379,56 @@
    "q": "Dyson Ball Animal 3 upright vacuum",
    "url": "https://www.amazon.com/dp/B0B75Q388N?tag=stickexplains-20",
    "img": "images/dyson-ball-animal-3-up30.svg"
+  },
+  {
+   "id": "narwal-freo-x-plus",
+   "cat": "cleaning",
+   "name": "Narwal Freo X Plus Robot Vacuum and Mop (YJCC018)",
+   "solve": "Daily pet hair and hard-floor dust pile up between manual vacuuming sessions.",
+   "why": "LiDAR navigation, tangle-free brush and weeks of onboard dust storage keep floors up with little babysitting.",
+   "q": "Narwal Freo X Plus robot vacuum mop YJCC018",
+   "img": "images/narwal-freo-x-plus.svg",
+   "url": "https://www.amazon.com/dp/B0CRFV7DPC?tag=stickexplains-20"
+  },
+  {
+   "id": "shark-wandvac-wv201-slate",
+   "cat": "cleaning",
+   "name": "Shark WANDVAC Cordless Hand Vacuum, Graphite/Slate (WV201)",
+   "solve": "Crumbs, pet hair and car debris need a grab-and-go vacuum, not a full-size machine.",
+   "why": "At about 1.4 lb with a charging dock and one-touch emptying, it lives ready for quick cleanups.",
+   "q": "Shark WANDVAC WV201 handheld vacuum slate",
+   "img": "images/shark-wandvac-wv201-slate.svg",
+   "url": "https://www.amazon.com/dp/B07FX5K4D6?tag=stickexplains-20"
+  },
+  {
+   "id": "furemover-original-rubber-broom-58",
+   "cat": "cleaning",
+   "name": "FURemover Original Pet Hair Rubber Broom with Squeegee, 58\" Telescopic Handle",
+   "solve": "Pet hair embeds in carpet and scatters when swept with a normal broom.",
+   "why": "Electrostatic rubber bristles pull hair out of carpet and hard floors, with a squeegee edge for spills and glass.",
+   "q": "FURemover Original Pet Hair Rubber Broom 58 telescopic",
+   "img": "images/furemover-original-rubber-broom-58.svg",
+   "url": "https://www.amazon.com/dp/B000EFDOOA?tag=stickexplains-20"
+  },
+  {
+   "id": "oxo-deep-clean-brush-set-blue",
+   "cat": "cleaning",
+   "name": "OXO Good Grips Deep Clean Brush Set, Blue/Orange 2-Piece (1285700)",
+   "solve": "Grout lines, shower-door tracks and fixture edges are too narrow for regular scrub brushes.",
+   "why": "Two sturdy nylon brushes in different sizes, the small one with a wiper blade, reach tight crevices.",
+   "q": "OXO Good Grips Deep Clean Brush Set",
+   "img": "images/oxo-deep-clean-brush-set-blue.svg",
+   "url": "https://www.amazon.com/dp/B073R3D1C9?tag=stickexplains-20"
+  },
+  {
+   "id": "holikme-drill-brush-6pack-yellow",
+   "cat": "cleaning",
+   "name": "Holikme 6-Pack Drill Brush Power Scrubber Attachment Set, Yellow",
+   "solve": "Scrubbing grout, tubs and tile by hand is slow and tiring.",
+   "why": "Drill-powered brush heads in several shapes plus an extension rod do the scrubbing for you.",
+   "q": "Holikme 6 pack drill brush attachment set yellow",
+   "img": "images/holikme-drill-brush-6pack-yellow.svg",
+   "url": "https://www.amazon.com/dp/B07G7XG6BV?tag=stickexplains-20"
   }
  ]
 }

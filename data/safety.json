@@ -189,6 +189,46 @@
    "q": "X-Sense XS01-WX WiFi smoke detector",
    "url": "https://www.amazon.com/dp/B0BN32RMQH?tag=stickexplains-20",
    "img": "images/x-sense-xs01-wx-smoke-detector.svg"
+  },
+  {
+   "id": "vmaisi-magnetic-cabinet-locks-12pack",
+   "cat": "safety",
+   "name": "Vmaisi Adhesive Magnetic Cabinet Locks (12 Locks and 2 Keys), White (Lock12+2)",
+   "solve": "Toddlers can open cabinets holding cleaners, medicine and sharp tools.",
+   "why": "Hidden adhesive magnetic latches lock 12 doors or drawers with no visible hardware or drilling.",
+   "q": "Vmaisi adhesive magnetic cabinet locks 12 locks 2 keys",
+   "img": "images/vmaisi-magnetic-cabinet-locks-12pack.svg",
+   "url": "https://www.amazon.com/dp/B07B47PDB4?tag=stickexplains-20"
+  },
+  {
+   "id": "tripp-lite-isobar6ultra-surge-protector",
+   "cat": "safety",
+   "name": "Tripp Lite Isobar 6-Outlet Surge Protector, 6 ft Cord, 3330 Joules, Metal Housing, White (ISOBAR6ULTRA)",
+   "solve": "Power surges and line noise can damage TVs, computers and network gear.",
+   "why": "A metal-housing Isobar with isolated filter banks gives heavy-duty surge protection for six outlets.",
+   "q": "Tripp Lite Isobar 6 outlet surge protector ISOBAR6ULTRA",
+   "img": "images/tripp-lite-isobar6ultra-surge-protector.svg",
+   "url": "https://www.amazon.com/dp/B0000513US?tag=stickexplains-20"
+  },
+  {
+   "id": "moen-home-care-grab-bar-shelf-r2356dbn",
+   "cat": "safety",
+   "name": "Moen Home Care 16-Inch Grab Bar with Storage Shelf, Brushed Nickel (R2356DBN)",
+   "solve": "Wet tub and shower walls offer nothing secure to hold during transfers.",
+   "why": "A screw-mounted 16-inch bar adds a rated handhold plus a shelf for soap and shampoo.",
+   "q": "Moen Home Care 16 inch grab bar shelf R2356DBN brushed nickel",
+   "img": "images/moen-home-care-grab-bar-shelf-r2356dbn.svg",
+   "url": "https://www.amazon.com/dp/B01ELZQM6A?tag=stickexplains-20"
+  },
+  {
+   "id": "door-armor-max-5piece-aged-bronze",
+   "cat": "safety",
+   "name": "Armor Concepts Door Armor MAX 5-Piece Door Reinforcement Kit, Aged Bronze (SET-EZA-22000-BP)",
+   "solve": "A standard deadbolt is only as strong as the short screws and thin jamb around it.",
+   "why": "Steel jamb, door-edge and hinge shields with long screws reinforce the points a kick-in attacks.",
+   "q": "Door Armor MAX 5 piece door reinforcement kit aged bronze",
+   "img": "images/door-armor-max-5piece-aged-bronze.svg",
+   "url": "https://www.amazon.com/dp/B00E9ZGWH2?tag=stickexplains-20"
   }
  ]
 }

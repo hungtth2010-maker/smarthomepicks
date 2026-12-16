@@ -429,6 +429,56 @@
    "q": "Logitech Litra Glow graphite 946-000001",
    "url": "https://www.amazon.com/dp/B097QZGRCQ?tag=stickexplains-20",
    "img": "images/logitech-litra-glow-graphite.svg"
+  },
+  {
+   "id": "philips-hue-starter-kit-75w-4pack",
+   "cat": "lighting",
+   "name": "Philips Hue Smart Light Starter Kit with Bridge and 4x 75W A19 White and Color Ambiance Bulbs (563296)",
+   "solve": "Starting smart lighting bulb-by-bulb leaves you without the hub automations need.",
+   "why": "Four brighter color bulbs plus the Bridge give a complete, expandable Hue setup in one box.",
+   "q": "Philips Hue starter kit bridge 4 75W A19 bulbs 563296",
+   "img": "images/philips-hue-starter-kit-75w-4pack.svg",
+   "url": "https://www.amazon.com/dp/B09BSHFLD9?tag=stickexplains-20"
+  },
+  {
+   "id": "govee-floor-lamp-pro-h6079-black",
+   "cat": "lighting",
+   "name": "Govee Floor Lamp Pro RGBICWW with Bluetooth Speaker and White Noise, Black (H6079)",
+   "solve": "A dark living-room corner needs both real light and softer evening ambience.",
+   "why": "Its rotating 2100-lumen pole washes walls with tunable white or color and adds speaker/white-noise in the base.",
+   "q": "Govee Floor Lamp Pro H6079 black",
+   "img": "images/govee-floor-lamp-pro-h6079-black.svg",
+   "url": "https://www.amazon.com/dp/B0C7KZPP2B?tag=stickexplains-20"
+  },
+  {
+   "id": "nanoleaf-skylight-3pack",
+   "cat": "lighting",
+   "name": "Nanoleaf Skylight Smart Ceiling Light Smarter Kit, 3 Panels (NF083)",
+   "solve": "A plain flush-mount ceiling light gives flat light with no mood or scene control.",
+   "why": "Modular RGBCW panels turn the ceiling itself into tunable, music-reactive lighting.",
+   "q": "Nanoleaf Skylight smarter kit 3 panels NF083",
+   "img": "images/nanoleaf-skylight-3pack.svg",
+   "url": "https://www.amazon.com/dp/B0CRXXPCN2?tag=stickexplains-20"
+  },
+  {
+   "id": "lutron-aurora-dimmer-white",
+   "cat": "lighting",
+   "name": "Lutron Aurora Smart Bulb Dimmer Switch for Philips Hue, White (Z3-1BRL-WH-L0)",
+   "solve": "Guests flipping the wall switch cut power to Hue bulbs and break automations.",
+   "why": "It locks over a toggle switch and adds a physical rotary dimmer Hue users actually reach for.",
+   "q": "Lutron Aurora smart bulb dimmer Z3-1BRL-WH-L0 white",
+   "img": "images/lutron-aurora-dimmer-white.svg",
+   "url": "https://www.amazon.com/dp/B07RJ14FBS?tag=stickexplains-20"
+  },
+  {
+   "id": "govee-smart-bulbs-h6008-4pack",
+   "cat": "lighting",
+   "name": "Govee Smart Light Bulbs A19 800 Lumens RGBWW, 4-Pack (H6008)",
+   "solve": "Dumb bulbs in lamps and fixtures can't dim, change color or follow a schedule.",
+   "why": "Wi-Fi/Bluetooth color bulbs add scenes and voice control without buying a hub.",
+   "q": "Govee smart light bulbs H6008 A19 800 lumens 4 pack",
+   "img": "images/govee-smart-bulbs-h6008-4pack.svg",
+   "url": "https://www.amazon.com/dp/B09B7NQT2K?tag=stickexplains-20"
   }
  ]
 }

@@ -199,6 +199,56 @@
    "q": "ToiletTree fogless shower mirror tall",
    "url": "https://www.amazon.com/dp/B07GDRN7YM?tag=stickexplains-20",
    "img": "images/toilettree-fogless-shower-mirror-tall.svg"
+  },
+  {
+   "id": "oxo-multi-use-squeegee-hook",
+   "cat": "bathroom",
+   "name": "OXO Good Grips Multi-Use Squeegee with Hook (12397800)",
+   "solve": "Shower glass and mirrors spot and streak after every use.",
+   "why": "A quick squeegee pass after showering prevents water spots and soap-scum buildup, and it hangs on its hook.",
+   "q": "OXO Good Grips Multi-Use Squeegee with Hook",
+   "img": "images/oxo-multi-use-squeegee-hook.svg",
+   "url": "https://www.amazon.com/dp/B0DQVLBVDN?tag=stickexplains-20"
+  },
+  {
+   "id": "madesmart-expandable-bath-tray-white",
+   "cat": "bathroom",
+   "name": "madesmart Expandable Bath Tray, White (79015)",
+   "solve": "Bath essentials have nowhere to sit except the tub edge or floor.",
+   "why": "The tray expands to span the tub, keeping book, phone and toiletries within reach.",
+   "q": "madesmart expandable bath tray white",
+   "img": "images/madesmart-expandable-bath-tray-white.svg",
+   "url": "https://www.amazon.com/dp/B06Y2J3W6T?tag=stickexplains-20"
+  },
+  {
+   "id": "simplehuman-sensor-pump-9oz-brushed",
+   "cat": "bathroom",
+   "name": "simplehuman 9 oz Touch-Free Rechargeable Sensor Liquid Soap Pump, Brushed Stainless Steel (ST1043)",
+   "solve": "Pump bottles get grimy and drip soap onto the counter.",
+   "why": "A motion sensor dispenses soap touch-free with variable amounts, and it recharges via USB.",
+   "q": "simplehuman 9 oz sensor pump brushed stainless ST1043",
+   "img": "images/simplehuman-sensor-pump-9oz-brushed.svg",
+   "url": "https://www.amazon.com/dp/B0758B1S5X?tag=stickexplains-20"
+  },
+  {
+   "id": "moen-engage-magnetix-26100epsrn",
+   "cat": "bathroom",
+   "name": "Moen Engage Magnetix Handheld Shower Head, 6 Spray Functions, Spot Resist Brushed Nickel (26100EPSRN)",
+   "solve": "Handheld showerheads are fiddly to re-dock and fixed heads can't rinse the tub or a seated bather.",
+   "why": "The magnetic dock snaps the 6-function handshower back into place, with a 60-inch hose for reach.",
+   "q": "Moen Engage Magnetix 26100EPSRN brushed nickel",
+   "img": "images/moen-engage-magnetix-26100epsrn.svg",
+   "url": "https://www.amazon.com/dp/B01DVS3X56?tag=stickexplains-20"
+  },
+  {
+   "id": "sorbus-makeup-organizer-6drawer-clear",
+   "cat": "bathroom",
+   "name": "Sorbus Acrylic Makeup Organizer Set, 6-Drawer, Clear (MUP-STRG42)",
+   "solve": "Makeup and small toiletries spread across the vanity counter.",
+   "why": "Six clear drawers (4 large, 2 small) sort brushes, lipsticks and jewelry in one compact tower.",
+   "q": "Sorbus acrylic makeup organizer 6 drawer clear",
+   "img": "images/sorbus-makeup-organizer-6drawer-clear.svg",
+   "url": "https://www.amazon.com/dp/B01BLGPSNK?tag=stickexplains-20"
   }
  ]
 }

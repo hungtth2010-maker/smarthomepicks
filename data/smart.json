@@ -509,6 +509,66 @@
    "q": "Leviton D24SF smart fan speed controller",
    "url": "https://www.amazon.com/dp/B0C6BPTQ36?tag=stickexplains-20",
    "img": "images/leviton-decora-fan-d24sf-1rw.svg"
+  },
+  {
+   "id": "home-assistant-green",
+   "cat": "smart",
+   "name": "Home Assistant Green",
+   "solve": "Running a local smart-home hub on a spare computer or SD-card setup is fiddly and unreliable.",
+   "why": "It is a ready-to-run, low-power Home Assistant hub with eMMC storage that keeps automations local.",
+   "q": "Home Assistant Green hub NC-GREEN-1175",
+   "img": "images/home-assistant-green.svg",
+   "url": "https://www.amazon.com/dp/B0CXVKSG19?tag=stickexplains-20"
+  },
+  {
+   "id": "shelly-plug-us-gen4-black",
+   "cat": "smart",
+   "name": "Shelly Plug US Gen4, Black, Single",
+   "solve": "Dumb appliances waste power and cannot be scheduled or checked when you are away.",
+   "why": "This Matter/Wi-Fi/Zigbee/Bluetooth plug adds remote control, power metering and on-device automations up to 15A.",
+   "q": "Shelly Plug US Gen4 black smart plug Matter",
+   "img": "images/shelly-plug-us-gen4-black.svg",
+   "url": "https://www.amazon.com/dp/B0G2ZXQNCW?tag=stickexplains-20"
+  },
+  {
+   "id": "thirdreality-zigbee-night-light",
+   "cat": "smart",
+   "name": "THIRDREALITY Multi-Function Night Light, Zigbee, White (3RSNL02043Z)",
+   "solve": "Dark hallways need light at night, but separate motion sensors and night lights clutter outlets.",
+   "why": "One plug-in unit combines an RGB night light, motion sensor, light sensor and Zigbee repeater.",
+   "q": "THIRDREALITY multi-function night light Zigbee 3RSNL02043Z",
+   "img": "images/thirdreality-zigbee-night-light.svg",
+   "url": "https://www.amazon.com/dp/B0C9LNXYLL?tag=stickexplains-20"
+  },
+  {
+   "id": "aqara-vibration-sensor",
+   "cat": "smart",
+   "name": "Aqara Zigbee Vibration Sensor (DJT11LM)",
+   "solve": "You cannot tell if a mailbox, drawer, window or valuable object has been moved or tampered with.",
+   "why": "This tiny sensor detects vibration, tilt and drops and can trigger alerts or automations through an Aqara hub.",
+   "q": "Aqara vibration sensor DJT11LM Zigbee",
+   "img": "images/aqara-vibration-sensor.svg",
+   "url": "https://www.amazon.com/dp/B07PJT939B?tag=stickexplains-20"
+  },
+  {
+   "id": "broadlink-rm4-mini",
+   "cat": "smart",
+   "name": "BroadLink RM4 Mini IR Universal Remote",
+   "solve": "TVs, air conditioners and other infrared devices cannot be controlled by voice or from your phone.",
+   "why": "It learns and blasts IR codes over Wi-Fi so Alexa/Google routines can run your existing remotes.",
+   "q": "BroadLink RM4 Mini IR universal remote",
+   "img": "images/broadlink-rm4-mini.svg",
+   "url": "https://www.amazon.com/dp/B07ZSF46BX?tag=stickexplains-20"
+  },
+  {
+   "id": "eve-motion-matter-3pack",
+   "cat": "smart",
+   "name": "Eve Motion (Matter) Smart Motion Sensor, 3-Pack",
+   "solve": "Lights and automations that run on schedules waste energy when nobody is in the room.",
+   "why": "Three Thread/Matter motion and light sensors trigger presence-based automations across Apple Home, Alexa, Google and SmartThings.",
+   "q": "Eve Motion Matter sensor 3 pack",
+   "img": "images/eve-motion-matter-3pack.svg",
+   "url": "https://www.amazon.com/dp/B0BZT5W3V5?tag=stickexplains-20"
   }
  ]
 }

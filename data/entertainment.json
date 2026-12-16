@@ -299,6 +299,46 @@
    "q": "Marshall Emberton III black brass",
    "url": "https://www.amazon.com/dp/B0DDCJMDJC?tag=stickexplains-20",
    "img": "images/marshall-emberton-iii-black-brass.svg"
+  },
+  {
+   "id": "audio-technica-at-lp60x-bk-turntable",
+   "cat": "entertainment",
+   "name": "Audio-Technica AT-LP60X-BK Fully Automatic Belt-Drive Stereo Turntable, Black",
+   "solve": "Vinyl records sit unplayed because most modern speakers have no phono input.",
+   "why": "A fully automatic turntable with built-in switchable phono preamp connects straight to powered speakers or a receiver.",
+   "q": "Audio-Technica AT-LP60X-BK turntable black",
+   "img": "images/audio-technica-at-lp60x-bk-turntable.svg",
+   "url": "https://www.amazon.com/dp/B07N3XJ66N?tag=stickexplains-20"
+  },
+  {
+   "id": "sony-ubp-x700u-4k-blu-ray-player",
+   "cat": "entertainment",
+   "name": "Sony UBP-X700U 4K Ultra HD Blu-ray Player with Included HDMI Cable (2025 Model)",
+   "solve": "Streaming compression wastes a 4K TV and a shelf of discs has no player.",
+   "why": "It plays 4K UHD Blu-ray with Dolby Vision and upscales standard Blu-ray and DVD.",
+   "q": "Sony UBP-X700U 4K Blu-ray player 2025",
+   "img": "images/sony-ubp-x700u-4k-blu-ray-player.svg",
+   "url": "https://www.amazon.com/dp/B0DWH36G9J?tag=stickexplains-20"
+  },
+  {
+   "id": "wiim-pro-plus-streamer-black",
+   "cat": "entertainment",
+   "name": "WiiM Pro Plus AirPlay 2 / Google Cast Multiroom Streamer with Premium AKM DAC and Voice Remote, Black (ASR003)",
+   "solve": "A good older stereo cannot stream Spotify, Tidal or AirPlay on its own.",
+   "why": "It adds hi-res streaming, AirPlay 2 and Google Cast to any amp or powered speakers.",
+   "q": "WiiM Pro Plus streamer ASR003 black",
+   "img": "images/wiim-pro-plus-streamer-black.svg",
+   "url": "https://www.amazon.com/dp/B0CC2HWC7N?tag=stickexplains-20"
+  },
+  {
+   "id": "mounting-dream-md2380-tv-wall-mount",
+   "cat": "entertainment",
+   "name": "Mounting Dream Full Motion TV Wall Mount for 32-65 Inch TVs, Dual Articulating Arms, Max VESA 400x400mm, 99 lbs (MD2380)",
+   "solve": "A TV on a stand wastes space and cannot angle toward different seats.",
+   "why": "Dual articulating arms swivel, tilt and extend so the screen can be centered and angled after mounting.",
+   "q": "Mounting Dream MD2380 full motion TV wall mount",
+   "img": "images/mounting-dream-md2380-tv-wall-mount.svg",
+   "url": "https://www.amazon.com/dp/B00SFSU53G?tag=stickexplains-20"
   }
  ]
 }

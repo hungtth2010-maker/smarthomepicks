@@ -509,6 +509,66 @@
    "q": "LEVOIT Core 400S-P white smart air purifier",
    "url": "https://www.amazon.com/dp/B08R794ZMX?tag=stickexplains-20",
    "img": "images/levoit-core-400s-p-white.svg"
+  },
+  {
+   "id": "dyson-purifier-cool-tp07-white-silver",
+   "cat": "climate",
+   "name": "Dyson Purifier Cool TP07, White/Silver",
+   "solve": "Bedrooms get stuffy and dusty, and a normal fan just blows allergens around.",
+   "why": "It purifies with sealed HEPA filtration while projecting a bladeless cooling airflow, with app and voice control.",
+   "q": "Dyson Purifier Cool TP07 white silver",
+   "img": "images/dyson-purifier-cool-tp07-white-silver.svg",
+   "url": "https://www.amazon.com/dp/B09LT8THGS?tag=stickexplains-20"
+  },
+  {
+   "id": "levoit-core-200s-p-white",
+   "cat": "climate",
+   "name": "LEVOIT Core 200S-P Smart Air Purifier, White",
+   "solve": "Small bedrooms and offices trap dust, pollen and pet dander with no easy way to monitor air quality.",
+   "why": "Its HEPA filtration, air-quality sensor and app/voice control clean small rooms quietly, including a sleep mode.",
+   "q": "LEVOIT Core 200S-P smart air purifier white",
+   "img": "images/levoit-core-200s-p-white.svg",
+   "url": "https://www.amazon.com/dp/B08FJ678YK?tag=stickexplains-20"
+  },
+  {
+   "id": "ecobee-smartsensor-2pack",
+   "cat": "climate",
+   "name": "ecobee SmartSensor 2-Pack, White (EB-RSHM2PK-01)",
+   "solve": "A thermostat in the hallway cannot know that the bedroom or nursery is too hot or cold.",
+   "why": "Two remote temperature and occupancy sensors let a compatible ecobee thermostat average rooms and follow you.",
+   "q": "ecobee SmartSensor 2 pack EB-RSHM2PK-01",
+   "img": "images/ecobee-smartsensor-2pack.svg",
+   "url": "https://www.amazon.com/dp/B07NQVWRR3?tag=stickexplains-20"
+  },
+  {
+   "id": "goveelife-humidifier-2-lite-h7149-white",
+   "cat": "climate",
+   "name": "GoveeLife Smart Humidifier 2 Lite 6L, White (H7149)",
+   "solve": "Dry winter air irritates skin and sinuses, and small humidifiers need constant refilling.",
+   "why": "The 6L top-fill tank runs up to 60 hours with a built-in humidity sensor, auto mode and app/voice control.",
+   "q": "GoveeLife Smart Humidifier 2 Lite 6L H7149 white",
+   "img": "images/goveelife-humidifier-2-lite-h7149-white.svg",
+   "url": "https://www.amazon.com/dp/B0DCJZHRKM?tag=stickexplains-20"
+  },
+  {
+   "id": "honeywell-ht900-turboforce-black",
+   "cat": "climate",
+   "name": "Honeywell HT-900 TurboForce Air Circulator Fan, Black",
+   "solve": "A stuffy desk or bedroom corner gets weak, uneven airflow from a small fan.",
+   "why": "Its pivoting 3-speed head aims strong circulation where you sit or sleep without taking much space.",
+   "q": "Honeywell HT-900 TurboForce fan black",
+   "img": "images/honeywell-ht900-turboforce-black.svg",
+   "url": "https://www.amazon.com/dp/B001R1RXUG?tag=stickexplains-20"
+  },
+  {
+   "id": "levoit-core-300p-white",
+   "cat": "climate",
+   "name": "LEVOIT Core 300-P Air Purifier, White",
+   "solve": "Bedroom dust, pollen and pet dander keep triggering stuffy sleep.",
+   "why": "A compact HEPA purifier with a quiet sleep mode cleans a single room without app complexity.",
+   "q": "LEVOIT Core 300-P air purifier white",
+   "img": "images/levoit-core-300p-white.svg",
+   "url": "https://www.amazon.com/dp/B07VVK39F7?tag=stickexplains-20"
   }
  ]
 }

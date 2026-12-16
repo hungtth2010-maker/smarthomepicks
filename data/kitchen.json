@@ -469,6 +469,66 @@
    "q": "Cuisinart TOA-60 air fryer toaster oven",
    "url": "https://www.amazon.com/dp/B01K0W8LTE?tag=stickexplains-20",
    "img": "images/cuisinart-airfryer-toaster-oven-toa60.svg"
+  },
+  {
+   "id": "oxo-11lb-stainless-scale-pullout",
+   "cat": "kitchen",
+   "name": "OXO Good Grips 11-Pound Stainless Steel Food Scale with Pull-Out Display (11214800)",
+   "solve": "A big mixing bowl hides the readout on ordinary kitchen scales.",
+   "why": "The pull-out display stays visible while weighing up to 11 lb for consistent baking.",
+   "q": "OXO Good Grips 11 pound stainless scale pull out display 11214800",
+   "img": "images/oxo-11lb-stainless-scale-pullout.svg",
+   "url": "https://www.amazon.com/dp/B079D9B82W?tag=stickexplains-20"
+  },
+  {
+   "id": "le-creuset-dutch-oven-55qt-marseille",
+   "cat": "kitchen",
+   "name": "Le Creuset Enameled Cast Iron Signature Round Dutch Oven, 5.5 qt, Marseille",
+   "solve": "Thin pots scorch braises and stews and can't go from stovetop to oven evenly.",
+   "why": "Enameled cast iron holds steady heat for braising, soups and bread in the most versatile size.",
+   "q": "Le Creuset Signature round Dutch oven 5.5 qt Marseille",
+   "img": "images/le-creuset-dutch-oven-55qt-marseille.svg",
+   "url": "https://www.amazon.com/dp/B00TH8EK34?tag=stickexplains-20"
+  },
+  {
+   "id": "pyrex-simply-store-9pack",
+   "cat": "kitchen",
+   "name": "Pyrex Simply Store Glass Food Storage Set, 9 Containers with Lids (18-Piece)",
+   "solve": "Mismatched plastic tubs stain, warp and never have matching lids for leftovers.",
+   "why": "Nine glass round and rectangle containers cover meal prep from 1 to 7 cups and reheat cleanly.",
+   "q": "Pyrex Simply Store 9 pack glass food storage 18 piece",
+   "img": "images/pyrex-simply-store-9pack.svg",
+   "url": "https://www.amazon.com/dp/B0157G34AY?tag=stickexplains-20"
+  },
+  {
+   "id": "stanley-quencher-h20-40oz-ash",
+   "cat": "kitchen",
+   "name": "STANLEY Quencher H2.0 FlowState Tumbler, 40 oz, Ash",
+   "solve": "Small cups mean constant refills and drinks that warm up on a desk or drive.",
+   "why": "A 40 oz insulated tumbler with handle, straw and cup-holder base keeps hydration within reach.",
+   "q": "Stanley Quencher H2.0 FlowState tumbler 40 oz Ash",
+   "img": "images/stanley-quencher-h20-40oz-ash.svg",
+   "url": "https://www.amazon.com/dp/B0CJZW65R3?tag=stickexplains-20"
+  },
+  {
+   "id": "kitchenaid-pasta-roller-ksmpsa",
+   "cat": "kitchen",
+   "name": "KitchenAid Pasta Roller Attachment, Silver (KSMPSA)",
+   "solve": "Hand-cranking pasta sheets is slow and gives uneven thickness.",
+   "why": "It uses the stand mixer motor to roll 6-inch sheets at consistent settings, hands freer to guide dough.",
+   "q": "KitchenAid KSMPSA pasta roller attachment silver",
+   "img": "images/kitchenaid-pasta-roller-ksmpsa.svg",
+   "url": "https://www.amazon.com/dp/B01ENK4W9M?tag=stickexplains-20"
+  },
+  {
+   "id": "all-clad-d3-fry-pan-10in",
+   "cat": "kitchen",
+   "name": "All-Clad D3 Stainless Steel Fry Pan, 10 Inch",
+   "solve": "Thin pans heat unevenly, so searing and sauteing cook in hot spots.",
+   "why": "Tri-ply bonded stainless spreads heat evenly and handles oven and induction use for years.",
+   "q": "All-Clad D3 stainless fry pan 10 inch",
+   "img": "images/all-clad-d3-fry-pan-10in.svg",
+   "url": "https://www.amazon.com/dp/B004T6PRWM?tag=stickexplains-20"
   }
  ]
 }

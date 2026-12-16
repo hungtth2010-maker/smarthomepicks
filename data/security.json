@@ -609,6 +609,56 @@
    "q": "eufy Smart Lock C220 fingerprint",
    "url": "https://www.amazon.com/dp/B0C7C69FPS?tag=stickexplains-20",
    "img": "images/eufy-smart-lock-c220-black.svg"
+  },
+  {
+   "id": "wyze-cam-og-white-1pack",
+   "cat": "security",
+   "name": "Wyze Cam OG, White, 1-Pack",
+   "solve": "A fixed indoor camera leaves blind spots and misses what happens at the door or in the nursery.",
+   "why": "Its wide-angle 1080p view, color night vision and built-in spotlight cover a room for very little money.",
+   "q": "Wyze Cam OG white 1 pack indoor camera",
+   "img": "images/wyze-cam-og-white-1pack.svg",
+   "url": "https://www.amazon.com/dp/B0B75T6CTH?tag=stickexplains-20"
+  },
+  {
+   "id": "yale-assure-lock-2-plus-nickel",
+   "cat": "security",
+   "name": "Yale Assure Lock 2 Plus Apple Home Keys, Satin Nickel, Keypad, No Wi-Fi (YRD450-N-BLE-619)",
+   "solve": "Carrying and hiding house keys is inconvenient and a security risk for guests and family.",
+   "why": "Tap an iPhone or Apple Watch with Apple Home Key, or use the touchscreen keypad, with auto-lock and DoorSense.",
+   "q": "Yale Assure Lock 2 Plus Apple Home Keys satin nickel YRD450-N-BLE-619",
+   "img": "images/yale-assure-lock-2-plus-nickel.svg",
+   "url": "https://www.amazon.com/dp/B0CBNF2M6F?tag=stickexplains-20"
+  },
+  {
+   "id": "tapo-c325wb-colorpro",
+   "cat": "security",
+   "name": "TP-Link Tapo C325WB ColorPro Wi-Fi Outdoor Camera",
+   "solve": "Standard outdoor cameras record washed-out black-and-white video exactly when you need detail at night.",
+   "why": "The large F1.0 sensor records 2K QHD color video in very low light, with person/pet/vehicle detection and local microSD storage.",
+   "q": "TP-Link Tapo C325WB ColorPro outdoor camera 2K",
+   "img": "images/tapo-c325wb-colorpro.svg",
+   "url": "https://www.amazon.com/dp/B0C48DZJ6Y?tag=stickexplains-20"
+  },
+  {
+   "id": "aqara-camera-hub-g5-pro-wifi-white",
+   "cat": "security",
+   "name": "Aqara Camera Hub G5 Pro Wi-Fi, White (CH-C07E)",
+   "solve": "An outdoor camera plus separate Zigbee/Thread hubs means more boxes, apps and weak coverage outside.",
+   "why": "It combines a 2.6K true-color night-vision camera with a Zigbee hub, Thread border router and Matter bridge in one IP65 unit.",
+   "q": "Aqara Camera Hub G5 Pro Wi-Fi white CH-C07E",
+   "img": "images/aqara-camera-hub-g5-pro-wifi-white.svg",
+   "url": "https://www.amazon.com/dp/B0DPX6H1FY?tag=stickexplains-20"
+  },
+  {
+   "id": "blink-mini-pan-tilt-2k-plus-white",
+   "cat": "security",
+   "name": "Blink Mini Pan-Tilt 2K+ (newest model), White, 1 Camera",
+   "solve": "One fixed indoor camera cannot follow a pet or person moving across the whole room.",
+   "why": "It pans 360 degrees, tilts and auto-tracks in 2K, covering angles that would otherwise need two or three cameras.",
+   "q": "Blink Mini Pan-Tilt 2K+ white 1 camera newest model",
+   "img": "images/blink-mini-pan-tilt-2k-plus-white.svg",
+   "url": "https://www.amazon.com/dp/B0GZLXWN8X?tag=stickexplains-20"
   }
  ]
 }
