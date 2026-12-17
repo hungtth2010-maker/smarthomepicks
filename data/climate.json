@@ -569,6 +569,56 @@
    "q": "LEVOIT Core 300-P air purifier white",
    "img": "images/levoit-core-300p-white.svg",
    "url": "https://www.amazon.com/dp/B07VVK39F7?tag=stickexplains-20"
+  },
+  {
+   "id": "alen-breathesmart-45i-pure-white-45i-v2",
+   "cat": "climate",
+   "name": "Alen BreatheSmart 45i HEPA Air Purifier, Pure/Essential Filter, White, 45i_V2",
+   "solve": "Dust, pollen and pet dander build up in large bedrooms and living spaces faster than small purifiers can clear them.",
+   "why": "Medical-grade HEPA filtration with a 255 CFM CADR and quiet auto mode cleans large rooms without constant adjustment.",
+   "q": "Alen BreatheSmart 45i Pure filter white 45i_V2 HEPA",
+   "img": "images/alen-breathesmart-45i-pure-white-45i-v2.svg",
+   "url": "https://www.amazon.com/dp/B0FPD3WFTG?tag=stickexplains-20"
+  },
+  {
+   "id": "canopy-bedside-humidifier-2-white",
+   "cat": "climate",
+   "name": "Canopy Bedside Humidifier 2.0, White, 2.5L",
+   "solve": "Dry bedroom air irritates skin and sinuses, while mist humidifiers leave white dust and damp patches.",
+   "why": "Evaporative no-mist humidification with UV and a mold-inhibiting design runs up to 36 hours from a 2.5L tap-water tank.",
+   "q": "Canopy Bedside Humidifier 2.0 white 2.5L evaporative",
+   "img": "images/canopy-bedside-humidifier-2-white.svg",
+   "url": "https://www.amazon.com/dp/B0DLLK5FM3?tag=stickexplains-20"
+  },
+  {
+   "id": "rowenta-turbo-silence-extreme-vu5670-silver",
+   "cat": "climate",
+   "name": "Rowenta Turbo Silence Extreme Pedestal Fan, VU5670, Silver",
+   "solve": "Bedroom fans are either too weak to cool the room or too loud to sleep through.",
+   "why": "Five speeds from a 35 dB(A) Silent Night mode to Turbo Boost move serious air quietly, with remote and 8-hour timer.",
+   "q": "Rowenta Turbo Silence Extreme pedestal fan VU5670 silver",
+   "img": "images/rowenta-turbo-silence-extreme-vu5670-silver.svg",
+   "url": "https://www.amazon.com/dp/B071JBX9MQ?tag=stickexplains-20"
+  },
+  {
+   "id": "ispring-rcc7-reverse-osmosis-75gpd",
+   "cat": "climate",
+   "name": "iSpring RCC7 5-Stage Under-Sink Reverse Osmosis System, 75 GPD, Brushed Nickel Faucet",
+   "solve": "Tap water can carry chlorine taste, lead, fluoride and high dissolved solids that pitcher filters only partly reduce.",
+   "why": "NSF/ANSI 58 certified 5-stage reverse osmosis delivers up to 75 gallons a day of low-TDS drinking water at its own faucet.",
+   "q": "iSpring RCC7 5 stage reverse osmosis 75 GPD brushed nickel",
+   "img": "images/ispring-rcc7-reverse-osmosis-75gpd.svg",
+   "url": "https://www.amazon.com/dp/B003XELTTG?tag=stickexplains-20"
+  },
+  {
+   "id": "zerowater-10-cup-ready-pour-zp-010",
+   "cat": "climate",
+   "name": "ZeroWater 10-Cup Ready-Pour 5-Stage Water Filter Pitcher, ZP-010",
+   "solve": "Basic pitcher filters leave dissolved solids behind, so tap water still tastes flat or metallic.",
+   "why": "Five-stage ion-exchange filtration targets near-zero TDS and includes a TDS meter so you know exactly when to change the filter.",
+   "q": "ZeroWater 10 cup Ready-Pour pitcher ZP-010 TDS meter",
+   "img": "images/zerowater-10-cup-ready-pour-zp-010.svg",
+   "url": "https://www.amazon.com/dp/B0073PZ6O0?tag=stickexplains-20"
   }
  ]
 }

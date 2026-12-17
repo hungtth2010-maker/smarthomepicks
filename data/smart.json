@@ -569,6 +569,46 @@
    "q": "Eve Motion Matter sensor 3 pack",
    "img": "images/eve-motion-matter-3pack.svg",
    "url": "https://www.amazon.com/dp/B0BZT5W3V5?tag=stickexplains-20"
+  },
+  {
+   "id": "sonoff-zigbee-3-usb-dongle-plus-e-zbdongle-e",
+   "cat": "smart",
+   "name": "SONOFF Zigbee 3.0 USB Dongle Plus-E, ZBDongle-E, 1 Pack",
+   "solve": "Brand-by-brand Zigbee hubs clutter the network and lock devices into separate apps.",
+   "why": "One EFR32MG21 USB coordinator runs multi-brand Zigbee devices locally in Home Assistant, Zigbee2MQTT or openHAB.",
+   "q": "SONOFF Zigbee 3.0 USB Dongle Plus-E ZBDongle-E 1 pack",
+   "img": "images/sonoff-zigbee-3-usb-dongle-plus-e-zbdongle-e.svg",
+   "url": "https://www.amazon.com/dp/B0B6P22YJC?tag=stickexplains-20"
+  },
+  {
+   "id": "switchbot-presence-sensor-w1101500",
+   "cat": "smart",
+   "name": "SwitchBot Presence Sensor, mmWave + PIR + Light, W1101500",
+   "solve": "PIR-only sensors turn bathroom and office lights off while you are still in the room.",
+   "why": "Battery mmWave radar with PIR and a light sensor detects stationary occupants for up to 2 years on two AAA batteries.",
+   "q": "SwitchBot Presence Sensor mmWave W1101500 Bluetooth",
+   "img": "images/switchbot-presence-sensor-w1101500.svg",
+   "url": "https://www.amazon.com/dp/B0FSRJT4KW?tag=stickexplains-20"
+  },
+  {
+   "id": "aqara-smart-hub-m100-hm-g02e",
+   "cat": "smart",
+   "name": "Aqara Smart Hub M100, Matter Hub and Thread Border Router, HM-G02E",
+   "solve": "Aqara Zigbee and Thread devices need a bridge before they can join Apple Home, Alexa or Google Home.",
+   "why": "This USB-A stick acts as a Matter bridge/controller and Thread border router with Wi-Fi 6 for local automations.",
+   "q": "Aqara Smart Hub M100 HM-G02E Matter Thread border router",
+   "img": "images/aqara-smart-hub-m100-hm-g02e.svg",
+   "url": "https://www.amazon.com/dp/B0DWK8318H?tag=stickexplains-20"
+  },
+  {
+   "id": "zooz-zen76-800lr-on-off-switch-white",
+   "cat": "smart",
+   "name": "Zooz ZEN76 800LR Z-Wave Long Range S2 On/Off Switch, White",
+   "solve": "Most smart switches cannot handle 3-way and 4-way circuits without special add-on switches.",
+   "why": "It wires directly with existing regular switches in multi-way setups and adds 800-series Z-Wave Long Range and scene control.",
+   "q": "Zooz ZEN76 800LR Z-Wave on off switch white",
+   "img": "images/zooz-zen76-800lr-on-off-switch-white.svg",
+   "url": "https://www.amazon.com/dp/B09VCPYSKH?tag=stickexplains-20"
   }
  ]
 }

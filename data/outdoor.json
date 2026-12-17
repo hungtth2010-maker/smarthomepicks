@@ -289,6 +289,66 @@
    "q": "Gorilla Carts GOR4PS poly garden dump cart black",
    "img": "images/gorilla-carts-gor4ps-dump-cart-black.svg",
    "url": "https://www.amazon.com/dp/B01BECQAWO?tag=stickexplains-20"
+  },
+  {
+   "id": "sun-joe-spx3000-pressure-washer",
+   "cat": "outdoor",
+   "name": "Sun Joe SPX3000 Electric Pressure Washer",
+   "solve": "Driveways, siding and decks accumulate grime that a garden hose cannot shift.",
+   "why": "A wheeled electric pressure washer with dual detergent tanks and 5 quick-connect nozzles cleans patios, cars and siding without gas or pull-starts.",
+   "q": "Sun Joe SPX3000 electric pressure washer",
+   "img": "images/sun-joe-spx3000-pressure-washer.svg",
+   "url": "https://www.amazon.com/dp/B00CPGMUXW?tag=stickexplains-20"
+  },
+  {
+   "id": "giraffe-tools-retractable-hose-reel-130ft-dark-grey",
+   "cat": "outdoor",
+   "name": "Giraffe Tools Retractable Garden Hose Reel, 1/2 Inch x 130 ft, Dark Grey, Wall Mounted",
+   "solve": "A loose garden hose tangles, kinks and sprawls across the yard and walkway.",
+   "why": "The wall-mounted reel auto-rewinds 130 ft of hose with a slow, controlled return and locks at any length for watering.",
+   "q": "Giraffe Tools retractable garden hose reel 130 ft wall mount dark grey",
+   "img": "images/giraffe-tools-retractable-hose-reel-130ft-dark-grey.svg",
+   "url": "https://www.amazon.com/dp/B081W9LGL2?tag=stickexplains-20"
+  },
+  {
+   "id": "ego-lb6504-650cfm-blower-kit",
+   "cat": "outdoor",
+   "name": "EGO POWER+ 650 CFM Cordless Leaf Blower Kit with 56V 5.0Ah Battery and Charger (LB6504)",
+   "solve": "Gas blowers are loud, smelly and high-maintenance, while weak cordless blowers cannot move wet leaves.",
+   "why": "650 CFM of cordless power with a 5.0Ah 56V battery clears driveways and lawns quietly, and the battery fits the whole EGO platform.",
+   "q": "EGO POWER+ 650 CFM leaf blower LB6504 5.0Ah battery charger kit",
+   "img": "images/ego-lb6504-650cfm-blower-kit.svg",
+   "url": "https://www.amazon.com/dp/B087RRLLQ3?tag=stickexplains-20"
+  },
+  {
+   "id": "fiskars-x27-splitting-axe-36in",
+   "cat": "outdoor",
+   "name": "Fiskars X27 Super Splitting Axe, 36 Inch (378841-1002)",
+   "solve": "Splitting firewood with a short, dull axe is slow, tiring and hard on your back.",
+   "why": "The 36-inch X27's balance, low-friction blade and FiberComp handle split logs with less effort and fewer stuck swings.",
+   "q": "Fiskars X27 super splitting axe 36 inch 378841-1002",
+   "img": "images/fiskars-x27-splitting-axe-36in.svg",
+   "url": "https://www.amazon.com/dp/B004M3BAQE?tag=stickexplains-20"
+  },
+  {
+   "id": "renogy-100w-monocrystalline-panel-rng-100d-ss",
+   "cat": "outdoor",
+   "name": "Renogy 100W 12V Monocrystalline Solar Panel (RNG-100D-SS)",
+   "solve": "Off-grid sheds, RVs and backup batteries need a reliable way to recharge without a generator.",
+   "why": "A rigid 100W monocrystalline panel with bypass diodes and MC4 connectors keeps 12V battery systems topped up in sun or partial shade.",
+   "q": "Renogy 100W 12V monocrystalline solar panel RNG-100D-SS",
+   "img": "images/renogy-100w-monocrystalline-panel-rng-100d-ss.svg",
+   "url": "https://www.amazon.com/dp/B07GF5JY35?tag=stickexplains-20"
+  },
+  {
+   "id": "ego-st1502sa-15in-string-trimmer-kit",
+   "cat": "outdoor",
+   "name": "EGO POWER+ 15\" String Trimmer with Rapid Reload, Split Shaft, Includes 56V 2.5Ah Battery and Charger (ST1502SA)",
+   "solve": "Gas trimmers are noisy and finicky, and reloading trimmer line is a fiddly chore.",
+   "why": "Rapid Reload line winding, a split shaft for storage and a 2.5Ah 56V battery make edging and trimming quiet and simple.",
+   "q": "EGO POWER+ 15 inch string trimmer ST1502SA 2.5Ah battery charger",
+   "img": "images/ego-st1502sa-15in-string-trimmer-kit.svg",
+   "url": "https://www.amazon.com/dp/B07RHVS77W?tag=stickexplains-20"
   }
  ]
 }

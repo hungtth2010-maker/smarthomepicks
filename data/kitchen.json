@@ -529,6 +529,56 @@
    "q": "All-Clad D3 stainless fry pan 10 inch",
    "img": "images/all-clad-d3-fry-pan-10in.svg",
    "url": "https://www.amazon.com/dp/B004T6PRWM?tag=stickexplains-20"
+  },
+  {
+   "id": "vitamix-5200-64oz-white",
+   "cat": "kitchen",
+   "name": "Vitamix 5200 Professional-Grade Blender, 64 oz, White",
+   "solve": "Weak blenders stall on frozen fruit, nuts and fibrous greens, leaving gritty smoothies and soups.",
+   "why": "Its 2 HP motor and 64 oz container pulverize tough ingredients and can heat soups by friction, with a self-cleaning cycle.",
+   "q": "Vitamix 5200 blender 64 oz white professional grade",
+   "img": "images/vitamix-5200-64oz-white.svg",
+   "url": "https://www.amazon.com/dp/B004F9L4EI?tag=stickexplains-20"
+  },
+  {
+   "id": "philips-3200-lattego-ep3241-54-black",
+   "cat": "kitchen",
+   "name": "Philips 3200 Series Fully Automatic Espresso Machine with LatteGo, Black (EP3241/54)",
+   "solve": "Cafe lattes cost several dollars a day, and manual espresso machines demand grinding, tamping and cleanup.",
+   "why": "One-touch espresso, cappuccino and latte with the easy-clean LatteGo milk system and built-in grinder brings the cafe home.",
+   "q": "Philips 3200 LatteGo EP3241/54 black espresso machine",
+   "img": "images/philips-3200-lattego-ep3241-54-black.svg",
+   "url": "https://www.amazon.com/dp/B07VFY4MXM?tag=stickexplains-20"
+  },
+  {
+   "id": "kitchenaid-khm512-velvet-blue",
+   "cat": "kitchen",
+   "name": "KitchenAid 5-Speed Ultra Power Hand Mixer, Velvet Blue (KHM512VB)",
+   "solve": "Whisking batters and whipping cream by hand is slow, and a stand mixer is bulky for small jobs.",
+   "why": "Five speeds and stainless beaters handle cookie dough to whipped cream, then store compactly in a drawer.",
+   "q": "KitchenAid KHM512VB velvet blue 5 speed hand mixer",
+   "img": "images/kitchenaid-khm512-velvet-blue.svg",
+   "url": "https://www.amazon.com/dp/B0CFYVZJBP?tag=stickexplains-20"
+  },
+  {
+   "id": "cosori-turboblaze-6qt-dark-gray-caf-dc601-kus",
+   "cat": "kitchen",
+   "name": "COSORI TurboBlaze 9-in-1 Air Fryer, 6 Qt, Dark Gray (CAF-DC601-KUS)",
+   "solve": "Oven-roasting weeknight meals heats the kitchen and takes too long for crispy results.",
+   "why": "A fast DC-motor fan air-fries, roasts and bakes family-size 6 qt batches with up to 95% less oil and quiet operation.",
+   "q": "COSORI TurboBlaze air fryer 6 quart dark gray CAF-DC601-KUS",
+   "img": "images/cosori-turboblaze-6qt-dark-gray-caf-dc601-kus.svg",
+   "url": "https://www.amazon.com/dp/B0C33CHG99?tag=stickexplains-20"
+  },
+  {
+   "id": "crock-pot-7qt-manual-scv700-s-br",
+   "cat": "kitchen",
+   "name": "Crock-Pot 7-Quart Oval Manual Slow Cooker, Stainless Steel (SCV700-S-BR)",
+   "solve": "Busy days leave no time to cook dinner, and takeout for a family adds up fast.",
+   "why": "Its 7-quart oval stoneware fits a whole chicken or roast and cooks unattended on Low, High or Warm for set-and-forget meals.",
+   "q": "Crock-Pot 7 quart oval manual slow cooker stainless SCV700-S-BR",
+   "img": "images/crock-pot-7qt-manual-scv700-s-br.svg",
+   "url": "https://www.amazon.com/dp/B003OAJGJO?tag=stickexplains-20"
   }
  ]
 }

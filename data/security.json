@@ -659,6 +659,46 @@
    "q": "Blink Mini Pan-Tilt 2K+ white 1 camera newest model",
    "img": "images/blink-mini-pan-tilt-2k-plus-white.svg",
    "url": "https://www.amazon.com/dp/B0GZLXWN8X?tag=stickexplains-20"
+  },
+  {
+   "id": "tp-link-tapo-c500-outdoor-pan-tilt",
+   "cat": "security",
+   "name": "TP-Link Tapo C500 Outdoor Pan/Tilt Wi-Fi Camera",
+   "solve": "A fixed outdoor camera cannot follow someone moving across the driveway or yard.",
+   "why": "360-degree pan, 130-degree tilt, person detection with motion tracking and IP65 weatherproofing cover the whole area from one mount.",
+   "q": "TP-Link Tapo C500 outdoor pan tilt Wi-Fi camera",
+   "img": "images/tp-link-tapo-c500-outdoor-pan-tilt.svg",
+   "url": "https://www.amazon.com/dp/B0BW2CYQZJ?tag=stickexplains-20"
+  },
+  {
+   "id": "wyze-cam-floodlight-v2-white",
+   "cat": "security",
+   "name": "Wyze Cam Floodlight v2, White, WYZECFL2",
+   "solve": "Dark driveways and side yards hide visitors and intruders from ordinary porch cameras.",
+   "why": "A 2K camera with 2800-lumen dimmable floodlights, 160-degree view and local microSD recording lights and records the whole area.",
+   "q": "Wyze Cam Floodlight v2 white WYZECFL2",
+   "img": "images/wyze-cam-floodlight-v2-white.svg",
+   "url": "https://www.amazon.com/dp/B0C9VYBBST?tag=stickexplains-20"
+  },
+  {
+   "id": "level-bolt-matter-deadbolt-a3",
+   "cat": "security",
+   "name": "Level Bolt Smart Deadbolt, Matter-over-Thread, Model A3, Satin Nickel",
+   "solve": "Most smart locks replace your door hardware with a bulky keypad that clashes with the home's look.",
+   "why": "It hides inside your existing deadbolt, keeping your keys and exterior look while adding Matter-over-Thread app and voice control.",
+   "q": "Level Bolt Matter smart deadbolt A3 satin nickel",
+   "img": "images/level-bolt-matter-deadbolt-a3.svg",
+   "url": "https://www.amazon.com/dp/B0F8RC3YRF?tag=stickexplains-20"
+  },
+  {
+   "id": "eufy-solocam-e30-t8171",
+   "cat": "security",
+   "name": "eufy Security SoloCam E30, T8171, Single Camera",
+   "solve": "Outdoor spots without an outlet usually mean constant battery swaps or no camera at all.",
+   "why": "A removable solar panel keeps the 2K, 360-degree pan camera charged while local microSD recording avoids monthly fees.",
+   "q": "eufy SoloCam E30 T8171 solar outdoor camera single",
+   "img": "images/eufy-solocam-e30-t8171.svg",
+   "url": "https://www.amazon.com/dp/B0DK4MQBGL?tag=stickexplains-20"
   }
  ]
 }

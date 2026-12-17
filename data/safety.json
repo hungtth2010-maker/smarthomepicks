@@ -229,6 +229,56 @@
    "q": "Door Armor MAX 5 piece door reinforcement kit aged bronze",
    "img": "images/door-armor-max-5piece-aged-bronze.svg",
    "url": "https://www.amazon.com/dp/B00E9ZGWH2?tag=stickexplains-20"
+  },
+  {
+   "id": "ge-4in1-power-failure-night-light-29679",
+   "cat": "safety",
+   "name": "GE 4-in-1 LED Power Failure Night Light, White, 1-Pack (29679)",
+   "solve": "When power fails at night, hallways and stairs go pitch black before anyone can find a flashlight.",
+   "why": "It works as a dusk-to-dawn night light, switches on automatically in an outage, and lifts off the outlet as a portable flashlight.",
+   "q": "ge 4 in 1 power failure night light 29679",
+   "img": "images/ge-4in1-power-failure-night-light-29679.svg",
+   "url": "https://www.amazon.com/dp/B07C31FWMC?tag=stickexplains-20"
+  },
+  {
+   "id": "first-alert-radon-test-kit-rd1",
+   "cat": "safety",
+   "name": "First Alert Radon Gas Test Kit (RD1)",
+   "solve": "Radon is an invisible, odorless gas that can accumulate in basements with no warning signs at all.",
+   "why": "This EPA-listed charcoal kit samples the lowest level for 2 to 4 days, then a lab emails results so you know if mitigation is needed.",
+   "q": "first alert radon gas test kit rd1",
+   "img": "images/first-alert-radon-test-kit-rd1.svg",
+   "url": "https://www.amazon.com/dp/B00002N83E?tag=stickexplains-20"
+  },
+  {
+   "id": "anker-bolder-lc90-flashlight",
+   "cat": "safety",
+   "name": "Anker Bolder LC90 Rechargeable LED Flashlight, 900 Lumens, Zoomable",
+   "solve": "Weak drawer flashlights with dead disposable batteries are useless during a blackout or roadside emergency.",
+   "why": "Its rechargeable 900-lumen beam zooms from flood to spotlight with five modes including strobe and SOS.",
+   "q": "anker bolder lc90 rechargeable flashlight 900 lumens",
+   "img": "images/anker-bolder-lc90-flashlight.svg",
+   "url": "https://www.amazon.com/dp/B01KH2JP5G?tag=stickexplains-20"
+  },
+  {
+   "id": "hangman-anti-tip-kit-tk400-3pack",
+   "cat": "safety",
+   "name": "Hangman Anti-Tip Kit Steel Furniture Anchor, 3-Pack (TK-400-3)",
+   "solve": "Tall dressers and bookcases can tip forward onto children who climb or pull on drawers.",
+   "why": "Aircraft-grade steel cables screw into a wall stud and the furniture frame, anchoring each piece far more strongly than plastic straps.",
+   "q": "hangman anti-tip kit steel tk-400",
+   "img": "images/hangman-anti-tip-kit-tk400-3pack.svg",
+   "url": "https://www.amazon.com/dp/B01FSZLPG4?tag=stickexplains-20"
+  },
+  {
+   "id": "first-aid-only-298piece-fao442",
+   "cat": "safety",
+   "name": "First Aid Only 298-Piece All-Purpose First Aid Kit (FAO-442)",
+   "solve": "Minor cuts, burns and sprains at home turn into a scramble when bandages and antiseptic are scattered or missing.",
+   "why": "A soft zippered case with clear pockets keeps bandages, gauze, ointments, a cold pack and pain relief organized in one grabbable kit.",
+   "q": "first aid only 298 piece all purpose kit fao-442",
+   "img": "images/first-aid-only-298piece-fao442.svg",
+   "url": "https://www.amazon.com/dp/B000069EYA?tag=stickexplains-20"
   }
  ]
 }

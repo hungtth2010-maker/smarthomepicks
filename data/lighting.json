@@ -479,6 +479,56 @@
    "q": "Govee smart light bulbs H6008 A19 800 lumens 4 pack",
    "img": "images/govee-smart-bulbs-h6008-4pack.svg",
    "url": "https://www.amazon.com/dp/B09B7NQT2K?tag=stickexplains-20"
+  },
+  {
+   "id": "philips-hue-play-gradient-65-560417",
+   "cat": "lighting",
+   "name": "Philips Hue Play Gradient Smart TV Light Strip, 65-inch (560417)",
+   "solve": "Watching TV in a dark room strains eyes and the picture feels flat against a bare wall.",
+   "why": "It projects multiple colors matching the screen edges onto the wall for immersive bias lighting that eases eye strain.",
+   "q": "Philips Hue Play Gradient lightstrip 65 inch 560417",
+   "img": "images/philips-hue-play-gradient-65-560417.svg",
+   "url": "https://www.amazon.com/dp/B08P2D215V?tag=stickexplains-20"
+  },
+  {
+   "id": "govee-floor-lamp-2-black-h607c",
+   "cat": "lighting",
+   "name": "Govee Floor Lamp 2 RGBIC Smart Floor Lamp, Black (H607C)",
+   "solve": "A corner with no ceiling light stays dim, and a basic lamp cannot change mood for movies or reading.",
+   "why": "Its RGBIC corner design paints walls with segmented colors or warm white light, with Matter, app and voice control.",
+   "q": "Govee Floor Lamp 2 H607C black RGBIC",
+   "img": "images/govee-floor-lamp-2-black-h607c.svg",
+   "url": "https://www.amazon.com/dp/B0CTH2QF23?tag=stickexplains-20"
+  },
+  {
+   "id": "govee-outdoor-wall-light-2pack-h7075",
+   "cat": "lighting",
+   "name": "Govee Smart Outdoor Wall Light RGBIC 1500LM, 2-Pack (H7075)",
+   "solve": "Dumb porch sconces cannot be scheduled, dimmed or matched to holidays and evening gatherings.",
+   "why": "Two hardwired IP65 sconces give 1,500 lumens of tunable white plus RGBIC scenes, with Matter, app and voice control.",
+   "q": "Govee outdoor wall light H7075 2 pack RGBIC 1500LM",
+   "img": "images/govee-outdoor-wall-light-2pack-h7075.svg",
+   "url": "https://www.amazon.com/dp/B0CV3NW398?tag=stickexplains-20"
+  },
+  {
+   "id": "nanoleaf-4d-v2-65in",
+   "cat": "lighting",
+   "name": "Nanoleaf 4D V2 Screen Mirror + Lightstrip Kit, TVs up to 65-inch",
+   "solve": "A TV picture stops at the bezel, leaving the wall behind it dark and the viewing experience flat.",
+   "why": "A camera mirrors on-screen colors onto a zigzag gradient lightstrip in real time, extending movies and games into the room.",
+   "q": "Nanoleaf 4D V2 screen mirror lightstrip kit 65 inch TV",
+   "img": "images/nanoleaf-4d-v2-65in.svg",
+   "url": "https://www.amazon.com/dp/B0FQQZK9M5?tag=stickexplains-20"
+  },
+  {
+   "id": "aqara-led-bulb-t2-e26-rgb-cct",
+   "cat": "lighting",
+   "name": "Aqara LED Bulb T2 E26 RGB CCT Smart Bulb, 1-Pack",
+   "solve": "Wi-Fi smart bulbs drop off crowded networks and cannot join a Matter or Zigbee smart-home setup.",
+   "why": "Dual Thread/Zigbee connectivity, 1,100 lumens and 2000-9000K tunable white plus 16 million colors fit Apple Home, Alexa and Google via Matter.",
+   "q": "Aqara LED Bulb T2 E26 RGB CCT Thread Zigbee",
+   "img": "images/aqara-led-bulb-t2-e26-rgb-cct.svg",
+   "url": "https://www.amazon.com/dp/B0DN63SFWL?tag=stickexplains-20"
   }
  ]
 }

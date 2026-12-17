@@ -429,6 +429,56 @@
    "q": "Holikme 6 pack drill brush attachment set yellow",
    "img": "images/holikme-drill-brush-6pack-yellow.svg",
    "url": "https://www.amazon.com/dp/B07G7XG6BV?tag=stickexplains-20"
+  },
+  {
+   "id": "eufy-x10-pro-omni-black-t2351",
+   "cat": "cleaning",
+   "name": "eufy X10 Pro Omni Robot Vacuum and Mop, Black (T2351)",
+   "solve": "Pet hair and tracked-in dirt build up daily on carpets and hard floors between manual vacuuming sessions.",
+   "why": "8,000 Pa suction, AI obstacle avoidance and an all-in-one station that empties, washes and dries the mops keep floors clean hands-free.",
+   "q": "eufy X10 Pro Omni robot vacuum mop black T2351",
+   "img": "images/eufy-x10-pro-omni-black-t2351.svg",
+   "url": "https://www.amazon.com/dp/B0CPFBBHP4?tag=stickexplains-20"
+  },
+  {
+   "id": "roborock-qrevo-s-pro-black",
+   "cat": "cleaning",
+   "name": "Roborock Qrevo S Pro Robot Vacuum and Mop, Black",
+   "solve": "Daily vacuuming plus mopping, emptying dustbins and washing mop pads eats up time every week.",
+   "why": "18,500 Pa suction with a multifunctional dock that hot-washes and warm-air-dries mops and self-empties makes floor care nearly hands-free.",
+   "q": "Roborock Qrevo S Pro robot vacuum mop black",
+   "img": "images/roborock-qrevo-s-pro-black.svg",
+   "url": "https://www.amazon.com/dp/B0GGRSMXKN?tag=stickexplains-20"
+  },
+  {
+   "id": "bissell-spotclean-proheat-2694-blue",
+   "cat": "cleaning",
+   "name": "BISSELL SpotClean ProHeat Portable Spot and Stain Carpet Cleaner, Blue (2694)",
+   "solve": "Spilled drinks and pet accidents leave stains on carpet and upholstery that a full-size cleaner is overkill for.",
+   "why": "Its portable heated spray-and-suction design lifts spots and stains from carpets, stairs and car interiors on the spot.",
+   "q": "BISSELL SpotClean ProHeat 2694 blue portable carpet cleaner",
+   "img": "images/bissell-spotclean-proheat-2694-blue.svg",
+   "url": "https://www.amazon.com/dp/B07Q2MKX5C?tag=stickexplains-20"
+  },
+  {
+   "id": "dyson-gen5detect-purple-447930-01",
+   "cat": "cleaning",
+   "name": "Dyson Gen5detect Cordless Vacuum, Purple/Purple (447930-01)",
+   "solve": "Fine dust and pet hair hide in carpets and hard floors where you cannot see whether cleaning actually worked.",
+   "why": "A laser reveals microscopic dust while piezo particle counting proves the clean, with HEPA filtration and up to 70 minutes of runtime.",
+   "q": "Dyson Gen5detect cordless vacuum purple 447930-01",
+   "img": "images/dyson-gen5detect-purple-447930-01.svg",
+   "url": "https://www.amazon.com/dp/B0C2JD5H7D?tag=stickexplains-20"
+  },
+  {
+   "id": "hoover-onepwr-blade-max-pet-bh53354v",
+   "cat": "cleaning",
+   "name": "Hoover ONEPWR Blade MAX Pet Cordless Stick Vacuum, Purple (BH53354V)",
+   "solve": "Pet hair on floors and furniture needs frequent quick cleanups that a corded upright makes a chore.",
+   "why": "A lightweight cordless stick with a motorized pet tool and removable ONEPWR battery handles hair on floors, stairs and upholstery.",
+   "q": "Hoover ONEPWR Blade MAX Pet BH53354V purple cordless vacuum",
+   "img": "images/hoover-onepwr-blade-max-pet-bh53354v.svg",
+   "url": "https://www.amazon.com/dp/B08S5HKJ6D?tag=stickexplains-20"
   }
  ]
 }

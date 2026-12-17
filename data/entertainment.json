@@ -339,6 +339,46 @@
    "q": "Mounting Dream MD2380 full motion TV wall mount",
    "img": "images/mounting-dream-md2380-tv-wall-mount.svg",
    "url": "https://www.amazon.com/dp/B00SFSU53G?tag=stickexplains-20"
+  },
+  {
+   "id": "sony-ht-s400-soundbar-wireless-subwoofer",
+   "cat": "entertainment",
+   "name": "Sony HT-S400 2.1ch Soundbar with Wireless Subwoofer, Black",
+   "solve": "Thin TV speakers make dialogue muddy and movie bass nonexistent.",
+   "why": "A 2.1-channel soundbar with wireless subwoofer, HDMI ARC and Bluetooth adds clear voices and real low end with one cable.",
+   "q": "Sony HT-S400 2.1ch soundbar wireless subwoofer black",
+   "img": "images/sony-ht-s400-soundbar-wireless-subwoofer.svg",
+   "url": "https://www.amazon.com/dp/B09SQWQ4TC?tag=stickexplains-20"
+  },
+  {
+   "id": "klipsch-the-fives-matte-black-1068024",
+   "cat": "entertainment",
+   "name": "Klipsch The Fives Powered Bookshelf Speakers, Matte Black (1068024)",
+   "solve": "Great speakers usually mean a separate amplifier, receiver and a tangle of cables.",
+   "why": "Powered bookshelf speakers with HDMI-ARC, Bluetooth, phono, optical and USB inputs handle TV, vinyl and streaming from one pair.",
+   "q": "Klipsch The Fives powered bookshelf speakers matte black 1068024",
+   "img": "images/klipsch-the-fives-matte-black-1068024.svg",
+   "url": "https://www.amazon.com/dp/B08KYPGC1D?tag=stickexplains-20"
+  },
+  {
+   "id": "elgato-stream-deck-mk2-black-10gba9901",
+   "cat": "entertainment",
+   "name": "Elgato Stream Deck MK.2 Studio Controller, 15 Macro Keys, Black (10GBA9901)",
+   "solve": "Streamers and creators juggle scenes, mutes and apps with keyboard shortcuts mid-broadcast.",
+   "why": "15 customizable LCD keys trigger scenes, media, lights and macros with one tap, with a detachable stand and USB-C.",
+   "q": "Elgato Stream Deck MK.2 15 keys black 10GBA9901",
+   "img": "images/elgato-stream-deck-mk2-black-10gba9901.svg",
+   "url": "https://www.amazon.com/dp/B09738CV2G?tag=stickexplains-20"
+  },
+  {
+   "id": "wiim-amp-space-gray-amp001",
+   "cat": "entertainment",
+   "name": "WiiM Amp Multiroom Streaming Amplifier, Space Gray (AMP001)",
+   "solve": "Passive speakers need an amplifier, a streamer and TV hookup, usually three separate boxes.",
+   "why": "One compact amp streams AirPlay 2, Chromecast and Spotify Connect, takes HDMI ARC from the TV, and drives passive speakers at 60W per channel.",
+   "q": "WiiM Amp streaming amplifier space gray AMP001",
+   "img": "images/wiim-amp-space-gray-amp001.svg",
+   "url": "https://www.amazon.com/dp/B0CGCLXH4H?tag=stickexplains-20"
   }
  ]
 }

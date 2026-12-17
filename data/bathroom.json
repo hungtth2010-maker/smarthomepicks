@@ -249,6 +249,56 @@
    "q": "Sorbus acrylic makeup organizer 6 drawer clear",
    "img": "images/sorbus-makeup-organizer-6drawer-clear.svg",
    "url": "https://www.amazon.com/dp/B01BLGPSNK?tag=stickexplains-20"
+  },
+  {
+   "id": "brondell-swash-1400-elongated-white-s1400-ew",
+   "cat": "bathroom",
+   "name": "Brondell Swash 1400 Luxury Bidet Toilet Seat, Elongated, White (S1400-EW)",
+   "solve": "Toilet paper alone leaves you less clean and irritates sensitive skin.",
+   "why": "Warm-water wash with adjustable temperature, pressure and nozzle position, plus a heated seat and warm-air dryer, upgrades any elongated toilet.",
+   "q": "Brondell Swash 1400 bidet seat elongated white S1400-EW",
+   "img": "images/brondell-swash-1400-elongated-white-s1400-ew.svg",
+   "url": "https://www.amazon.com/dp/B06Y32FG2N?tag=stickexplains-20"
+  },
+  {
+   "id": "oral-b-io5-limited-black-3-heads",
+   "cat": "bathroom",
+   "name": "Oral-B iO5 Limited Deep Clean & Whiten Electric Toothbrush, Black, 3 Brush Heads",
+   "solve": "Manual brushing misses plaque along the gumline and most people brush too hard.",
+   "why": "Magnetic iO drive, smart pressure sensor and 5 cleaning modes give a dentist-clean feel with gentler gum protection.",
+   "q": "Oral-B iO5 Limited electric toothbrush black 3 brush heads",
+   "img": "images/oral-b-io5-limited-black-3-heads.svg",
+   "url": "https://www.amazon.com/dp/B0B5HVM6JX?tag=stickexplains-20"
+  },
+  {
+   "id": "oxo-compact-toilet-brush-white-1281600",
+   "cat": "bathroom",
+   "name": "OXO Good Grips Compact Toilet Brush & Canister, White (1281600)",
+   "solve": "A full-size toilet brush and open holder look cluttered and drip on the bathroom floor.",
+   "why": "The slim canister hides the brush, opens automatically when you lift it, and fits tight spaces beside the toilet.",
+   "q": "OXO Good Grips compact toilet brush canister white 1281600",
+   "img": "images/oxo-compact-toilet-brush-white-1281600.svg",
+   "url": "https://www.amazon.com/dp/B003M8GMRW?tag=stickexplains-20"
+  },
+  {
+   "id": "waterpik-cordless-advanced-2-wp-580-white",
+   "cat": "bathroom",
+   "name": "Waterpik Cordless Advanced 2.0 Water Flosser, White (WP-580 / WP-580CD)",
+   "solve": "String floss is awkward around braces, implants and tight contacts, so most people skip it.",
+   "why": "A cordless, waterproof water flosser with 3 pressure settings cleans between teeth in the shower or on the road.",
+   "q": "Waterpik Cordless Advanced 2.0 WP-580 white water flosser",
+   "img": "images/waterpik-cordless-advanced-2-wp-580-white.svg",
+   "url": "https://www.amazon.com/dp/B01GNVF8S8?tag=stickexplains-20"
+  },
+  {
+   "id": "fancii-vera-vanity-mirror-obsidian",
+   "cat": "bathroom",
+   "name": "Fancii Vera LED Lighted Vanity Makeup Mirror, Rechargeable, Obsidian/Black",
+   "solve": "Dim, uneven bathroom lighting makes makeup and grooming guesswork.",
+   "why": "A rechargeable LED vanity mirror with adjustable brightness and color temperature gives true-to-life light anywhere on the counter.",
+   "q": "Fancii Vera LED vanity mirror rechargeable obsidian black",
+   "img": "images/fancii-vera-vanity-mirror-obsidian.svg",
+   "url": "https://www.amazon.com/dp/B08FGMFHYZ?tag=stickexplains-20"
   }
  ]
 }
