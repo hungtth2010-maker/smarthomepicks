@@ -609,6 +609,46 @@
    "q": "Zooz ZEN76 800LR Z-Wave on off switch white",
    "img": "images/zooz-zen76-800lr-on-off-switch-white.svg",
    "url": "https://www.amazon.com/dp/B09VCPYSKH?tag=stickexplains-20"
+  },
+  {
+   "id": "flume-2-smart-home-water-monitor-f2000",
+   "cat": "smart",
+   "name": "Flume 2 Smart Home Water Monitor and Leak Detector, F2000, WiFi Whole-Home Meter Monitoring",
+   "solve": "A slow hidden leak can run for weeks before the water bill or damage reveals it, and cutting into the main line for a meter is invasive.",
+   "why": "It straps onto the existing water meter with no pipe cutting, tracks whole-home consumption and sends leak alerts to the app.",
+   "q": "Flume 2 smart home water monitor leak detector F2000",
+   "img": "images/flume-2-smart-home-water-monitor-f2000.svg",
+   "url": "https://www.amazon.com/dp/B08DX6MP8X?tag=stickexplains-20"
+  },
+  {
+   "id": "inovelli-red-series-2-1-switch-vzw31",
+   "cat": "smart",
+   "name": "Inovelli Red Series 2-1 Smart Switch, VZW31, Z-Wave 800, On/Off or Dimmer, 120V",
+   "solve": "Smart bulbs die when someone flips the wall switch, and most smart switches force a choice between dimmer and on/off models.",
+   "why": "One Z-Wave 800 Long Range switch configures as on/off or dimmer, handles up to 600W incandescent or 300W LED, and multi-tap presses trigger scenes.",
+   "q": "Inovelli Red Series 2-1 switch VZW31 Z-Wave 800",
+   "img": "images/inovelli-red-series-2-1-switch-vzw31.svg",
+   "url": "https://www.amazon.com/dp/B0C9W21K8D?tag=stickexplains-20"
+  },
+  {
+   "id": "eve-aqua-smart-water-controller-thread",
+   "cat": "smart",
+   "name": "Eve Aqua Smart Water Controller, Bluetooth/Thread, Apple Home and Siri, HomeKit, No Bridge Required",
+   "solve": "Forgetting the sprinkler wastes water and can flood beds, and manual hose timers cannot react to schedules or remote changes.",
+   "why": "It screws onto the faucet and runs up to seven watering periods a day from Apple Home or Siri over Thread, with a brass connector, magnetic valve and no bridge.",
+   "q": "Eve Aqua smart water controller Thread Apple Home",
+   "img": "images/eve-aqua-smart-water-controller-thread.svg",
+   "url": "https://www.amazon.com/dp/B0B781WWHG?tag=stickexplains-20"
+  },
+  {
+   "id": "flic-2-smart-button-starter-kit-hub-lr",
+   "cat": "smart",
+   "name": "Flic 2 Smart Button Starter Kit with Flic Hub LR, Alexa and Apple HomeKit Trigger Buttons",
+   "solve": "Reaching for a phone or shouting at a voice assistant is slow for the lights and scenes you use every day.",
+   "why": "Each stick-anywhere button fires three different actions (press, double-press, hold) through the Hub LR to Alexa, Apple HomeKit and other services.",
+   "q": "Flic 2 Smart Button starter kit Hub LR Alexa HomeKit",
+   "img": "images/flic-2-smart-button-starter-kit-hub-lr.svg",
+   "url": "https://www.amazon.com/dp/B0848KZX9M?tag=stickexplains-20"
   }
  ]
 }

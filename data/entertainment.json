@@ -379,6 +379,56 @@
    "q": "WiiM Amp streaming amplifier space gray AMP001",
    "img": "images/wiim-amp-space-gray-amp001.svg",
    "url": "https://www.amazon.com/dp/B0CGCLXH4H?tag=stickexplains-20"
+  },
+  {
+   "id": "bose-quietcomfort-ultra-2nd-gen-black",
+   "cat": "entertainment",
+   "name": "Bose QuietComfort Ultra Bluetooth Headphones (2nd Gen), Black (890101-0100)",
+   "solve": "Airplane, office, and household noise drown out music and calls, and earbuds get uncomfortable over long sessions. Over-ear noise cancelling headphones create quiet anywhere.",
+   "why": "These over-ear wireless headphones combine Bose noise cancelling with spatial audio and a built-in microphone for calls. Battery life is listed at up to 30 hours of playtime, up from the first generation.",
+   "q": "Bose QuietComfort Ultra headphones 2nd gen black Amazon ASIN",
+   "img": "images/bose-quietcomfort-ultra-2nd-gen-black.svg",
+   "url": "https://www.amazon.com/dp/B0FDKR293G?tag=stickexplains-20"
+  },
+  {
+   "id": "nintendo-switch-oled-white-joy-con",
+   "cat": "entertainment",
+   "name": "Nintendo Switch (OLED Model) with White Joy-Con",
+   "solve": "A TV-only console cannot travel, and a handheld-only device cannot host couch multiplayer. The Switch OLED plays on the TV, on a tabletop, or in hand with one system.",
+   "why": "It has a 7-inch OLED screen, 64 GB of internal storage, a wide adjustable stand, and enhanced audio in handheld and tabletop modes. The included dock adds a wired LAN port for stable TV-mode online play.",
+   "q": "Nintendo Switch OLED white Joy-Con Amazon ASIN",
+   "img": "images/nintendo-switch-oled-white-joy-con.svg",
+   "url": "https://www.amazon.com/dp/B098RKWHHZ?tag=stickexplains-20"
+  },
+  {
+   "id": "meta-quest-3-512gb",
+   "cat": "entertainment",
+   "name": "Meta Quest 3 512GB VR Headset (899-00585-01)",
+   "solve": "PC-tethered VR needs an expensive gaming computer and cables that limit movement. A standalone headset puts games, fitness, and mixed-reality apps in one wireless device.",
+   "why": "The 512GB model stores plenty of games locally and uses pancake lenses with 2064 x 2208 pixels per eye for a sharp 4K+ Infinite Display. A Snapdragon XR2 Gen 2 chip with 8GB RAM runs standalone VR and mixed reality without a PC.",
+   "q": "Meta Quest 3 512GB Amazon ASIN",
+   "img": "images/meta-quest-3-512gb.svg",
+   "url": "https://www.amazon.com/dp/B0CD1JTBSC?tag=stickexplains-20"
+  },
+  {
+   "id": "edifier-r1280dbs-black",
+   "cat": "entertainment",
+   "name": "Edifier R1280DBs Active Bluetooth Bookshelf Speakers, Black (R1280DBS)",
+   "solve": "TV and laptop speakers sound thin, and passive speakers need a separate amplifier and wiring. Powered bookshelf speakers with Bluetooth and optical input upgrade a desk or TV in minutes.",
+   "why": "These active 2.0 speakers deliver 42W RMS with Bluetooth streaming and an optical input for TVs. A subwoofer line-out lets you add bass later without replacing the speakers.",
+   "q": "Edifier R1280DBs black bookshelf speakers Amazon ASIN",
+   "img": "images/edifier-r1280dbs-black.svg",
+   "url": "https://www.amazon.com/dp/B08869TSQ4?tag=stickexplains-20"
+  },
+  {
+   "id": "logitech-blue-yeti-blackout",
+   "cat": "entertainment",
+   "name": "Logitech Creators Blue Yeti USB Microphone, Blackout (988-000100)",
+   "solve": "Laptop microphones make calls, streams, and recordings sound distant and echoey. A USB condenser mic with selectable pickup patterns improves voice clarity with no audio interface.",
+   "why": "It is a plug-and-play USB condenser microphone for PC and Mac with four pickup patterns: cardioid, omnidirectional, bidirectional, and stereo. That flexibility covers solo streaming, interviews, and group calls from one desk mic.",
+   "q": "Blue Yeti USB microphone blackout Amazon ASIN",
+   "img": "images/logitech-blue-yeti-blackout.svg",
+   "url": "https://www.amazon.com/dp/B00N1YPXW2?tag=stickexplains-20"
   }
  ]
 }

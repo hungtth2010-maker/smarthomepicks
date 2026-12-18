@@ -619,6 +619,56 @@
    "q": "ZeroWater 10 cup Ready-Pour pitcher ZP-010 TDS meter",
    "img": "images/zerowater-10-cup-ready-pour-zp-010.svg",
    "url": "https://www.amazon.com/dp/B0073PZ6O0?tag=stickexplains-20"
+  },
+  {
+   "id": "germguardian-ac4825e-hepa-air-purifier-gray",
+   "cat": "climate",
+   "name": "GermGuardian HEPA Air Purifier with UV-C Light, 22-Inch Tower, Gray (AC4825E)",
+   "solve": "Helps reduce airborne dust, pollen, pet dander and other particles in a bedroom or living room without smart-home setup. Its tower format suits a corner where a larger box purifier would be awkward.",
+   "why": "Listing states true HEPA filtration capturing 99.97% of particles, UV-C light, three speeds, and air circulation 4.8 times per hour in rooms around 153 sq ft. It is a simple manual-control alternative to the existing smart purifiers.",
+   "q": "GermGuardian AC4825E HEPA air purifier gray",
+   "img": "images/germguardian-ac4825e-hepa-air-purifier-gray.svg",
+   "url": "https://www.amazon.com/dp/B004VGIGVY?tag=stickexplains-20"
+  },
+  {
+   "id": "delonghi-dragon-digital-oil-radiator-trd40615e-white",
+   "cat": "climate",
+   "name": "De'Longhi Dragon Digital Oil-Filled Radiator Heater 1500W, White (TRD40615E)",
+   "solve": "Provides steady, fanless supplemental heat for a bedroom or home office without blowing dust around. The digital timer lets the room be pre-warmed on a schedule.",
+   "why": "Sources state 1500W maximum output, digital LED controls, ECO function, 24-hour programmable timer, child lock, thermal cut-off and a permanently sealed oil reservoir. Its fanless radiant design is distinct from existing DREO fan/wall heaters.",
+   "q": "DeLonghi TRD40615E Dragon digital oil filled radiator heater white",
+   "img": "images/delonghi-dragon-digital-oil-radiator-trd40615e-white.svg",
+   "url": "https://www.amazon.com/dp/B00G96S4Y8?tag=stickexplains-20"
+  },
+  {
+   "id": "eva-dry-e500-renewable-mini-dehumidifier",
+   "cat": "climate",
+   "name": "Eva-Dry E-500 Renewable Wireless Mini Dehumidifier, Single Unit (E500)",
+   "solve": "Controls musty moisture inside closets, safes, cabinets, boats and RV storage where running a cord or emptying a tank is impractical. The indicator shows when it needs renewal.",
+   "why": "It uses renewable silica gel with no batteries or cord during use, is rated for enclosed spaces up to 500 cubic feet, and absorbs about 6-8 oz of moisture before renewal. That passive format complements existing powered Midea/GE dehumidifiers rather than duplicating them.",
+   "q": "Eva-Dry E-500 renewable wireless mini dehumidifier single",
+   "img": "images/eva-dry-e500-renewable-mini-dehumidifier.svg",
+   "url": "https://www.amazon.com/dp/B00BD0FN8A?tag=stickexplains-20"
+  },
+  {
+   "id": "temppro-tp50-digital-hygrometer-white",
+   "cat": "climate",
+   "name": "TempPro TP50 Digital Hygrometer Indoor Thermometer, White, 1-Pack (Previously ThermoPro)",
+   "solve": "Shows whether a bedroom, nursery, basement or plant area is too dry or too damp before adjusting a humidifier or dehumidifier. High/low records reveal overnight swings a single glance would miss.",
+   "why": "Maker specs state 10-99% RH range, ±2-3% RH accuracy, 10-second refresh, Dry/Comfort/Wet indicator, high/low records, stand/magnetic/hanging placement and one included AAA battery. It is a display-only meter, distinct from the existing GoveeLife H5075 Bluetooth hygrometer.",
+   "q": "TempPro TP50 digital hygrometer indoor thermometer white",
+   "img": "images/temppro-tp50-digital-hygrometer-white.svg",
+   "url": "https://www.amazon.com/dp/B01H1R0K68?tag=stickexplains-20"
+  },
+  {
+   "id": "sensorpush-ht1-temperature-humidity-sensor",
+   "cat": "climate",
+   "name": "SensorPush HT1 Smart Temperature and Humidity Sensor, Bluetooth, 1-Pack",
+   "solve": "Logs temperature and humidity inside places a display meter cannot easily be read, such as a fridge, humidor, instrument case, attic or crawlspace. App graphs and CSV export help spot patterns over time.",
+   "why": "Listing specs state -40 to 140°F range, ±0.3°C/±0.5°F typical temperature accuracy, ±3% typical humidity accuracy at 20-80% RH, one-minute sampling, 20 days onboard storage and 100 m line-of-sight Bluetooth range. Its screenless logging format is distinct from existing Airthings/GoveeLife monitors.",
+   "q": "SensorPush HT1 smart temperature humidity sensor Bluetooth",
+   "img": "images/sensorpush-ht1-temperature-humidity-sensor.svg",
+   "url": "https://www.amazon.com/dp/B01AEQ9X9I?tag=stickexplains-20"
   }
  ]
 }

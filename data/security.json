@@ -699,6 +699,46 @@
    "q": "eufy SoloCam E30 T8171 solar outdoor camera single",
    "img": "images/eufy-solocam-e30-t8171.svg",
    "url": "https://www.amazon.com/dp/B0DK4MQBGL?tag=stickexplains-20"
+  },
+  {
+   "id": "reolink-trackmix-wifi-4k-dual-lens-ptz",
+   "cat": "security",
+   "name": "Reolink TrackMix WiFi 4K Dual Lens PTZ Outdoor Security Camera, 8MP, 360 Auto Tracking, 6X Hybrid Zoom, Color Night Vision",
+   "solve": "A fixed camera sees only one slice of the yard, and digital zoom turns faces and plates into mush.",
+   "why": "Wide-angle and telephoto lenses give simultaneous overview and zoomed views with 360-degree pan-tilt auto tracking, 6X hybrid zoom and person/vehicle/animal detection.",
+   "q": "Reolink TrackMix WiFi 4K dual lens PTZ auto tracking",
+   "img": "images/reolink-trackmix-wifi-4k-dual-lens-ptz.svg",
+   "url": "https://www.amazon.com/dp/B0B4SB2CRD?tag=stickexplains-20"
+  },
+  {
+   "id": "aqara-smart-lock-u300-black-dl-d02d",
+   "cat": "security",
+   "name": "Aqara Smart Lock U300 Lever Lock, DL-D02D, Black, Fingerprint, Matter over Thread, Apple Home Keys, Touchscreen Keypad",
+   "solve": "Interior and side doors with only a lever handle cannot take a smart deadbolt, so they stay key-only.",
+   "why": "It replaces the lever itself with fingerprint entry (up to 50 prints), Apple Home Keys, a touchscreen keypad and Matter over Thread for Apple Home, Alexa and Google.",
+   "q": "Aqara Smart Lock U300 black DL-D02D Matter Thread lever",
+   "img": "images/aqara-smart-lock-u300-black-dl-d02d.svg",
+   "url": "https://www.amazon.com/dp/B0D496H9YV?tag=stickexplains-20"
+  },
+  {
+   "id": "ring-glass-break-sensor-newest-2-pack-white",
+   "cat": "security",
+   "name": "Ring Glass Break Sensor, Newest Model, White, 2 Pack, Amazon Sidewalk, No Base Station Needed for Basic Alerts",
+   "solve": "Door and window contact sensors miss a break-in through smashed glass, and cameras may not face every window.",
+   "why": "Acoustic AI detection listens for breaking glass up to 25 feet away and sends instant alerts over Amazon Sidewalk without a base station, with up to 2 years per set of AA batteries.",
+   "q": "Ring Glass Break Sensor newest model 2 pack Sidewalk",
+   "img": "images/ring-glass-break-sensor-newest-2-pack-white.svg",
+   "url": "https://www.amazon.com/dp/B0FP651JJ2?tag=stickexplains-20"
+  },
+  {
+   "id": "tp-link-tapo-d130-wired-video-doorbell",
+   "cat": "security",
+   "name": "TP-Link Tapo D130 Wired Smart Video Doorbell, 2K 5MP, 180-Degree Ultra-Wide FOV, Color Night Vision, Chime Included",
+   "solve": "Battery doorbells miss the first seconds of an event and need recharging, while narrow views cut off packages at the doorstep.",
+   "why": "Wired power enables continuous readiness with 2K 5MP video, a 180-degree head-to-toe view, color night vision, person/vehicle/package detection and local microSD storage up to 512GB.",
+   "q": "TP-Link Tapo D130 wired video doorbell 2K 5MP",
+   "img": "images/tp-link-tapo-d130-wired-video-doorbell.svg",
+   "url": "https://www.amazon.com/dp/B0CQQZZXH9?tag=stickexplains-20"
   }
  ]
 }

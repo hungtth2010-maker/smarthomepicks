@@ -529,6 +529,56 @@
    "q": "Aqara LED Bulb T2 E26 RGB CCT Thread Zigbee",
    "img": "images/aqara-led-bulb-t2-e26-rgb-cct.svg",
    "url": "https://www.amazon.com/dp/B0DN63SFWL?tag=stickexplains-20"
+  },
+  {
+   "id": "wyze-lamp-socket-v2-wyzels2",
+   "cat": "lighting",
+   "name": "Wyze Lamp Socket v2 Power Adapter for Wyze Cam v3/v3 Pro/v4/OG/Pan v3/Pan v4, WYZELS2, White with Yellow Plug (Camera Sold Separately)",
+   "solve": "Outdoor cameras need power where there is no outlet, and running a cable through the wall is a hassle.",
+   "why": "It screws into an existing outdoor light socket, powers a nearby Wyze camera over USB at 5V/2A, and still accepts a conventional bulb in its E26 receptacle that becomes app-controllable.",
+   "q": "Wyze Lamp Socket v2 WYZELS2 camera power adapter",
+   "img": "images/wyze-lamp-socket-v2-wyzels2.svg",
+   "url": "https://www.amazon.com/dp/B0FCYP2RH2?tag=stickexplains-20"
+  },
+  {
+   "id": "govee-smart-ceiling-light-pro-15-inch-h60a6",
+   "cat": "lighting",
+   "name": "Govee Smart Ceiling Light Pro 15-Inch Flush Mount, H60A6, 4300LM RGBICWW, Matter, 2700K-6500K, 1 Pack",
+   "solve": "A plain ceiling fixture gives one fixed brightness and color, so the room is either too dim for tasks or too harsh for relaxing.",
+   "why": "Its 4300-lumen RGBICWW output spans 2700K-6500K white plus color scenes, with Matter, Alexa and Google Assistant control and no hub required.",
+   "q": "Govee Smart Ceiling Light Pro 15 inch H60A6 4300LM Matter",
+   "img": "images/govee-smart-ceiling-light-pro-15-inch-h60a6.svg",
+   "url": "https://www.amazon.com/dp/B0F1N5HPVH?tag=stickexplains-20"
+  },
+  {
+   "id": "govee-outdoor-pathway-lights-2-4-pack-h7056",
+   "cat": "lighting",
+   "name": "Govee Outdoor Pathway Lights 2, H7056, Black, Wired 4 Pack, IP66, Matter/Alexa/Google Assistant",
+   "solve": "Dark walkways are a trip hazard at night, and solar path lights are often too dim or dead by midnight.",
+   "why": "Four wired IP66 lights put out 160 lumens each with independently controlled upper/lower sections, 60+ scenes and Matter/Alexa/Google control.",
+   "q": "Govee Outdoor Pathway Lights 2 H7056 4 pack IP66 Matter",
+   "img": "images/govee-outdoor-pathway-lights-2-4-pack-h7056.svg",
+   "url": "https://www.amazon.com/dp/B0F5BH36XJ?tag=stickexplains-20"
+  },
+  {
+   "id": "lifx-luna-smart-lamp-white",
+   "cat": "lighting",
+   "name": "LIFX Luna Smart Lamp, White, 1000 LM, Wi-Fi and Matter 1.3, Alexa/Apple HomeKit, Plug-In Bedside and Wall-Mount, LFXCAP8/RGBW/WH",
+   "solve": "A bedside lamp that blasts full brightness ruins wind-down, and most smart lamps still need a hub or a phone to dim.",
+   "why": "It delivers 1000 lumens of color-changing light with sunrise/sunset effects, works as a table lamp or wall-mount wall-wash, and connects over Wi-Fi/Matter with no hub.",
+   "q": "LIFX Luna smart lamp 1000 lumen Matter white",
+   "img": "images/lifx-luna-smart-lamp-white.svg",
+   "url": "https://www.amazon.com/dp/B0DY2YGTR7?tag=stickexplains-20"
+  },
+  {
+   "id": "govee-outdoor-spot-lights-2-4-pack-h7094",
+   "cat": "lighting",
+   "name": "Govee Outdoor Spot Lights 2, H7094, Black, 4 Pack, IP67, RGBWIC, Matter/Alexa/Google Assistant",
+   "solve": "Trees, facades and garden features disappear after dark, and hardwiring landscape spotlights usually means an electrician.",
+   "why": "Four IP67 spotlights at up to 700 lumens each stake into the ground or wall-mount, with 16 million colors, 69 scene modes and Matter/Alexa/Google control.",
+   "q": "Govee Outdoor Spot Lights 2 H7094 4 pack IP67 Matter",
+   "img": "images/govee-outdoor-spot-lights-2-4-pack-h7094.svg",
+   "url": "https://www.amazon.com/dp/B0DW7NZTYJ?tag=stickexplains-20"
   }
  ]
 }

@@ -579,6 +579,56 @@
    "q": "Crock-Pot 7 quart oval manual slow cooker stainless SCV700-S-BR",
    "img": "images/crock-pot-7qt-manual-scv700-s-br.svg",
    "url": "https://www.amazon.com/dp/B003OAJGJO?tag=stickexplains-20"
+  },
+  {
+   "id": "oxo-good-grips-smooth-edge-can-opener",
+   "cat": "kitchen",
+   "name": "OXO Good Grips Smooth Edge Can Opener, Black (1049953)",
+   "solve": "Opens cans from the side below the rim so neither lid nor can edge is left sharp. Built-in pliers lift the lid without touching it.",
+   "why": "Manual side-cut design with hardened stainless steel cutting wheel that stays out of can contents, soft non-slip side-wind knob/handles, and built-in lid pliers; 7.5 inches long per listing.",
+   "q": "OXO Good Grips Smooth Edge Can Opener 1049953",
+   "img": "images/oxo-good-grips-smooth-edge-can-opener.svg",
+   "url": "https://www.amazon.com/dp/B000079XW2?tag=stickexplains-20"
+  },
+  {
+   "id": "microplane-premium-classic-zester-46020-black",
+   "cat": "kitchen",
+   "name": "Microplane Premium Classic Series Zester 18/8, Black (46020)",
+   "solve": "Zests citrus without bitter pith and finely grates hard cheese, garlic, ginger, nutmeg and chocolate. The long narrow rasp works across a bowl for finishing dishes.",
+   "why": "12 x 1.3 x 1 in, about 3.9 oz, photo-etched surgical-grade stainless steel blade made in USA, soft-touch black handle, reusable protective cover, dishwasher safe per listing.",
+   "q": "Microplane Premium Classic Series Zester 46020 black",
+   "img": "images/microplane-premium-classic-zester-46020-black.svg",
+   "url": "https://www.amazon.com/dp/B00151WA06?tag=stickexplains-20"
+  },
+  {
+   "id": "kuhn-rikon-original-swiss-peeler-3-pack",
+   "cat": "kitchen",
+   "name": "Kuhn Rikon Original Swiss Peeler 3-Pack, Red/Green/Yellow (2784)",
+   "solve": "Featherweight Y-peelers shave thin peels from potatoes, carrots, apples and squash with little pressure or waste. Three colors let two cooks prep at once with a spare.",
+   "why": "Set of 3 Y-type peelers with straight carbon steel blades, integrated potato eye remover, right- or left-handed use, made in Switzerland; design launched in 1986 per listing.",
+   "q": "Kuhn Rikon Original Swiss Peeler 3-Pack red green yellow 2784",
+   "img": "images/kuhn-rikon-original-swiss-peeler-3-pack.svg",
+   "url": "https://www.amazon.com/dp/B001BCFTWU?tag=stickexplains-20"
+  },
+  {
+   "id": "kitchenaid-3-5-cup-food-chopper-kfc3516ic-ice-blue",
+   "cat": "kitchen",
+   "name": "KitchenAid 3.5 Cup Food Chopper, Ice Blue (KFC3516IC)",
+   "solve": "Chops, mixes and purees small batches such as salsa, dressings, hummus and baby food without hauling out a full-size food processor. The drizzle basin lets oil be added while processing for emulsions.",
+   "why": "Specs from sources: 3.5-cup work bowl with locking stainless blade, handle and pour spout, two speeds plus pulse, 240 watts, about 2.7 lb, and dishwasher-safe bowl, lid and blade.",
+   "q": "KitchenAid 3.5 Cup Food Chopper KFC3516IC Ice Blue",
+   "img": "images/kitchenaid-3-5-cup-food-chopper-kfc3516ic-ice-blue.svg",
+   "url": "https://www.amazon.com/dp/B01LZ6QN28?tag=stickexplains-20"
+  },
+  {
+   "id": "zojirushi-stainless-steel-mug-16oz-smoky-blue",
+   "cat": "kitchen",
+   "name": "Zojirushi Stainless Steel Mug, 16 oz, Smoky Blue (SM-KHE48AG)",
+   "solve": "Slim vacuum-insulated mug keeps coffee or tea hot and cold drinks cold for hours on a commute. Flip lid with safety lock helps prevent accidental opening in a bag.",
+   "why": "16 oz / 480 ml stainless steel vacuum insulation, SlickSteel electropolished interior, flip-open lid with safety lock, wide mouth for ice cubes, 2.75 x 9.13 in and about 9 oz per listing; listing claims hot/cold for 6 hours.",
+   "q": "Zojirushi Stainless Steel Mug 16 oz Smoky Blue SM-KHE48AG",
+   "img": "images/zojirushi-stainless-steel-mug-16oz-smoky-blue.svg",
+   "url": "https://www.amazon.com/dp/B005PO9T44?tag=stickexplains-20"
   }
  ]
 }

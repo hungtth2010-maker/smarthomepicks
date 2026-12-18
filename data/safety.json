@@ -279,6 +279,56 @@
    "q": "first aid only 298 piece all purpose kit fao-442",
    "img": "images/first-aid-only-298piece-fao442.svg",
    "url": "https://www.amazon.com/dp/B000069EYA?tag=stickexplains-20"
+  },
+  {
+   "id": "regalo-easy-step-baby-gate-38-5-white-1160e",
+   "cat": "safety",
+   "name": "Regalo Easy Step 38.5-Inch Extra Wide Baby Gate, White, Pressure Mount (1160E DS)",
+   "solve": "Toddlers and pets can wander into kitchens, laundry rooms or stairways faster than an adult can react.",
+   "why": "The all-steel, Baby Safety Alliance certified gate fits 29-38.5 inch openings, stands 30 inches tall, and has a walk-through door so adults do not have to climb over it.",
+   "q": "regalo easy step baby gate",
+   "img": "images/regalo-easy-step-baby-gate-38-5-white-1160e.svg",
+   "url": "https://www.amazon.com/dp/B001OC5UMQ?tag=stickexplains-20"
+  },
+  {
+   "id": "reliance-aqua-tainer-7-gallon-blue",
+   "cat": "safety",
+   "name": "Reliance Products Aqua-Tainer 7 Gallon Rigid Water Container, Blue",
+   "solve": "A water-main break, boil notice or storm outage can leave a household with no drinking water stored at home.",
+   "why": "Its rigid rectangular 7-gallon body stacks and stores compactly, with a hideaway spigot for dispensing stored water without lifting and pouring the whole container.",
+   "q": "reliance aqua-tainer 7 gallon",
+   "img": "images/reliance-aqua-tainer-7-gallon-blue.svg",
+   "url": "https://www.amazon.com/dp/B001QC31G6?tag=stickexplains-20"
+  },
+  {
+   "id": "lifestraw-personal-water-filter-lsphf038",
+   "cat": "safety",
+   "name": "LifeStraw Personal Water Filter, Blue (LSPHF038)",
+   "solve": "In an emergency or outdoors, the only available water may carry bacteria and parasites that make it unsafe to drink.",
+   "why": "The 0.2-micron membrane filters up to 4,000 liters, removing 99.999999% of bacteria and 99.999% of parasites per the listing, with no batteries or moving parts.",
+   "q": "lifestraw personal water filter",
+   "img": "images/lifestraw-personal-water-filter-lsphf038.svg",
+   "url": "https://www.amazon.com/dp/B006QF3TW4?tag=stickexplains-20"
+  },
+  {
+   "id": "prime-line-door-reinforcement-lock-u10827",
+   "cat": "safety",
+   "name": "Prime-Line U 10827 Door Reinforcement Lock, Satin Nickel, Single Pack",
+   "solve": "A standard deadbolt alone can fail if an entry door is kicked at the latch side.",
+   "why": "The extruded aluminum flip lock mounts to the jamb with 3-inch hardened screws and is rated to withstand up to 800 pounds of force, adding a second barrier while you are home.",
+   "q": "door reinforcement lock flip lock",
+   "img": "images/prime-line-door-reinforcement-lock-u10827.svg",
+   "url": "https://www.amazon.com/dp/B00D2K367Y?tag=stickexplains-20"
+  },
+  {
+   "id": "luminaid-packlite-nova-usb-white",
+   "cat": "safety",
+   "name": "LuminAID PackLite Nova USB Solar Inflatable Lantern, White, 75 Lumens (LUMPLNVB)",
+   "solve": "During a power outage, candles are a fire risk and flashlight batteries run down with no way to recharge.",
+   "why": "The inflatable lantern packs to about an inch thick, weighs 5 ounces, gives up to 75 lumens for up to 24 hours, and recharges by sun or USB.",
+   "q": "luminaid packlite nova solar lantern",
+   "img": "images/luminaid-packlite-nova-usb-white.svg",
+   "url": "https://www.amazon.com/dp/B0716JV1SG?tag=stickexplains-20"
   }
  ]
 }
