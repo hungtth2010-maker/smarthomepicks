@@ -739,6 +739,26 @@
    "q": "TP-Link Tapo D130 wired video doorbell 2K 5MP",
    "img": "images/tp-link-tapo-d130-wired-video-doorbell.svg",
    "url": "https://www.amazon.com/dp/B0CQQZZXH9?tag=stickexplains-20"
+  },
+  {
+   "id": "ring-pan-tilt-indoor-cam-1st-gen-white",
+   "cat": "security",
+   "name": "Ring Pan-Tilt Indoor Cam (1st Gen), White",
+   "solve": "A fixed indoor camera only sees one corner, so pets, kids and package deliveries move out of frame.",
+   "why": "A plug-in indoor camera that pans 360 degrees and tilts to follow activity around the room, with HD video, color night vision, two-way talk and a manual privacy cover.",
+   "q": "ring pan tilt indoor cam white",
+   "img": "images/ring-pan-tilt-indoor-cam-1st-gen-white.svg",
+   "url": "https://www.amazon.com/dp/B0CG2VS5FD?tag=stickexplains-20"
+  },
+  {
+   "id": "arlo-video-doorbell-2k-2nd-gen-avd4001",
+   "cat": "security",
+   "name": "Arlo Video Doorbell 2K (2nd Gen), Wireless or Wired, 1-Cam (AVD4001)",
+   "solve": "Packages disappear from porches and visitors go unanswered when nobody is near the front door.",
+   "why": "A 2K video doorbell that runs wirelessly on battery or wired to existing doorbell power, with a wide head-to-toe view of visitors and packages, motion alerts and two-way audio.",
+   "q": "arlo video doorbell 2k 2nd gen avd4001",
+   "img": "images/arlo-video-doorbell-2k-2nd-gen-avd4001.svg",
+   "url": "https://www.amazon.com/dp/B0C683F516?tag=stickexplains-20"
   }
  ]
 }

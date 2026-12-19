@@ -649,6 +649,26 @@
    "q": "Flic 2 Smart Button starter kit Hub LR Alexa HomeKit",
    "img": "images/flic-2-smart-button-starter-kit-hub-lr.svg",
    "url": "https://www.amazon.com/dp/B0848KZX9M?tag=stickexplains-20"
+  },
+  {
+   "id": "switchbot-hub-3-w7202100",
+   "cat": "smart",
+   "name": "SwitchBot Hub 3 (3rd Gen) Smart Home Hub with 2.4-inch IPS Screen and Knob Control (W7202100)",
+   "solve": "Smart devices from different brands live in different apps, and older IR remotes for TVs and air conditioners cannot be automated at all.",
+   "why": "A Matter-compatible smart hub with a 2.4-inch IPS display and rotary knob for at-a-glance control, built-in IR blaster for legacy remotes, and temperature and humidity sensing for automations.",
+   "q": "switchbot hub 3 smart home hub",
+   "img": "images/switchbot-hub-3-w7202100.svg",
+   "url": "https://www.amazon.com/dp/B0F5QKQ6PV?tag=stickexplains-20"
+  },
+  {
+   "id": "aqara-presence-sensor-fp300-ps-s04e",
+   "cat": "smart",
+   "name": "Aqara Presence Sensor FP300 Wireless 5-in-1 (PS-S04E)",
+   "solve": "Motion sensors turn lights off while you sit still reading or working, and miss people entirely in rooms they cannot see into.",
+   "why": "A wireless 5-in-1 sensor combining mmWave radar and PIR for still-presence detection with light, temperature and humidity sensing, supporting both Thread and Zigbee for lights and climate automations.",
+   "q": "aqara presence sensor fp300",
+   "img": "images/aqara-presence-sensor-fp300-ps-s04e.svg",
+   "url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=stickexplains-20"
   }
  ]
 }

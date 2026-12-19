@@ -579,6 +579,36 @@
    "q": "Govee Outdoor Spot Lights 2 H7094 4 pack IP67 Matter",
    "img": "images/govee-outdoor-spot-lights-2-4-pack-h7094.svg",
    "url": "https://www.amazon.com/dp/B0DW7NZTYJ?tag=stickexplains-20"
+  },
+  {
+   "id": "philips-hue-twilight-sleep-wake-lamp-white-585604",
+   "cat": "lighting",
+   "name": "Philips Hue Twilight Smart Sleep and Wake-Up LED Lamp, White (585604)",
+   "solve": "Harsh overhead light at bedtime and a jarring phone alarm make falling asleep and waking up harder than they need to be.",
+   "why": "A bedside smart lamp that simulates sunrise and sunset with separate front and back light sources, offering dimmable warm-to-cool white and color light controlled by app, voice or the lamp's own buttons.",
+   "q": "philips hue twilight sleep wake up lamp",
+   "img": "images/philips-hue-twilight-sleep-wake-lamp-white-585604.svg",
+   "url": "https://www.amazon.com/dp/B0DBXHCZFG?tag=stickexplains-20"
+  },
+  {
+   "id": "benq-screenbar-pro-monitor-light-silver",
+   "cat": "lighting",
+   "name": "BenQ ScreenBar Pro LED Monitor Light Bar, Silver (9H.W4KWT.WS3)",
+   "solve": "A desk lamp glares on the monitor and takes up desk space, while working in a dark room strains the eyes.",
+   "why": "A monitor-mounted light bar that lights the desk without screen glare, with presence detection that switches it on and off as you sit down and leave, plus auto-dimming and adjustable color temperature.",
+   "q": "benq screenbar pro monitor light bar",
+   "img": "images/benq-screenbar-pro-monitor-light-silver.svg",
+   "url": "https://www.amazon.com/dp/B0CZ94MB2R?tag=stickexplains-20"
+  },
+  {
+   "id": "philips-hue-iris-table-lamp-white-561795",
+   "cat": "lighting",
+   "name": "Philips Hue Iris Smart LED Table Lamp, 1-Pack, White (561795)",
+   "solve": "Plain white bulbs cannot set a mood for movie nights or wind-down evenings, and wired accent lamps clutter side tables.",
+   "why": "A sculptural smart table lamp with White and Color Ambiance light that washes the wall behind it in color, controllable over Bluetooth or Zigbee with a Hue Bridge for full automation.",
+   "q": "philips hue iris smart table lamp white",
+   "img": "images/philips-hue-iris-table-lamp-white-561795.svg",
+   "url": "https://www.amazon.com/dp/B08K2L89RT?tag=stickexplains-20"
   }
  ]
 }

@@ -329,6 +329,76 @@
    "q": "luminaid packlite nova solar lantern",
    "img": "images/luminaid-packlite-nova-usb-white.svg",
    "url": "https://www.amazon.com/dp/B0716JV1SG?tag=stickexplains-20"
+  },
+  {
+   "id": "toptes-pt520a-natural-gas-leak-detector-red",
+   "cat": "safety",
+   "name": "TopTes PT520A Natural Gas Detector, Gas Leak Detector with 17-Inch Gooseneck, Includes Battery x3, Red",
+   "solve": "A faint gas smell near a stove, water heater or RV fitting is hard to pinpoint without a sensor probe.",
+   "why": "A flexible 17-inch gooseneck probe with visual and audible alarms helps locate the source of methane, propane and other combustible gas leaks around fittings.",
+   "q": "toptes pt520a gas leak detector",
+   "img": "images/toptes-pt520a-natural-gas-leak-detector-red.svg",
+   "url": "https://www.amazon.com/dp/B0CCCSS98Y?tag=stickexplains-20"
+  },
+  {
+   "id": "resqme-original-car-escape-tool-yellow",
+   "cat": "safety",
+   "name": "resqme The Original Emergency Keychain Car Escape Tool, 2-in-1 Seatbelt Cutter and Window Breaker, Yellow",
+   "solve": "After a crash or submersion, a jammed seatbelt or closed window can trap occupants inside a car.",
+   "why": "A keychain-size 2-in-1 tool combining a seatbelt cutter with a spring-loaded window breaker, so it can ride on keys instead of in a trunk kit.",
+   "q": "resqme original car escape tool yellow",
+   "img": "images/resqme-original-car-escape-tool-yellow.svg",
+   "url": "https://www.amazon.com/dp/B01G6C18EC?tag=stickexplains-20"
+  },
+  {
+   "id": "waterbob-emergency-drinking-water-storage-100-gallon",
+   "cat": "safety",
+   "name": "WaterBOB Emergency Drinking Water Storage Container, 100 Gallons",
+   "solve": "Hurricanes and water-main breaks can cut household water with little warning, leaving only small bottles on hand.",
+   "why": "A food-grade liner that turns a standard bathtub into up to 100 gallons of stored drinking water, with a pump to dispense into jugs and pitchers.",
+   "q": "waterbob emergency drinking water storage",
+   "img": "images/waterbob-emergency-drinking-water-storage-100-gallon.svg",
+   "url": "https://www.amazon.com/dp/B001AXLUX2?tag=stickexplains-20"
+  },
+  {
+   "id": "midland-wr120b-noaa-weather-alert-radio-white",
+   "cat": "safety",
+   "name": "Midland WR120B NOAA Emergency Weather Alert Radio, S.A.M.E. Localized Programming, Trilingual Display, White",
+   "solve": "Phone alerts can be missed overnight or during outages when tornado and severe-weather warnings matter most.",
+   "why": "S.A.M.E. county programming filters alerts to your area, the display works in three languages, and battery backup keeps warnings coming when power fails.",
+   "q": "midland wr120b noaa weather alert radio",
+   "img": "images/midland-wr120b-noaa-weather-alert-radio-white.svg",
+   "url": "https://www.amazon.com/dp/B00176T9OY?tag=stickexplains-20"
+  },
+  {
+   "id": "jackery-explorer-300-plus-288wh-power-station",
+   "cat": "safety",
+   "name": "Jackery Explorer 300 Plus Portable Power Station, 288Wh LiFePO4 Battery, 300W AC Outlet",
+   "solve": "Short outages leave phones, lights, CPAP accessories and small appliances without power at home or in a car.",
+   "why": "A compact LiFePO4 backup station with a 300W AC outlet for charging phones and running small essentials during outages and trips.",
+   "q": "jackery explorer 300 plus power station",
+   "img": "images/jackery-explorer-300-plus-288wh-power-station.svg",
+   "url": "https://www.amazon.com/dp/B0CFVCBQ7J?tag=stickexplains-20"
+  },
+  {
+   "id": "addalock-original-portable-door-lock-1-piece",
+   "cat": "safety",
+   "name": "Addalock The Original Portable Door Lock, 1 Piece, for Travel and Home Security",
+   "solve": "Hotel, rental and dorm doors rely on locks and latches the occupant does not control.",
+   "why": "A chrome-plated carbon-steel lock that installs and removes in seconds on inward-opening doors, adding a physical barrier beyond the built-in latch.",
+   "q": "addalock original portable door lock",
+   "img": "images/addalock-original-portable-door-lock-1-piece.svg",
+   "url": "https://www.amazon.com/dp/B00186URTY?tag=stickexplains-20"
+  },
+  {
+   "id": "ecosense-eq100-ecoqube-radon-detector-wifi",
+   "cat": "safety",
+   "name": "Ecosense EQ100 EcoQube Digital Radon Detector, Wi-Fi, Continuous Monitoring with Trend Charts",
+   "solve": "Radon is invisible and odorless, and one-time test kits cannot show how levels fluctuate day to day.",
+   "why": "Continuous radon monitoring with short- and long-term trend charts and app data access, instead of a single mailed-in snapshot test.",
+   "q": "ecosense eq100 ecoqube radon detector",
+   "img": "images/ecosense-eq100-ecoqube-radon-detector-wifi.svg",
+   "url": "https://www.amazon.com/dp/B08LLFKVX4?tag=stickexplains-20"
   }
  ]
 }

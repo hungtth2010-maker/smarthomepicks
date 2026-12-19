@@ -669,6 +669,26 @@
    "q": "SensorPush HT1 smart temperature humidity sensor Bluetooth",
    "img": "images/sensorpush-ht1-temperature-humidity-sensor.svg",
    "url": "https://www.amazon.com/dp/B01AEQ9X9I?tag=stickexplains-20"
+  },
+  {
+   "id": "honeywell-home-x8s-thermostat-room-sensor-white",
+   "cat": "climate",
+   "name": "Honeywell Home X8S Smart Thermostat with Room Sensor, White (X8VMC9W/W)",
+   "solve": "A hallway thermostat cannot feel the hot bedroom or cold home office, so the rooms people actually use stay uncomfortable.",
+   "why": "A smart thermostat with a 5-inch customizable touchscreen and an included wireless room sensor to prioritize the room in use, with Matter support, occupancy sensing, indoor air quality control and video doorbell viewing on the display.",
+   "q": "honeywell home x8s smart thermostat room sensor",
+   "img": "images/honeywell-home-x8s-thermostat-room-sensor-white.svg",
+   "url": "https://www.amazon.com/dp/B0FJMSMZBB?tag=stickexplains-20"
+  },
+  {
+   "id": "shark-turboblade-cool-heat-th202-charcoal",
+   "cat": "climate",
+   "name": "Shark TurboBlade Cool + Heat Bladeless Tower Fan + Heater, Charcoal (TH202)",
+   "solve": "A fan that only cools and a heater that only heats mean storing and swapping two bulky appliances with the seasons.",
+   "why": "A bladeless 2-in-1 tower that cools with 10 fan speeds and heats with 3 heat modes, pivoting and oscillating up to 180 degrees to aim airflow around the room, with a magnetic remote.",
+   "q": "shark turboblade cool heat tower fan heater th202",
+   "img": "images/shark-turboblade-cool-heat-th202-charcoal.svg",
+   "url": "https://www.amazon.com/dp/B0FM9CR2RF?tag=stickexplains-20"
   }
  ]
 }

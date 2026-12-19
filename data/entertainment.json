@@ -429,6 +429,66 @@
    "q": "Blue Yeti USB microphone blackout Amazon ASIN",
    "img": "images/logitech-blue-yeti-blackout.svg",
    "url": "https://www.amazon.com/dp/B00N1YPXW2?tag=stickexplains-20"
+  },
+  {
+   "id": "sonos-sub-mini-black-compact-wireless-subwoofer",
+   "cat": "entertainment",
+   "name": "Sonos Sub Mini - Black - Compact Wireless Subwoofer",
+   "solve": "Sonos soundbar or speaker setups that lack low-end weight for films and music. Its compact sealed cabinet fits smaller rooms where a full-size subwoofer would dominate.",
+   "why": "Dual inward-facing force-canceling woofers in an acoustically sealed cabinet, Wi-Fi setup through the Sonos app, and Trueplay tuning (supported iOS device required) to adapt bass to the room.",
+   "q": "Sonos Sub Mini black",
+   "img": "images/sonos-sub-mini-black-compact-wireless-subwoofer.svg",
+   "url": "https://www.amazon.com/dp/B0BGJV72YM?tag=stickexplains-20"
+  },
+  {
+   "id": "apple-airpods-pro-2-usb-c-white-mtjv3am-a",
+   "cat": "entertainment",
+   "name": "Apple AirPods Pro (2nd Generation) Wireless Ear Buds with USB-C Charging, White (MTJV3AM/A)",
+   "solve": "iPhone users who want noise cancelling earbuds for travel, calls and commuting without carrying a separate Lightning cable. The USB-C case matches newer iPhone, iPad and Mac charging.",
+   "why": "Apple H2 chip, active noise cancellation with Adaptive Transparency, personalized spatial audio, four silicone tip sizes (XS/S/M/L), and USB-C MagSafe charging case.",
+   "q": "Apple AirPods Pro 2 USB-C",
+   "img": "images/apple-airpods-pro-2-usb-c-white-mtjv3am-a.svg",
+   "url": "https://www.amazon.com/dp/B0CHWRXH8B?tag=stickexplains-20"
+  },
+  {
+   "id": "bose-soundlink-max-black-883848-0100",
+   "cat": "entertainment",
+   "name": "Bose SoundLink Max Portable Bluetooth Speaker, Black (883848-0100)",
+   "solve": "Outdoor gatherings, poolside listening and room-filling portable audio where small speakers sound thin. The rope handle and waterproof build suit carrying between indoor and outdoor spaces.",
+   "why": "Portable Bluetooth speaker with IP67 waterproof/dustproof rating, removable rope handle, USB-C charging, 3.5mm AUX input and up to 20 hours of battery life per Bose/Tosheroon description.",
+   "q": "Bose SoundLink Max black",
+   "img": "images/bose-soundlink-max-black-883848-0100.svg",
+   "url": "https://www.amazon.com/dp/B0CVL1K7DX?tag=stickexplains-20"
+  },
+  {
+   "id": "xgimi-mogo-3-pro-powerbase-stand",
+   "cat": "entertainment",
+   "name": "XGIMI MoGo 3 Pro Portable Projector with PowerBase Stand, Google TV, 1080p (XN13A)",
+   "solve": "Movie nights in rooms without a TV, bedrooms, rentals and outdoor viewing where a fixed projector mount is not practical. The adjustable stand and auto keystone/focus simplify setup on different surfaces.",
+   "why": "1080p portable projector with Google TV and licensed Netflix, ISA 2.0 auto setup, built-in adjustable stand, dual 5W Harman Kardon speakers, and PowerBase battery stand rated for 2.5 hours.",
+   "q": "XGIMI MoGo 3 Pro PowerBase",
+   "img": "images/xgimi-mogo-3-pro-powerbase-stand.svg",
+   "url": "https://www.amazon.com/dp/B0D8KFC85K?tag=stickexplains-20"
+  },
+  {
+   "id": "elgato-wave-3-usb-condenser-microphone-black",
+   "cat": "entertainment",
+   "name": "Elgato Wave:3 Premium USB Condenser Microphone, Black (10MAB9901)",
+   "solve": "Streamers, podcasters and home-office users whose headset or webcam mic sounds thin or clips when speaking loudly. Wave Link software helps balance voice, game and chat audio in one mix.",
+   "why": "USB-C condenser microphone with 24-bit/96kHz audio, Clipguard anti-distortion technology, capacitive mute, headphone monitoring and Wave Link mixer software for Mac and PC.",
+   "q": "Elgato Wave 3 microphone",
+   "img": "images/elgato-wave-3-usb-condenser-microphone-black.svg",
+   "url": "https://www.amazon.com/dp/B088HHWC47?tag=stickexplains-20"
+  },
+  {
+   "id": "jbl-partybox-encore-essential-black",
+   "cat": "entertainment",
+   "name": "JBL PartyBox Encore Essential Portable Party Speaker, Black (JBLPBENCOREESSAM)",
+   "solve": "Backyard, garage and house parties needing louder sound and lights than a small Bluetooth speaker can provide. The grab-and-go handle and splashproof design suit moving it around the home.",
+   "why": "100W portable party speaker with built-in dynamic light show, IPX4 splashproof design, Bluetooth streaming, wired mic input and rechargeable battery.",
+   "q": "JBL PartyBox Encore Essential",
+   "img": "images/jbl-partybox-encore-essential-black.svg",
+   "url": "https://www.amazon.com/dp/B09VMPBBY5?tag=stickexplains-20"
   }
  ]
 }

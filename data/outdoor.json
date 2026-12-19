@@ -399,6 +399,66 @@
    "q": "Leatherman Wave Plus black 832533 Amazon ASIN",
    "img": "images/leatherman-wave-plus-black-832533.svg",
    "url": "https://www.amazon.com/dp/B079MJ6MLV?tag=stickexplains-20"
+  },
+  {
+   "id": "felco-f2-pruning-shears",
+   "cat": "outdoor",
+   "name": "Felco F2 Pruning Shears, 9.25-Inch Swiss-Made Garden Clippers for Professional Pruning",
+   "solve": "Cheap pruners crush stems, dull quickly, and strain the hand on woody growth. A professional bypass pruner makes clean cuts that heal faster and can be maintained for years.",
+   "why": "The classic Swiss-made Felco 2 bypass pruner with replaceable blade and parts support, sized at 9.25 inches for one-hand pruning. A maintainable tool rather than a disposable one.",
+   "q": "Felco F2 pruning shears Amazon",
+   "img": "images/felco-f2-pruning-shears.svg",
+   "url": "https://www.amazon.com/dp/B00023RYS6?tag=stickexplains-20"
+  },
+  {
+   "id": "dramm-colormark-rain-wand-30-inch-blue",
+   "cat": "outdoor",
+   "name": "Dramm ColorMark Soft Rain Watering Spray Wand, 30-Inch Long, Blue, with 8-Inch Foam Grip",
+   "solve": "A hose nozzle blasts seedlings and hanging baskets and forces you to bend into beds. A long rain wand delivers a soft shower at arm's length, reaching the back of borders and pots.",
+   "why": "30-inch wand with an 8-inch foam grip and soft rain spray pattern that waters without disturbing soil or foliage. The length reaches hanging baskets and deep beds without stepping in.",
+   "q": "Dramm rain wand 30 inch blue Amazon",
+   "img": "images/dramm-colormark-rain-wand-30-inch-blue.svg",
+   "url": "https://www.amazon.com/dp/B0018C59OG?tag=stickexplains-20"
+  },
+  {
+   "id": "ecoflow-river-2-pro-768wh",
+   "cat": "outdoor",
+   "name": "EF ECOFLOW RIVER 2 Pro Portable Power Station, 768Wh LiFePO4 Battery, 4x800W AC Outlets (X-Boost 1600W), Black",
+   "solve": "Camping, RV trips, and short home outages leave phones, lights, and small appliances dead with no outlet nearby. A mid-size LiFePO4 power station provides AC and USB power without fuel, noise, or fumes.",
+   "why": "It stores 768Wh in a LiFePO4 battery and runs four 800W AC outlets, with X-Boost raising output for higher-draw devices. EcoFlow lists 70-minute fast charging, so it can refill quickly between trips or during a short outage window.",
+   "q": "EcoFlow RIVER 2 Pro 768Wh portable power station Amazon ASIN",
+   "img": "images/ecoflow-river-2-pro-768wh.svg",
+   "url": "https://www.amazon.com/dp/B0BVLPGS79?tag=stickexplains-20"
+  },
+  {
+   "id": "yeti-roadie-24-cooler-charcoal",
+   "cat": "outdoor",
+   "name": "YETI Roadie 24 Hard Cooler, Charcoal",
+   "solve": "A full-size hard cooler is overkill and heavy for a day trip, picnic, or boat run for two. A compact rotomolded cooler keeps drinks and food cold in a footprint that fits behind a car seat.",
+   "why": "Rotomolded construction with PermaFrost insulation keeps ice for days in a thinner, lighter shell than its predecessor, per the retailer description. The QuickLatch opens one-handed, the HeftyHauler handle eases carrying, and standard wine and two-liter bottles fit upright.",
+   "q": "YETI Roadie 24 cooler charcoal Amazon ASIN",
+   "img": "images/yeti-roadie-24-cooler-charcoal.svg",
+   "url": "https://www.amazon.com/dp/B0842BDQ8G?tag=stickexplains-20"
+  },
+  {
+   "id": "blackstone-36-cabinet-griddle-air-fryer-1923",
+   "cat": "outdoor",
+   "name": "Blackstone 36-Inch Cabinet Griddle with Air Fryer Combo and Four Burners, Stainless Steel, Hood, Wheels, Two Side Shelves (1923)",
+   "solve": "Cooking breakfast, burgers, and stir-fry for a crowd on a round grill grate means food falls through and batches take forever. A wide flat-top griddle cooks many items at once and handles foods a grate cannot.",
+   "why": "The 36-inch flat top runs on four burners under a hood, giving separate heat zones for cooking different foods at once. Built-in air fryer drawers, cabinet storage, two side shelves, and wheels make it a self-contained outdoor cooking station.",
+   "q": "Blackstone 36 cabinet griddle air fryer 1923 Amazon ASIN",
+   "img": "images/blackstone-36-cabinet-griddle-air-fryer-1923.svg",
+   "url": "https://www.amazon.com/dp/B0919D4PTK?tag=stickexplains-20"
+  },
+  {
+   "id": "karcher-k1700-pressure-washer",
+   "cat": "outdoor",
+   "name": "Kärcher Pressure Washer K1700, CETA Certified, 3 Spray Nozzles, Detergent Tank, 1.2 Max GPM",
+   "solve": "Driveways, siding, patios, and cars accumulate grime that a garden hose cannot shift. An electric pressure washer blasts it off without gas-engine maintenance or fumes.",
+   "why": "It is CETA certified and ships with three spray nozzles for switching between cars, driveways, siding, and patios. An onboard detergent tank lets you apply soap without a separate foam setup, at up to 1.2 GPM.",
+   "q": "Karcher K1700 electric pressure washer Amazon ASIN",
+   "img": "images/karcher-k1700-pressure-washer.svg",
+   "url": "https://www.amazon.com/dp/B01N20PROC?tag=stickexplains-20"
   }
  ]
 }

@@ -529,6 +529,56 @@
    "q": "Tineco iFLOOR 3 Breeze Complete wet dry vacuum",
    "img": "images/tineco-ifloor-3-breeze-complete-white-grey.svg",
    "url": "https://www.amazon.com/dp/B09QQ9T4XY?tag=stickexplains-20"
+  },
+  {
+   "id": "miele-complete-c3-calima-canister-vacuum-curry-yellow",
+   "cat": "cleaning",
+   "name": "Miele Complete C3 Calima Bagged Canister Vacuum Cleaner with Turbobrush Floorhead, Curry Yellow",
+   "solve": "Homes with hard floors and low-to-medium pile carpet that need strong filtration without a heavy upright. The bagged canister keeps dust contained when emptying.",
+   "why": "Bagged canister with HEPA filtration, Turbobrush and parquet-style floorheads for mixed floors, foot-operated suction controls, integrated accessories and one-touch cord rewind.",
+   "q": "Miele Complete C3 Calima canister vacuum",
+   "img": "images/miele-complete-c3-calima-canister-vacuum-curry-yellow.svg",
+   "url": "https://www.amazon.com/dp/B079MKPSZS?tag=stickexplains-20"
+  },
+  {
+   "id": "vacmaster-beast-5-gallon-wet-dry-vac-vfb511b",
+   "cat": "cleaning",
+   "name": "Vacmaster Professional Beast Series 5 Gallon 5.5 Peak HP Wet/Dry Vac, Black (VFB511B)",
+   "solve": "Garage, workshop and car cleanups with debris or suitable liquid spills that would clog a household vacuum. The compact 5-gallon tank stores more easily than full-size shop vacs.",
+   "why": "Compact polypropylene 5-gallon wet/dry tank with 5.5 peak HP motor, 1-7/8-inch hose, caster wheels and jobsite accessories for dry debris and wet pickup per the manual.",
+   "q": "Vacmaster Beast 5 gallon wet dry vac",
+   "img": "images/vacmaster-beast-5-gallon-wet-dry-vac-vfb511b.svg",
+   "url": "https://www.amazon.com/dp/B074BR5RV9?tag=stickexplains-20"
+  },
+  {
+   "id": "shark-detect-pro-iw1111-cordless-vacuum-dark-grey",
+   "cat": "cleaning",
+   "name": "Shark IW1111 Detect Pro Lightweight Cordless Vacuum Cleaner with HEPA Filter, Crevice Tool, Dark Grey",
+   "solve": "Quick cordless cleaning across hard floors and carpet, including pet hair, without dragging a corded vacuum room to room. It converts to a handheld for stairs and upholstery.",
+   "why": "Lightweight cordless stick with QuadClean multi-surface brushroll, HEPA filtration, rechargeable battery, handheld conversion and included crevice tool.",
+   "q": "Shark Detect Pro IW1111 cordless vacuum",
+   "img": "images/shark-detect-pro-iw1111-cordless-vacuum-dark-grey.svg",
+   "url": "https://www.amazon.com/dp/B0C88CT4XB?tag=stickexplains-20"
+  },
+  {
+   "id": "bissell-crosswave-hydrosteam-35151-wet-dry-vac",
+   "cat": "cleaning",
+   "name": "BISSELL CrossWave HydroSteam Wet Dry Vac, Multi-Purpose Vacuum, Wash and Steam, Sanitize Formula Included, 35151",
+   "solve": "Sticky kitchen spills and pet messes on sealed hard floors that need vacuuming, washing and steam in one pass instead of separate vacuum and mop steps.",
+   "why": "3-in-1 design vacuums, washes and steams sealed hard floors, with dual clean/dirty tanks, tangle-free brushroll, one-touch self-cleaning cycle and included sanitize formula.",
+   "q": "BISSELL CrossWave HydroSteam 35151",
+   "img": "images/bissell-crosswave-hydrosteam-35151-wet-dry-vac.svg",
+   "url": "https://www.amazon.com/dp/B0BP8D331P?tag=stickexplains-20"
+  },
+  {
+   "id": "dyson-v12-detect-slim-cordless-vacuum-sv30",
+   "cat": "cleaning",
+   "name": "Dyson V12 Detect Slim Cordless Vacuum Cleaner (SV30)",
+   "solve": "Full-size cordless vacuums are heavy to carry up stairs and overhead, so quick cleans get skipped.",
+   "why": "A lightweight cordless stick vacuum (about 5.2 lb) with a laser dust-revealing Fluffy Optic head for hard floors, a de-tangling Motorbar head for carpet, an LCD particle counter and up to 60 minutes of runtime in its lowest mode; it converts to a handheld for stairs and cars.",
+   "q": "dyson v12 detect slim cordless vacuum",
+   "img": "images/dyson-v12-detect-slim-cordless-vacuum-sv30.svg",
+   "url": "https://www.amazon.com/dp/B0B4X3H4MZ?tag=stickexplains-20"
   }
  ]
 }

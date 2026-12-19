@@ -349,6 +349,66 @@
    "q": "Revlon One-Step Volumizer Plus 2.4 inch black Amazon ASIN",
    "img": "images/revlon-one-step-volumizer-plus-24-black.svg",
    "url": "https://www.amazon.com/dp/B096SVJZSW?tag=stickexplains-20"
+  },
+  {
+   "id": "moen-home-care-grab-bar-12-inch-8912",
+   "cat": "bathroom",
+   "name": "Moen Home Care Bathroom Safety 12 Inch Stainless Steel Grab Bar for Bathtub and Shower with Concealed Screws (8912)",
+   "solve": "Wet tub and shower walls give hands nothing secure to hold, which is how bathroom slips turn into falls. A stud-mounted grab bar adds a fixed handhold for entering, exiting, and steadying in the shower.",
+   "why": "Stainless-steel bar with concealed screws; Moen says it supports up to 500 lbs when installed into wall studs and is ADA compliant. The 12-inch size suits tub/shower entry points where longer bars do not fit.",
+   "q": "Moen Home Care grab bar 12 inch 8912 Amazon",
+   "img": "images/moen-home-care-grab-bar-12-inch-8912.svg",
+   "url": "https://www.amazon.com/dp/B00084IBAE?tag=stickexplains-20"
+  },
+  {
+   "id": "philips-norelco-oneblade-360-pro-qp6552",
+   "cat": "bathroom",
+   "name": "Philips Norelco OneBlade 360 Pro Face + Body Hybrid Electric Beard Trimmer, Shaver and Bodygroomer (QP6552/90)",
+   "solve": "Beard trimming, edging, shaving, and body grooming usually mean several tools cluttering the bathroom counter. One hybrid trimmer/shaver handles face and body with interchangeable combs.",
+   "why": "20-length precision comb (0.4-10mm), extra 360 blade with 3mm body comb and skin guard, fully waterproof for wet/dry use. Rechargeable Li-Ion battery rated 120 minutes after a 1-hour charge per the listing.",
+   "q": "Philips Norelco OneBlade 360 Pro QP6552 Amazon",
+   "img": "images/philips-norelco-oneblade-360-pro-qp6552.svg",
+   "url": "https://www.amazon.com/dp/B0DCH7W6Q9?tag=stickexplains-20"
+  },
+  {
+   "id": "renpho-elis-smart-scale-bluetooth",
+   "cat": "bathroom",
+   "name": "RENPHO Scale for Body Weight, Digital Weighing Elis Scales with Body Fat, Smart Bluetooth Body Fat Measurement",
+   "solve": "A plain bathroom scale shows one number and no trend, so weight changes are easy to misread day to day. A Bluetooth body-composition scale logs weight and body-fat estimates to an app for tracking over time.",
+   "why": "Smart Bluetooth scale measuring body weight and body fat via the RENPHO app ecosystem, in the compact Elis form factor. App logging makes trends visible instead of relying on memory.",
+   "q": "RENPHO Elis smart scale Bluetooth Amazon",
+   "img": "images/renpho-elis-smart-scale-bluetooth.svg",
+   "url": "https://www.amazon.com/dp/B07YFS6GXB?tag=stickexplains-20"
+  },
+  {
+   "id": "conair-infinitipro-hair-dryer-1875w-black",
+   "cat": "bathroom",
+   "name": "INFINITI PRO by CONAIR Hair Dryer, 1875W Blow Dryer with Diffuser and Concentrator, Ceramic Technology, Black",
+   "solve": "Weak hotel-style dryers take forever and leave hair frizzy, while salon dryers cost far more. A full-power ceramic dryer with diffuser and concentrator covers curly and straight styling at home.",
+   "why": "1875W AC-motor dryer with ceramic/tourmaline technology per the listing title, including both diffuser and concentrator attachments. Covers the two most common styling needs without buying attachments separately.",
+   "q": "Conair InfinitiPRO hair dryer 1875W diffuser Amazon",
+   "img": "images/conair-infinitipro-hair-dryer-1875w-black.svg",
+   "url": "https://www.amazon.com/dp/B07TT9XH98?tag=stickexplains-20"
+  },
+  {
+   "id": "oxo-good-grips-foaming-soap-dispenser",
+   "cat": "bathroom",
+   "name": "OXO Good Grips Foaming Soap Dispenser, Stainless Steel",
+   "solve": "Liquid soap pumps waste soap and leave drips around the sink, and disposable foaming bottles pile up. A refillable foaming dispenser turns diluted liquid soap into foam with less soap per wash.",
+   "why": "Refillable foaming pump in stainless steel from OXO's Good Grips line, sized for a bathroom or kitchen sink. Foaming output stretches liquid soap further than a standard pump.",
+   "q": "OXO Good Grips foaming soap dispenser Amazon",
+   "img": "images/oxo-good-grips-foaming-soap-dispenser.svg",
+   "url": "https://www.amazon.com/dp/B0B57QNFCB?tag=stickexplains-20"
+  },
+  {
+   "id": "wahl-lithium-ion-all-in-one-trimmer",
+   "cat": "bathroom",
+   "name": "Wahl USA Rechargeable Lithium Ion All in One Beard Trimmer for Men with Detail and Ear & Nose Hair Trimmer",
+   "solve": "Beard, detail edging, and ear/nose grooming each seem to need their own gadget. An all-in-one rechargeable trimmer kit consolidates them into one handle with swappable heads.",
+   "why": "Rechargeable lithium-ion handle with beard, detail, and ear/nose trimming heads per the listing title. One charger and one handle replace several single-purpose groomers.",
+   "q": "Wahl lithium ion all in one beard trimmer Amazon",
+   "img": "images/wahl-lithium-ion-all-in-one-trimmer.svg",
+   "url": "https://www.amazon.com/dp/B001GQ3GEY?tag=stickexplains-20"
   }
  ]
 }

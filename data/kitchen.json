@@ -629,6 +629,46 @@
    "q": "Zojirushi Stainless Steel Mug 16 oz Smoky Blue SM-KHE48AG",
    "img": "images/zojirushi-stainless-steel-mug-16oz-smoky-blue.svg",
    "url": "https://www.amazon.com/dp/B005PO9T44?tag=stickexplains-20"
+  },
+  {
+   "id": "ninja-slushi-fs301-frozen-drink-machine-black",
+   "cat": "kitchen",
+   "name": "Ninja SLUSHi Frozen Drink & Slushie Machine, 88 oz, Black, FS301",
+   "solve": "Homemade slushies and frozen cocktails usually need a blender, added ice and guesswork, and come out watery or chunky.",
+   "why": "A countertop frozen-drink machine with an 88 oz vessel that turns juice, soda, coffee or cocktails into slush without added ice, using preset programs for slush, spiked slush, frappe, milkshake and frozen juice.",
+   "q": "ninja slushi fs301 frozen drink machine",
+   "img": "images/ninja-slushi-fs301-frozen-drink-machine-black.svg",
+   "url": "https://www.amazon.com/dp/B0D2LZYQ2M?tag=stickexplains-20"
+  },
+  {
+   "id": "technivorm-moccamaster-53941-kbgv-select-polished-silver",
+   "cat": "kitchen",
+   "name": "Technivorm Moccamaster 53941 KBGV Select 10-Cup Coffee Maker, Polished Silver, 40 oz, 1.25L",
+   "solve": "Most drip coffee makers brew below proper temperature, so home coffee tastes flat compared with a cafe pour-over.",
+   "why": "A hand-built Dutch drip brewer certified by the SCA and ECBC that holds brewing temperature in the ideal range, with a half/full carafe selector for small or full 10-cup batches and a glass carafe on a hotplate.",
+   "q": "technivorm moccamaster kbgv select 53941",
+   "img": "images/technivorm-moccamaster-53941-kbgv-select-polished-silver.svg",
+   "url": "https://www.amazon.com/dp/B093DYPBYR?tag=stickexplains-20"
+  },
+  {
+   "id": "fellow-ode-gen-2-grinder-matte-black",
+   "cat": "kitchen",
+   "name": "Fellow Ode Gen 2 64mm Flat Burr Coffee Grinder, Matte Black",
+   "solve": "Pre-ground coffee goes stale fast and blade grinders chop unevenly, so pour-over brews taste muddy and inconsistent.",
+   "why": "A single-dose electric grinder with 64mm flat burrs and 31 grind settings aimed at pour-over, French press and cold brew, with anti-static technology to cut mess and a magnetic catch cup.",
+   "q": "fellow ode gen 2 coffee grinder matte black",
+   "img": "images/fellow-ode-gen-2-grinder-matte-black.svg",
+   "url": "https://www.amazon.com/dp/B0BLRMCM9Y?tag=stickexplains-20"
+  },
+  {
+   "id": "delonghi-magnifica-evo-lattecrema-ecam29084sb-silver",
+   "cat": "kitchen",
+   "name": "De'Longhi Magnifica Evo Automatic Espresso & Coffee Machine with LatteCrema, Silver (ECAM29084SB)",
+   "solve": "Cafe lattes every morning add up, but learning to grind, tamp and steam milk by hand is a hobby most people do not want.",
+   "why": "A bean-to-cup super-automatic with a built-in conical burr grinder and 7 one-touch recipes; the LatteCrema carafe froths milk automatically and stores in the fridge between drinks.",
+   "q": "delonghi magnifica evo lattecrema ecam29084sb",
+   "img": "images/delonghi-magnifica-evo-lattecrema-ecam29084sb-silver.svg",
+   "url": "https://www.amazon.com/dp/B0B38KRTV6?tag=stickexplains-20"
   }
  ]
 }
