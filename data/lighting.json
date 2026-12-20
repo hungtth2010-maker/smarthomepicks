@@ -609,6 +609,46 @@
    "q": "philips hue iris smart table lamp white",
    "img": "images/philips-hue-iris-table-lamp-white-561795.svg",
    "url": "https://www.amazon.com/dp/B08K2L89RT?tag=stickexplains-20"
+  },
+  {
+   "id": "philips-smartsleep-wake-up-light-hf3520-60",
+   "cat": "lighting",
+   "name": "Philips SmartSleep Wake-up Light, Colored Sunrise and Sunset Simulation, 5 Natural Sounds, FM Radio & Reading Lamp, Tap Snooze, HF3520/60",
+   "solve": "Dark winter mornings make a sudden phone alarm jarring, especially in bedrooms with blackout curtains. A gradual colored sunrise plus gentle sound gives a calmer wake-up without needing an app account.",
+   "why": "Colored sunrise and sunset simulation with 20 brightness settings, five natural sounds, FM radio, reading lamp and tap snooze in one bedside unit. It is a non-smart, phone-free alternative to app-based sunrise lamps already in the catalog.",
+   "q": "Philips SmartSleep wake up light HF3520 sunrise alarm",
+   "img": "images/philips-smartsleep-wake-up-light-hf3520-60.svg",
+   "url": "https://www.amazon.com/dp/B0093162RM?tag=stickexplains-20"
+  },
+  {
+   "id": "lutron-maestro-motion-sensor-switch-ms-ops2-wh",
+   "cat": "lighting",
+   "name": "Lutron Maestro Motion Sensor Light Switch, Occupancy/Vacancy Sensor, Single-Pole, No Neutral Required, 150W LED, MS-OPS2-WH, White",
+   "solve": "Bathroom, laundry and closet lights get left on, or are awkward to reach with full hands. An in-wall occupancy/vacancy sensor turns the existing fixture on and off automatically without smart bulbs or a hub.",
+   "why": "Passive-infrared sensing with adjustable 1/5/15/30-minute timeouts and occupancy or vacancy modes, rated for 150W LED/CFL in a single-pole box with no neutral required. It automates dumb fixtures that smart switches in the catalog cannot reach without wiring changes.",
+   "q": "Lutron Maestro motion sensor switch MS-OPS2-WH",
+   "img": "images/lutron-maestro-motion-sensor-switch-ms-ops2-wh.svg",
+   "url": "https://www.amazon.com/dp/B005WM3ALC?tag=stickexplains-20"
+  },
+  {
+   "id": "lutron-pico-remote-pj2-3brl-wh-l01r-white",
+   "cat": "lighting",
+   "name": "Lutron 3-Button with Raise/Lower Pico Remote for Caseta Wireless Smart Lighting Dimmer Switch, PJ2-3BRL-WH-L01R, White",
+   "solve": "Adding a second switch location normally means cutting drywall and running traveler wires. A battery Pico remote mounts on the wall or sits on a table to control an existing Caseta dimmer from bed, sofa or doorway.",
+   "why": "On/off, raise/lower and a favorite-level preset for Caseta dimmers with a CR2032 battery Lutron rates for about 10 years. It turns one Caseta switch into a 3-way setup with no new wiring.",
+   "q": "Lutron Pico remote PJ2-3BRL-WH-L01R Caseta",
+   "img": "images/lutron-pico-remote-pj2-3brl-wh-l01r-white.svg",
+   "url": "https://www.amazon.com/dp/B00KLAXFQ0?tag=stickexplains-20"
+  },
+  {
+   "id": "barrina-t5-led-shop-light-4ft-6pack-6500k",
+   "cat": "lighting",
+   "name": "Barrina 6 Pack LED T5 Integrated Single Fixture, 4FT, 2200lm, 6500K Super Bright White, 20W Utility LED Shop Light, Ceiling and Under Cabinet Light, Corded Electric with ON/Off Switch, ETL Listed",
+   "solve": "Garages, basements and workbenches often have one dim ceiling bulb and no hardwired fixture points. Six linkable 4-foot plug-in bars spread even light across benches and storage without an electrician.",
+   "why": "Each 20W bar is listed at 2200 lumens in 6500K white, linkable up to eight fixtures, with power cords, connectors and mounting clips included. It adds garage/workshop utility lighting, a type absent from the decorative smart-lighting catalog.",
+   "q": "Barrina T5 LED shop light 4ft 6 pack 6500K",
+   "img": "images/barrina-t5-led-shop-light-4ft-6pack-6500k.svg",
+   "url": "https://www.amazon.com/dp/B01HBT3BVM?tag=stickexplains-20"
   }
  ]
 }

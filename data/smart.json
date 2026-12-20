@@ -669,6 +669,66 @@
    "q": "aqara presence sensor fp300",
    "img": "images/aqara-presence-sensor-fp300-ps-s04e.svg",
    "url": "https://www.amazon.com/dp/B0FG2MD3YP?tag=stickexplains-20"
+  },
+  {
+   "id": "nanit-pro-baby-monitor-wall-mount",
+   "cat": "smart",
+   "name": "Nanit Pro Smart Baby Monitor - Camera & Wall Mount, 1080p Wi-Fi Video Camera, White",
+   "solve": "Gives parents an overhead crib view with sound, motion and cry notifications instead of a side-angle nursery camera. Two-way audio and night vision let caregivers check in from the app anywhere.",
+   "why": "The fixed overhead angle is designed for sleep tracking and a full view of the sleep space. It suits parents who want app-based monitoring rather than a dedicated parent unit.",
+   "q": "Nanit Pro baby monitor wall mount",
+   "img": "images/nanit-pro-baby-monitor-wall-mount.svg",
+   "url": "https://www.amazon.com/dp/B0FTSJQPWT?tag=stickexplains-20"
+  },
+  {
+   "id": "chargepoint-home-flex-nema-14-50-j1772",
+   "cat": "smart",
+   "name": "ChargePoint HomeFlex Level 2 EV Charger J1772, NEMA 14-50 Plug (CPH50-NEMA14-50-L23)",
+   "solve": "Lets EV owners charge at home overnight from an existing 240V outlet instead of relying on public charging. App scheduling helps shift charging to preferred times and track sessions.",
+   "why": "It is a plug-in Level 2 option for homes that already have a suitable 14-50 receptacle. The ChargePoint app adds scheduling and reminders beyond a basic charging cord.",
+   "q": "ChargePoint Home Flex NEMA 14-50 J1772",
+   "img": "images/chargepoint-home-flex-nema-14-50-j1772.svg",
+   "url": "https://www.amazon.com/dp/B07WXZDHGV?tag=stickexplains-20"
+  },
+  {
+   "id": "skylight-calendar-2-15-classic-white",
+   "cat": "smart",
+   "name": "Skylight Calendar 2 15-inch Touchscreen Digital Calendar, Classic White, Wall Mount Included (152EB)",
+   "solve": "Puts family schedules, chores and lists on one shared kitchen screen instead of scattered phone calendars. Family members can check the week and tick off chores in one place.",
+   "why": "A dedicated wall planner is easier for children and grandparents to read than a phone app. The touchscreen, wall mount and stand suit kitchen or hallway placement.",
+   "q": "Skylight Calendar 2 15 inch Classic White",
+   "img": "images/skylight-calendar-2-15-classic-white.svg",
+   "url": "https://www.amazon.com/dp/B0G618GK4S?tag=stickexplains-20"
+  },
+  {
+   "id": "withings-bpm-connect-wpm05",
+   "cat": "smart",
+   "name": "Withings BPM Connect Wi-Fi Smart Blood Pressure Monitor, Integrated Cuff (WPM05)",
+   "solve": "Records blood pressure and heart rate at home and syncs readings to the Withings app instead of relying on handwritten logs. The integrated cuff removes the separate console and tube.",
+   "why": "Automatic syncing makes long-term trends and sharing reports easier for households tracking readings over time. Its compact one-piece design also travels better than a tabletop monitor.",
+   "q": "Withings BPM Connect WPM05 WiFi",
+   "img": "images/withings-bpm-connect-wpm05.svg",
+   "url": "https://www.amazon.com/dp/B07SJV1HNR?tag=stickexplains-20"
+  },
+  {
+   "id": "aura-carver-black-mat-10-1",
+   "cat": "smart",
+   "name": "Aura Carver 10.1-inch WiFi Digital Picture Frame, Black Mat (AFM900-BLK)",
+   "solve": "Lets family members send photos and short videos directly to a frame at home instead of leaving pictures buried in phone camera rolls. Unlimited storage avoids a photo-plan subscription.",
+   "why": "It is especially suited to gifting grandparents a frame the family can keep updating remotely. The matted black finish looks more like a traditional picture frame than a tablet.",
+   "q": "Aura Carver Black Mat digital frame",
+   "img": "images/aura-carver-black-mat-10-1.svg",
+   "url": "https://www.amazon.com/dp/B0GMKR3PJ7?tag=stickexplains-20"
+  },
+  {
+   "id": "sureflap-microchip-pet-door-connect-no-hub",
+   "cat": "smart",
+   "name": "SureFlap Microchip Pet Door Connect Without Hub, White, 6 3/4 x 7 Inch Flap (iMPDWT)",
+   "solve": "Lets registered large cats and small dogs enter by microchip while keeping unregistered animals out. With the separate hub, owners can use app control, curfew timing and activity notifications.",
+   "why": "Microchip entry avoids relying on a collar key that can be lost. The larger opening suits pets too big for a standard cat flap.",
+   "q": "SureFlap Microchip Pet Door Connect hub",
+   "img": "images/sureflap-microchip-pet-door-connect-no-hub.svg",
+   "url": "https://www.amazon.com/dp/B071PDLN8L?tag=stickexplains-20"
   }
  ]
 }

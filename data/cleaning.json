@@ -579,6 +579,56 @@
    "q": "dyson v12 detect slim cordless vacuum",
    "img": "images/dyson-v12-detect-slim-cordless-vacuum-sv30.svg",
    "url": "https://www.amazon.com/dp/B0B4X3H4MZ?tag=stickexplains-20"
+  },
+  {
+   "id": "uproot-cleaner-pro-pet-hair-remover-single",
+   "cat": "cleaning",
+   "name": "Uproot Cleaner Pro Pet Hair Removal Tool, Single, Multi-Fabric Edge and Carpet Rake by Uproot Clean",
+   "solve": "Pet hair woven into couches, rugs, cat towers and car carpet that rollers and vacuums slide over. The rigid metal-edge rake scrapes embedded fur to the surface with no batteries or refills.",
+   "why": "Reusable handheld rake with a multi-fabric metal edge for embedded hair on non-knit upholstery, low-pile carpet and trunks; no adhesive sheets, batteries or replacement parts.",
+   "q": "Uproot Cleaner Pro pet hair remover",
+   "img": "images/uproot-cleaner-pro-pet-hair-remover-single.svg",
+   "url": "https://www.amazon.com/dp/B09LNX88YK?tag=stickexplains-20"
+  },
+  {
+   "id": "dyson-washg1-wet-cleaner-matte-black-ultra-blue",
+   "cat": "cleaning",
+   "name": "Dyson WashG1 Wet Cleaner, Matte Black/Ultra Blue",
+   "solve": "Large tile, vinyl, laminate and sealed-wood floors with wet spills and dried stains. Twin counter-rotating microfiber rollers wash with clean water while separating solid debris from dirty water.",
+   "why": "Cordless dedicated wet floor cleaner with double rollers, three hydration levels plus Max, self-clean cycle on the dock, and separate debris tray and dirty-water tank for hygienic emptying.",
+   "q": "Dyson WashG1 wet floor cleaner",
+   "img": "images/dyson-washg1-wet-cleaner-matte-black-ultra-blue.svg",
+   "url": "https://www.amazon.com/dp/B0CXZZSG5B?tag=stickexplains-20"
+  },
+  {
+   "id": "westinghouse-epx3500-electric-pressure-washer-2500-max-psi",
+   "cat": "cleaning",
+   "name": "Westinghouse ePX3500 Electric Pressure Washer, 2500 Max PSI 1.76 Max GPM with Anti-Tipping Technology, Onboard Soap Tank, Pro-Style Steel Wand, 5-Nozzle Set",
+   "solve": "Driveways, patios, fences, siding and cars that need more force than a garden hose without a gas engine. The compact anti-tip cube rolls on four locking casters and stores in a small footprint.",
+   "why": "Corded electric washer with 25 ft braided hose, extendable steel wand, five quick-connect nozzles including turbo and soap, 20 oz onboard soap tank and total-stop pump.",
+   "q": "Westinghouse ePX3500 electric pressure washer",
+   "img": "images/westinghouse-epx3500-electric-pressure-washer-2500-max-psi.svg",
+   "url": "https://www.amazon.com/dp/B0BVGSX46M?tag=stickexplains-20"
+  },
+  {
+   "id": "vacmaster-vom205p-1101-2-5-gallon-wall-mount-wet-dry-vacuum",
+   "cat": "cleaning",
+   "name": "Vacmaster 2.5-Gallon 2 Peak HP Wall Mountable Wet/Dry Vacuum, Red (VOM205P 1101)",
+   "solve": "Garage, workbench and car cleanups in tight spaces where a full-size shop vac has nowhere to live. It hangs on a wall bracket or lifts off as a light portable for wet and dry messes.",
+   "why": "Lightweight corded wet/dry vac with 14 ft cleaning reach, on-board hose/cord/accessory storage and six accessories including crevice and utility tools for corners and car interiors.",
+   "q": "Vacmaster VOM205P wall mount wet dry vacuum",
+   "img": "images/vacmaster-vom205p-1101-2-5-gallon-wall-mount-wet-dry-vacuum.svg",
+   "url": "https://www.amazon.com/dp/B08D646L23?tag=stickexplains-20"
+  },
+  {
+   "id": "hoover-cleanslate-plus-fh14050-portable-spot-cleaner-white",
+   "cat": "cleaning",
+   "name": "Hoover CleanSlate Plus Portable Carpet and Upholstery Spot Cleaner, White (FH14050)",
+   "solve": "Pet accidents, sofa spills, stair treads and car-seat stains too wet for blotting but too small for a full-size extractor. Spray, scrub and suction lift dirty water into a separate recovery tank.",
+   "why": "Portable dual-tank spot extractor with 7-inch WidePath tool, TightSpot tool and hose-rinse accessory to flush the hose before storage, sized for stairs, upholstery and auto interiors.",
+   "q": "Hoover CleanSlate Plus FH14050 spot cleaner",
+   "img": "images/hoover-cleanslate-plus-fh14050-portable-spot-cleaner-white.svg",
+   "url": "https://www.amazon.com/dp/B098JYFGWS?tag=stickexplains-20"
   }
  ]
 }

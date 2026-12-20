@@ -489,6 +489,56 @@
    "q": "JBL PartyBox Encore Essential",
    "img": "images/jbl-partybox-encore-essential-black.svg",
    "url": "https://www.amazon.com/dp/B09VMPBBY5?tag=stickexplains-20"
+  },
+  {
+   "id": "sennheiser-rs-175-rf-tv-headphones-black",
+   "cat": "entertainment",
+   "name": "Sennheiser RS 175 RF Wireless Headphones for TV with Bass Boost and Surround Sound Modes, Black",
+   "solve": "Lets one person hear TV dialogue clearly at their own volume late at night without disturbing the room. The dedicated RF transmitter avoids Bluetooth lip-sync lag and doubles as a charging dock.",
+   "why": "A proven dedicated TV-listening system with up to 18-hour battery, long RF range, bass boost and virtual surround modes. It solves a real shared-home problem better than generic Bluetooth headphones.",
+   "q": "Sennheiser RS 175 wireless TV headphones",
+   "img": "images/sennheiser-rs-175-rf-tv-headphones-black.svg",
+   "url": "https://www.amazon.com/dp/B00SLUI5SA?tag=stickexplains-20"
+  },
+  {
+   "id": "mantelmount-mm540-pull-down-tv-mount",
+   "cat": "entertainment",
+   "name": "MantelMount MM540 Above Fireplace Pull Down TV Mount for 44-80 Inch TVs up to 90 lbs, Black",
+   "solve": "Fixes neck strain from a TV mounted too high above a fireplace by pulling the screen down to eye level for watching, then pushing it back up. Heat-sensing handles warn when the fireplace area is too hot for electronics.",
+   "why": "The category-defining pull-down mount with 27-inch vertical travel, tilt and swivel, auto-straightening and paintable covers. Distinct from a fixed/articulating wall mount because it changes viewing height.",
+   "q": "MantelMount MM540 pull down TV mount fireplace",
+   "img": "images/mantelmount-mm540-pull-down-tv-mount.svg",
+   "url": "https://www.amazon.com/dp/B01N5JMX8G?tag=stickexplains-20"
+  },
+  {
+   "id": "sony-wh-1000xm5-black-noise-cancelling-headphones",
+   "cat": "entertainment",
+   "name": "Sony WH-1000XM5 Premium Noise Canceling Headphones, Auto NC Optimizer, 30-Hour Battery, Alexa Voice Control, Black",
+   "solve": "Cuts household, travel and office noise so movies, music and calls stay clear without turning the volume up. Multipoint Bluetooth and up to 30 hours of battery make one pair work across TV, laptop and phone.",
+   "why": "A flagship noise-cancelling headphone with strong call quality, LDAC support, touch controls and a carry case. It is a different model/brand from the Bose headphones already in the catalog.",
+   "q": "Sony WH-1000XM5 black noise cancelling headphones",
+   "img": "images/sony-wh-1000xm5-black-noise-cancelling-headphones.svg",
+   "url": "https://www.amazon.com/dp/B09XS7JWHH?tag=stickexplains-20"
+  },
+  {
+   "id": "denon-avr-x1800h-7-2-av-receiver-black",
+   "cat": "entertainment",
+   "name": "Denon AVR-X1800H 7.2 Channel AV Receiver, 80W per Channel, HEOS, Wi-Fi and Bluetooth, Black (AVRX1800HBKE3)",
+   "solve": "Turns separate speakers, TV, streamer and game console into one proper home-theater system with Dolby Atmos/DTS:X and single-remote HDMI switching. Audyssey room correction helps dialogue and bass sound right in a real living room.",
+   "why": "A strong first real surround receiver: 7.2 or 5.2.2 Atmos, 8K HDMI with 4K/120 gaming support, eARC, AirPlay 2 and HEOS multiroom streaming. No AV receiver is in the existing catalog.",
+   "q": "Denon AVR-X1800H 7.2 receiver Dolby Atmos HEOS",
+   "img": "images/denon-avr-x1800h-7-2-av-receiver-black.svg",
+   "url": "https://www.amazon.com/dp/B0CFWQP9MC?tag=stickexplains-20"
+  },
+  {
+   "id": "mohu-leaf-50-amplified-indoor-antenna-mh-110584",
+   "cat": "entertainment",
+   "name": "Mohu Leaf 50 Original Paper-Thin Indoor TV Antenna, UHF VHF, 60-Mile Range, Multi-Directional, with 12 ft Cable and Jolt Switch Amplifier (MH-110584)",
+   "solve": "Gets free local broadcast channels for news, sports and network shows without a cable subscription, in a paper-thin panel that can hide on a wall or behind a TV. The switchable Jolt amplifier helps weaker suburban signals and can be turned off near towers.",
+   "why": "The classic flat indoor antenna: reversible black/white paintable panel, UHF/Hi-VHF reception and detachable cable for better placement. A practical cord-cutting staple not yet in the catalog.",
+   "q": "Mohu Leaf 50 amplified indoor TV antenna MH-110584",
+   "img": "images/mohu-leaf-50-amplified-indoor-antenna-mh-110584.svg",
+   "url": "https://www.amazon.com/dp/B00APPDX86?tag=stickexplains-20"
   }
  ]
 }

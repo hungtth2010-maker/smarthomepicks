@@ -409,6 +409,56 @@
    "q": "Wahl lithium ion all in one beard trimmer Amazon",
    "img": "images/wahl-lithium-ion-all-in-one-trimmer.svg",
    "url": "https://www.amazon.com/dp/B001GQ3GEY?tag=stickexplains-20"
+  },
+  {
+   "id": "leviton-dhs05-1lw-humidity-sensor-switch-white",
+   "cat": "bathroom",
+   "name": "Leviton Humidity Sensor Switch for Bathroom Exhaust Fan, 1/4 HP, Single Pole, DHS05-1LW, White",
+   "solve": "Bathroom fans get forgotten after showers, leaving moisture that feeds mold and mildew. This switch senses humidity and runs the existing exhaust fan automatically, then shuts it off.",
+   "why": "A cheap retrofit that makes any existing bath fan automatic without replacing the fan. Adjustable humidity/run-time settings and no-neutral-required wiring suit older bathrooms.",
+   "q": "Leviton DHS05 humidity sensor fan switch",
+   "img": "images/leviton-dhs05-1lw-humidity-sensor-switch-white.svg",
+   "url": "https://www.amazon.com/dp/B0BG6243G7?tag=stickexplains-20"
+  },
+  {
+   "id": "brondell-lumawarm-l60-ew-heated-seat-white",
+   "cat": "bathroom",
+   "name": "Brondell L60-EW LumaWarm Heated Nightlight Elongated Toilet Seat, White",
+   "solve": "Cold toilet seats and blinding overhead lights make night-time bathroom trips miserable. This seat adds three heat levels plus a blue LED nightlight in one replacement seat.",
+   "why": "Heated-seat comfort without paying for a full bidet seat or plumbing changes. Gentle-close lid and built-in controls keep it simple for guests and kids.",
+   "q": "Brondell LumaWarm heated toilet seat elongated",
+   "img": "images/brondell-lumawarm-l60-ew-heated-seat-white.svg",
+   "url": "https://www.amazon.com/dp/B008Q6EN0I?tag=stickexplains-20"
+  },
+  {
+   "id": "amba-rwh-cb-radiant-curved-towel-warmer-brushed",
+   "cat": "bathroom",
+   "name": "Amba RWH-CB Radiant Hardwired Plug-in Combo Curved 10 Bar Towel Warmer, Brushed Stainless Steel",
+   "solve": "Towels stay damp and musty between showers in humid bathrooms. The heated bars warm towels and help them dry fully between uses, cutting laundry frequency.",
+   "why": "A specialist-brand stainless rack that dries as well as warms, unlike bucket warmers. Plug-in now or hardwire later gives remodel flexibility.",
+   "q": "Amba Radiant heated towel rack curved brushed",
+   "img": "images/amba-rwh-cb-radiant-curved-towel-warmer-brushed.svg",
+   "url": "https://www.amazon.com/dp/B00B4UC3EQ?tag=stickexplains-20"
+  },
+  {
+   "id": "brondell-cleanspa-advanced-csa-35-handheld-bidet",
+   "cat": "bathroom",
+   "name": "Brondell CleanSpa Advanced CSA-35 Hand Held Bidet Sprayer, Polished Chrome",
+   "solve": "Fixed bidet attachments cannot aim where needed and do not help rinse the bowl or cloth diapers. This handheld sprayer gives thumb-controlled pressure and direction with no electricity.",
+   "why": "Precise, aimable rinsing that also works as a diaper/bowl sprayer, at attachment-level cost. Metal hose and brass-core T-valve address the usual leak points.",
+   "q": "Brondell CleanSpa Advanced handheld bidet sprayer",
+   "img": "images/brondell-cleanspa-advanced-csa-35-handheld-bidet.svg",
+   "url": "https://www.amazon.com/dp/B077PMM9NC?tag=stickexplains-20"
+  },
+  {
+   "id": "panasonic-whisperwarm-fv-0511vh1-fan-heater",
+   "cat": "bathroom",
+   "name": "Panasonic WhisperWarm DC Ceiling Mount Bathroom Exhaust Fan with Heater, 50-80-110 CFM, FV-0511VH1",
+   "solve": "Small bathrooms are freezing in winter and steam up fast, but a space heater on the floor is a hazard. This ceiling unit exhausts moisture and adds instant 1600W PTC heat from above.",
+   "why": "Ventilation and heat in one quiet DC fixture solves the cold-and-steamy bathroom without floor space. Pick-A-Flow 50/80/110 CFM lets the installer size it to the room.",
+   "q": "Panasonic WhisperWarm bathroom fan heater",
+   "img": "images/panasonic-whisperwarm-fv-0511vh1-fan-heater.svg",
+   "url": "https://www.amazon.com/dp/B00TO9IKVO?tag=stickexplains-20"
   }
  ]
 }

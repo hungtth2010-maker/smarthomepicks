@@ -759,6 +759,46 @@
    "q": "arlo video doorbell 2k 2nd gen avd4001",
    "img": "images/arlo-video-doorbell-2k-2nd-gen-avd4001.svg",
    "url": "https://www.amazon.com/dp/B0C683F516?tag=stickexplains-20"
+  },
+  {
+   "id": "aqara-smart-lock-u200-black-el-d02e",
+   "cat": "security",
+   "name": "Aqara Smart Lock U200 Retrofit Fingerprint Keypad Lock, Matter over Thread, Apple Home Key, Black (EL-D02E)",
+   "solve": "Adds fingerprint, PIN, Apple Home Key and app entry without replacing the existing deadbolt cylinder or keys. It suits renters and doors where changing exterior hardware is not wanted.",
+   "why": "A retrofit lock is distinct from the catalog's full replacement deadbolts, and Matter over Thread plus Apple Home Key gives it a clear modern-ecosystem angle.",
+   "q": "Aqara U200 retrofit fingerprint lock",
+   "img": "images/aqara-smart-lock-u200-black-el-d02e.svg",
+   "url": "https://www.amazon.com/dp/B0D1C75J4F?tag=stickexplains-20"
+  },
+  {
+   "id": "philips-hue-outdoor-motion-sensor-570985",
+   "cat": "security",
+   "name": "Philips Hue Outdoor Motion Sensor, 1-Pack, Black (570985)",
+   "solve": "Detects outdoor movement and dusk so Hue porch, path or driveway lights turn on only when someone approaches after dark. This removes the need to leave security lighting on all night.",
+   "why": "It fills the outdoor motion-trigger gap for the many Hue lights already in the catalog and supports a lights-as-deterrent security story.",
+   "q": "Hue outdoor motion sensor",
+   "img": "images/philips-hue-outdoor-motion-sensor-570985.svg",
+   "url": "https://www.amazon.com/dp/B09KNP7ZTQ?tag=stickexplains-20"
+  },
+  {
+   "id": "reolink-rlc-823s1-4k-ptz-poe",
+   "cat": "security",
+   "name": "REOLINK RLC-823S1 4K PoE PTZ Outdoor Security Camera, 360 Pan, 90 Tilt, 5X Optical Zoom, White",
+   "solve": "One wired camera can pan 360 degrees, tilt, auto-track people or vehicles and zoom optically across a yard or driveway. PoE carries power and data on one Ethernet cable for continuous recording setups.",
+   "why": "It is a true 360-degree PTZ PoE model, distinct from the catalog's fixed Reolink PoE, solar Argus and TrackMix WiFi cameras.",
+   "q": "Reolink 823S1 4K PTZ PoE",
+   "img": "images/reolink-rlc-823s1-4k-ptz-poe.svg",
+   "url": "https://www.amazon.com/dp/B0CRRSNWTK?tag=stickexplains-20"
+  },
+  {
+   "id": "chamberlain-myq-video-keypad-vkp1-white",
+   "cat": "security",
+   "name": "Chamberlain myQ Smart Garage Door Video Keypad, Wide-Angle Camera, White (VKP1-MYQ)",
+   "solve": "Combines a garage PIN pad with a wide-angle camera so owners can see who used a code at the garage entrance. Unique PINs can be assigned to family, guests or service providers instead of sharing one code.",
+   "why": "Garage access with video and per-person PINs is a different security use case from the catalog's garage controller and front-door doorbells.",
+   "q": "myQ garage video keypad",
+   "img": "images/chamberlain-myq-video-keypad-vkp1-white.svg",
+   "url": "https://www.amazon.com/dp/B0C386N52S?tag=stickexplains-20"
   }
  ]
 }

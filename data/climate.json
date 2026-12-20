@@ -689,6 +689,46 @@
    "q": "shark turboblade cool heat tower fan heater th202",
    "img": "images/shark-turboblade-cool-heat-th202-charcoal.svg",
    "url": "https://www.amazon.com/dp/B0FM9CR2RF?tag=stickexplains-20"
+  },
+  {
+   "id": "lasko-754200-ceramic-heater-silver",
+   "cat": "climate",
+   "name": "Lasko Desktop Electric Ceramic Space Heater with Adjustable Thermostat, 2 Heat Settings and Fan Only Mode, 9.2 Inches, Silver (754200)",
+   "solve": "Adds quick personal heat at a desk or bedside without heating the whole home. Manual thermostat and fan-only mode make it simple to move between rooms.",
+   "why": "A compact, long-running budget heater fills a personal-heating gap distinct from the catalog's Dreo and De'Longhi heaters. Its simple knob controls suit offices, dorms, and small rooms.",
+   "q": "Lasko 754200 ceramic space heater",
+   "img": "images/lasko-754200-ceramic-heater-silver.svg",
+   "url": "https://www.amazon.com/dp/B000TKDQ5C?tag=stickexplains-20"
+  },
+  {
+   "id": "pure-enrichment-mistaire-pehumidif-blue-white",
+   "cat": "climate",
+   "name": "Pure Enrichment MistAire Ultrasonic Cool Mist Humidifier, Blue and White (PEHUMIDIF)",
+   "solve": "Relieves dry bedroom, nursery, or office air with cool mist and auto shut-off. The directional nozzle helps aim humidity toward a bed, desk, or plants.",
+   "why": "It is a simpler, smaller cool-mist option than the catalog's large smart Levoit, Dreo, and Govee humidifiers. That makes it a good entry-level bedroom pick.",
+   "q": "Pure Enrichment MistAire humidifier PEHUMIDIF",
+   "img": "images/pure-enrichment-mistaire-pehumidif-blue-white.svg",
+   "url": "https://www.amazon.com/dp/B013IJPTFK?tag=stickexplains-20"
+  },
+  {
+   "id": "honeywell-hpa5300b-allergen-plus-black",
+   "cat": "climate",
+   "name": "Honeywell Allergen Plus InSight HEPA Air Purifier for Extra-Large Rooms up to 500 Sq Ft, Black (HPA5300B)",
+   "solve": "Filters dust, pollen, pet dander, and smoke particles in a large living room or open bedroom. Its air-quality indicator and auto mode reduce manual speed changes.",
+   "why": "It adds a non-app, sensor-led large-room HEPA option from Honeywell, distinct from the catalog's smart Levoit, Blueair, Coway, and Shark purifiers. The at-a-glance display is easy to read across a room.",
+   "q": "Honeywell HPA5300B HEPA air purifier",
+   "img": "images/honeywell-hpa5300b-allergen-plus-black.svg",
+   "url": "https://www.amazon.com/dp/B0925HB662?tag=stickexplains-20"
+  },
+  {
+   "id": "qingping-air-monitor-lite-cgdn1",
+   "cat": "climate",
+   "name": "Qingping Air Monitor Lite Wi-Fi Indoor Air Quality Meter, Apple HomeKit Compatible, CO2/PM2.5/PM10/Temperature/Humidity (CGDN1)",
+   "solve": "Shows when a room needs ventilation by tracking CO2 alongside PM2.5, PM10, temperature, and humidity. The desktop display makes stale-air buildup visible at a glance.",
+   "why": "It adds a compact HomeKit CO2 and particle monitor distinct from the catalog's Airthings, Amazon, Govee, and SwitchBot monitors. The retro desktop display fits a desk or nightstand.",
+   "q": "Qingping Air Monitor Lite CGDN1 CO2",
+   "img": "images/qingping-air-monitor-lite-cgdn1.svg",
+   "url": "https://www.amazon.com/dp/B092HK4BB1?tag=stickexplains-20"
   }
  ]
 }
