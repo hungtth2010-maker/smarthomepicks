@@ -509,6 +509,56 @@
    "q": "Fanttik X8 APEX tire inflator Mechanical Gray",
    "img": "images/fanttik-x8-apex-tire-inflator-mechanical-gray.svg",
    "url": "https://www.amazon.com/dp/B0F191R1LZ?tag=stickexplains-20"
+  },
+  {
+   "id": "iliving-hybrid-solar-attic-fan-14in-ilg8sf301",
+   "cat": "outdoor",
+   "name": "iLIVING HYBRID Ready Smart Thermostat Solar Roof Attic Exhaust Fan, 14-Inch, 40-Watt, 1150 CFM, Black (ILG8SF301)",
+   "solve": "Attics and roof spaces trap heat that makes upper rooms uncomfortable and forces cooling systems to work harder. This roof-mounted fan uses its own adjustable 40W solar panel and a smart thermostat to exhaust hot air when temperatures rise, with no wiring needed for solar-only operation.",
+   "why": "The adjustable panel angle and wide thermostat range give more control than fixed-preset solar attic fans. Its IP68 brushless motor and hybrid-ready design (optional AC/DC adapter sold separately) suit rooftop exposure and possible day-and-night running.",
+   "q": "iLIVING hybrid ready smart thermostat solar roof attic exhaust fan 14 inch 40 watt",
+   "img": "images/iliving-hybrid-solar-attic-fan-14in-ilg8sf301.svg",
+   "url": "https://www.amazon.com/dp/B07HDLHT38?tag=stickexplains-20"
+  },
+  {
+   "id": "orbit-yard-enforcer-motion-sprinkler-62100",
+   "cat": "outdoor",
+   "name": "Orbit Yard Enforcer Motion-Activated Sprinkler 62100",
+   "solve": "Deer, rabbits, cats and other animals can strip gardens and flowerbeds overnight despite repellent sprays. This hose-fed sprinkler detects heat and motion up to 40 feet away across a 120-degree arc and fires a short burst of water to startle animals away without harming them.",
+   "why": "Day, night or 24-hour modes let it guard when pests actually visit instead of firing at people all day. A flow-through outlet allows chaining additional sprinklers, and the built-in 30-minute cycle doubles as timed watering.",
+   "q": "Orbit Yard Enforcer motion activated sprinkler 62100",
+   "img": "images/orbit-yard-enforcer-motion-sprinkler-62100.svg",
+   "url": "https://www.amazon.com/dp/B009F1R0GC?tag=stickexplains-20"
+  },
+  {
+   "id": "ecowitt-wh51-soil-moisture-sensor-wh51b",
+   "cat": "outdoor",
+   "name": "ECOWITT WH51 Soil Moisture Sensor Soil Humidity Tester - Accessory Only, Can Not Be Used Alone (WH51B, 915 MHz)",
+   "solve": "Gardeners often water on a schedule while beds, lawn zones and pots dry out at very different rates, wasting water or stressing plants. This leave-in probe reports soil moisture about every 70 seconds to a compatible Ecowitt gateway so watering can follow actual soil conditions and trends.",
+   "why": "Its IP66 rating suits permanent outdoor placement in beds, lawns and pots, and one gateway can track multiple zones with separate sensors. Trend graphs and alerts through the gateway make dry thresholds per bed easy to set instead of guessing.",
+   "q": "Ecowitt WH51 soil moisture sensor accessory only",
+   "img": "images/ecowitt-wh51-soil-moisture-sensor-wh51b.svg",
+   "url": "https://www.amazon.com/dp/B07JM621R3?tag=stickexplains-20"
+  },
+  {
+   "id": "ego-power-21in-snow-blower-snt2112-kit",
+   "cat": "outdoor",
+   "name": "EGO POWER+ 21-Inch Electric Snow Blower, Cordless Steel Auger, Includes (2) 56V 5.0Ah Batteries and Dual Port Charger (SNT2112)",
+   "solve": "Shoveling a driveway after every storm is slow and hard on the back, while gas snow blowers bring fuel, fumes and carburetor maintenance. This cordless 21-inch blower with a steel auger clears paved driveways and walkways using two included 56V batteries, with no gas or pull cord.",
+   "why": "The steel auger handles heavier, wetter snow and plow ridges better than rubber-auger models in its class. Included batteries and a dual-port charger make it ready out of the box, and the packs also fit other EGO 56V tools.",
+   "q": "EGO Power 21 inch electric snow blower steel auger two 56V batteries SNT2112",
+   "img": "images/ego-power-21in-snow-blower-snt2112-kit.svg",
+   "url": "https://www.amazon.com/dp/B09FQ2WSKK?tag=stickexplains-20"
+  },
+  {
+   "id": "mr-heater-portable-buddy-mh9bx-f232000",
+   "cat": "outdoor",
+   "name": "Mr. Heater 9,000 BTU Portable Buddy Radiant Propane Heater (MH9BX, F232000)",
+   "solve": "Patios, garages, tents and work areas without an outlet stay cold, and electric heaters cannot help where there is no power. This portable propane radiant heater provides 4,000 or 9,000 BTU of close-range warmth with no plug or electricity required.",
+   "why": "Radiant heat warms people and objects directly, so it works for a seating area, workshop bench or campsite rather than heating open air. Its compact, carry-anywhere format also serves as backup warmth during power outages when used per the manual.",
+   "q": "Mr Heater Portable Buddy 9000 BTU radiant propane heater MH9BX",
+   "img": "images/mr-heater-portable-buddy-mh9bx-f232000.svg",
+   "url": "https://www.amazon.com/dp/B002G51BZU?tag=stickexplains-20"
   }
  ]
 }

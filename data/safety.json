@@ -459,6 +459,66 @@
    "q": "Roving Cove HeftyFit corner protector stone grey",
    "img": "images/roving-cove-heftyfit-corner-protector-4pack-stone-grey.svg",
    "url": "https://www.amazon.com/dp/B0FLZC8L5B?tag=stickexplains-20"
+  },
+  {
+   "id": "roloway-fireproof-document-bag-lock-17in-black",
+   "cat": "safety",
+   "name": "ROLOWAY Fireproof Document Bag with Lock, 17 x 11.8 x 5 Inch, Black (RW-FDB-03)",
+   "solve": "Passports, deeds and backup drives are often scattered when an emergency forces a fast exit. This organizer keeps documents and small valuables together in one grab-and-go, heat- and water-resistant bag.",
+   "why": "Internal pockets separate files, cards, cash and drives instead of one loose pile. The combination lock and handles suit both safe storage and evacuation.",
+   "q": "ROLOWAY fireproof document bag with lock 17 inch",
+   "img": "images/roloway-fireproof-document-bag-lock-17in-black.svg",
+   "url": "https://www.amazon.com/dp/B09193TRRT?tag=stickexplains-20"
+  },
+  {
+   "id": "sabre-personal-alarm-key-ring-pa01-black",
+   "cat": "safety",
+   "name": "SABRE Personal Alarm with Key Ring, 120dB, Black (PA-01)",
+   "solve": "Walking to a car or transit stop alone, calling for help may not be fast or loud enough. Pulling this key-ring pin sounds a 120dB siren to attract attention and deter a threat.",
+   "why": "It rides on keys or a bag, so it is present without planning. Reinserting the pin stops the alarm for repeated use.",
+   "q": "SABRE personal alarm key ring 120dB",
+   "img": "images/sabre-personal-alarm-key-ring-pa01-black.svg",
+   "url": "https://www.amazon.com/dp/B00BD4YVXY?tag=stickexplains-20"
+  },
+  {
+   "id": "kidde-heat-detector-hd135f-hardwired",
+   "cat": "safety",
+   "name": "Kidde Heat Detector, Hardwired with Battery Backup & 2 LEDs, Interconnect Capability, Ideal for Garages (HD135F)",
+   "solve": "Garages and dusty spaces can false-alarm smoke detectors, leaving them unprotected. This heat alarm responds to temperatures above 135 degrees F instead of smoke.",
+   "why": "Interconnection lets a garage heat alarm sound through compatible Kidde alarms in the house. Battery backup keeps it working during a power outage.",
+   "q": "Kidde heat detector HD135F hardwired garage",
+   "img": "images/kidde-heat-detector-hd135f-hardwired.svg",
+   "url": "https://www.amazon.com/dp/B000P4YY8K?tag=stickexplains-20"
+  },
+  {
+   "id": "lifevac-home-kit-choking-rescue",
+   "cat": "safety",
+   "name": "LifeVac Home Kit - Portable Suction Rescue Device, First Aid Kit for Kids and Adults, Portable Airway Suction Device for Children and Adults",
+   "solve": "A choking emergency can leave a household with no backup if back blows and abdominal thrusts do not clear the obstruction. This non-powered suction kit gives families a second-line airway-clearance option with adult, pediatric, and practice masks.",
+   "why": "It covers children and adults in one kit and needs no batteries or power, so it can sit ready in a kitchen drawer. The included practice mask lets the household rehearse mask placement before an emergency.",
+   "q": "LifeVac Home Kit portable suction choking rescue device",
+   "img": "images/lifevac-home-kit-choking-rescue.svg",
+   "url": "https://www.amazon.com/dp/B017J293OU?tag=stickexplains-20"
+  },
+  {
+   "id": "temp-stick-wifi-temp-humidity-black",
+   "cat": "safety",
+   "name": "Temp Stick Remote WiFi Temperature & Humidity Sensor, Black (TEMPSTICK-TH-K-FBA)",
+   "solve": "A furnace failure, frozen-pipe risk, or warming freezer often goes unnoticed until damage or food loss has already happened, especially in a second home or basement. This battery-powered Wi-Fi sensor monitors temperature and humidity around the clock and sends text, app, and email alerts when conditions cross set thresholds.",
+   "why": "It connects directly to Wi-Fi with no hub and no subscription, and logs data even through temporary connection loss. Alerts can go to multiple people, which suits vacation homes, rentals, and checking on a parent's house.",
+   "q": "Temp Stick remote WiFi temperature humidity sensor no subscription",
+   "img": "images/temp-stick-wifi-temp-humidity-black.svg",
+   "url": "https://www.amazon.com/dp/B01HH7YD2Y?tag=stickexplains-20"
+  },
+  {
+   "id": "eaton-chspt2ultra-whole-house-surge",
+   "cat": "safety",
+   "name": "Eaton CHSPT2ULTRA Ultimate Surge Protection 3rd Edition",
+   "solve": "Plug-in strips only protect what is plugged into them, leaving hardwired appliances, HVAC controls, and everything else exposed to surges entering at the panel. This Type 2 surge protective device mounts at the load center to help guard the whole home's 120/240V circuits, with LED status indicators showing protection is active.",
+   "why": "It connects to any manufacturer's load center rather than only Eaton panels, and its indoor/outdoor enclosure fits beside most panels. Two green status LEDs make it easy to see at a glance whether protection is still working.",
+   "q": "Eaton CHSPT2ULTRA whole house surge protector Type 2",
+   "img": "images/eaton-chspt2ultra-whole-house-surge.svg",
+   "url": "https://www.amazon.com/dp/B01AQAKRSS?tag=stickexplains-20"
   }
  ]
 }

@@ -402,6 +402,66 @@
    "q": "grandmas secret spot remover 2 oz pack of 2",
    "img": "images/grandmas-secret-spot-remover-2oz-pack-of-2.svg",
    "url": "https://www.amazon.com/dp/B00V3T7A6E?tag=stickexplains-20"
+  },
+  {
+   "id": "20-mule-team-borax-65oz",
+   "cat": "laundry",
+   "name": "Borax 20 Mule Team Detergent Booster, 65 Oz. (4LB), Unscented",
+   "solve": "Detergent alone can leave stains and odors behind in hard-working loads. A measured scoop of borax in the drum or a pre-soak boosts cleaning and helps neutralize laundry odors.",
+   "why": "It is a long-standing, single-ingredient laundry booster that also works for household cleaning. The 65 oz box suits regular use without scented additives.",
+   "q": "20 Mule Team Borax detergent booster 65 oz",
+   "img": "images/20-mule-team-borax-65oz.svg",
+   "url": "https://www.amazon.com/dp/B0722VPZHQ?tag=stickexplains-20"
+  },
+  {
+   "id": "oxiclean-versatile-stain-remover-3lb",
+   "cat": "laundry",
+   "name": "OxiClean Versatile Stain Remover Powder, 3 lb",
+   "solve": "Set-in food, sweat and dirt stains often survive a normal wash. This oxygen-based powder can be added in-wash or used as a pre-soak to help lift stains from washable fabrics.",
+   "why": "It covers both laundry and around-the-home stain jobs in one tub. The color-safe, chlorine-free formula fits mixed household loads when label directions are followed.",
+   "q": "OxiClean Versatile Stain Remover powder 3 lb",
+   "img": "images/oxiclean-versatile-stain-remover-3lb.svg",
+   "url": "https://www.amazon.com/dp/B00QKIHOY6?tag=stickexplains-20"
+  },
+  {
+   "id": "tide-to-go-pen-3-count",
+   "cat": "laundry",
+   "name": "Tide Stain Remover for Clothes, Tide To Go Pen, Instant Stain Remover Pen & Spot Cleaner, Portable & Travel-Friendly, Works on Food & Drink Stains, Fits in Purses & Bags, 3 Count (Pack of 1)",
+   "solve": "Fresh coffee, wine or sauce spills can set before you get home to wash them. These pocket pens let you blot, press and rub a fresh food or drink stain on the spot.",
+   "why": "Three pens can live in a bag, desk and car so one is always within reach. The bleach-free formula is made for quick treatment without a full wash.",
+   "q": "Tide To Go stain remover pen 3 count",
+   "img": "images/tide-to-go-pen-3-count.svg",
+   "url": "https://www.amazon.com/dp/B0C4WC8QJR?tag=stickexplains-20"
+  },
+  {
+   "id": "bounce-pet-hair-lint-guard-120-fresh",
+   "cat": "laundry",
+   "name": "Bounce Pet Hair and Lint Guard Mega Dryer Sheets for Laundry, Fabric Softener with 3X Pet Hair Fighters, Fresh Scent, 120 Count, White",
+   "solve": "Pet hair clings to clothes through the wash and dryer, especially dark fabrics. These oversized dryer sheets are made to repel pet hair and lint while reducing static.",
+   "why": "One mega sheet per load targets the pet-hair problem regular sheets handle poorly. The 120-count box covers months of laundry for pet households.",
+   "q": "Bounce Pet Hair Lint Guard Mega dryer sheets 120 count",
+   "img": "images/bounce-pet-hair-lint-guard-120-fresh.svg",
+   "url": "https://www.amazon.com/dp/B08CYPV3YH?tag=stickexplains-20"
+  },
+  {
+   "id": "downy-wrinkle-releaser-crisp-linen-bundle",
+   "cat": "laundry",
+   "name": "Downy Wrinkle Releaser Spray, All In One Wrinkle Release Spray, Odor Eliminator, Static Remover, Fabric Refresher & Ironing Aid for Clothes, 16.9 Fl Oz (Pack of 2) & 3 Fl Oz, Crisp Linen Scent",
+   "solve": "Clothes pulled from a drawer or suitcase often need ironing for light wrinkles and static. Spraying, tugging and smoothing relaxes wrinkles and refreshes fabric without setting up an iron.",
+   "why": "The two home bottles plus a travel size cover both closet touch-ups and trips. It doubles as a fabric refresher and static remover between washes.",
+   "q": "Downy Wrinkle Releaser spray Crisp Linen",
+   "img": "images/downy-wrinkle-releaser-crisp-linen-bundle.svg",
+   "url": "https://www.amazon.com/dp/B083G6W6NG?tag=stickexplains-20"
+  },
+  {
+   "id": "fels-naptha-laundry-bar-pack-of-2",
+   "cat": "laundry",
+   "name": "Fels Naptha Laundry Soap Bar & Stain Remover - Pack of 2",
+   "solve": "Greasy collars, cuffs and workwear spots need targeted pre-treating before the wash. Rubbing this laundry bar on the spot gives a concentrated first pass before machine washing.",
+   "why": "A solid bar lasts through many pre-treats and needs no spray bottle or batteries. Two bars keep one at the sink and one spare.",
+   "q": "Fels Naptha laundry soap bar stain remover pack of 2",
+   "img": "images/fels-naptha-laundry-bar-pack-of-2.svg",
+   "url": "https://www.amazon.com/dp/B01AVK332A?tag=stickexplains-20"
   }
  ]
 }

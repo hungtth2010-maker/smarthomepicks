@@ -729,6 +729,36 @@
    "q": "SureFlap Microchip Pet Door Connect hub",
    "img": "images/sureflap-microchip-pet-door-connect-no-hub.svg",
    "url": "https://www.amazon.com/dp/B071PDLN8L?tag=stickexplains-20"
+  },
+  {
+   "id": "eve-weather-matter-smart-weather-station",
+   "cat": "smart",
+   "name": "Eve Weather (Matter) Smart Weather Station (20EBS9901)",
+   "solve": "A phone weather app reports conditions miles away, not the temperature and humidity on your own patio or balcony. Eve Weather measures temperature, humidity and air pressure right where you place it and shows a 12-hour weather trend.",
+   "why": "The built-in display lets you glance at conditions without opening an app. Matter over Thread lets it join compatible smart-home platforms for automations based on real local readings.",
+   "q": "Eve Weather Matter smart weather station",
+   "img": "images/eve-weather-matter-smart-weather-station.svg",
+   "url": "https://www.amazon.com/dp/B0D81BVH6P?tag=stickexplains-20"
+  },
+  {
+   "id": "aqara-motion-sensor-p1-ms-s02",
+   "cat": "smart",
+   "name": "Aqara Zigbee Motion Sensor P1 (MS-S02)",
+   "solve": "Lights left on in empty rooms waste energy, and basic motion sensors retrigger too slowly or fire on every passing shadow. The P1 lets you configure its detection timeout and sensitivity through the Aqara app.",
+   "why": "Its adjustable stand and wide detection angle make placement on a wall or shelf flexible. Long battery life means it can run automations for lights or alerts without frequent battery swaps.",
+   "q": "Aqara motion sensor P1 Zigbee",
+   "img": "images/aqara-motion-sensor-p1-ms-s02.svg",
+   "url": "https://www.amazon.com/dp/B09QKVMMTB?tag=stickexplains-20"
+  },
+  {
+   "id": "thirdreality-smart-button-zb2",
+   "cat": "smart",
+   "name": "THIRDREALITY Smart Button ZB2, 3 Wireless Buttons, Rechargeable",
+   "solve": "Controlling lights and scenes by phone or voice is slow when your hands are full or guests do not know the setup. The ZB2 puts three physical buttons by the bed or door, each with press, double-press and hold actions.",
+   "why": "Nine possible commands from one small remote can cover routines like good night, movie mode or leave home. Its rechargeable battery avoids keeping disposable coin cells on hand.",
+   "q": "ThirdReality Smart Button ZB2 rechargeable",
+   "img": "images/thirdreality-smart-button-zb2.svg",
+   "url": "https://www.amazon.com/dp/B0GJDDWXJH?tag=stickexplains-20"
   }
  ]
 }

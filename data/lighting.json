@@ -649,6 +649,56 @@
    "q": "Barrina T5 LED shop light 4ft 6 pack 6500K",
    "img": "images/barrina-t5-led-shop-light-4ft-6pack-6500k.svg",
    "url": "https://www.amazon.com/dp/B01HBT3BVM?tag=stickexplains-20"
+  },
+  {
+   "id": "energizer-smart-under-cabinet-light-bar-2pack",
+   "cat": "lighting",
+   "name": "Energizer Smart Under Cabinet Light Bar, 2-Pack",
+   "solve": "Kitchen counters sit in shadow under wall cabinets, making prep work harder than it should be. These slim light bars mount under cabinets to put bright, even light directly on the work surface.",
+   "why": "Control options include remote, button, app, voice, and motion, so the lights fit different routines. Color and multi-white settings let the same bars serve as task light or softer evening light.",
+   "q": "Energizer smart under cabinet light bar 2 pack",
+   "img": "images/energizer-smart-under-cabinet-light-bar-2pack.svg",
+   "url": "https://www.amazon.com/dp/B0DS2XPB9F?tag=stickexplains-20"
+  },
+  {
+   "id": "quntis-monitor-light-bar-pro-white",
+   "cat": "lighting",
+   "name": "Quntis Monitor Light Bar Pro, White",
+   "solve": "Desk lamps take up workspace and often glare off the screen during long computer sessions. A monitor-mounted light bar lights the desk from above without shining into your eyes or the display.",
+   "why": "Stepless dimming and auto-dimming brightness adjust to the room instead of forcing a few fixed levels. USB power keeps the setup simple at a desk that already runs on USB devices.",
+   "q": "Quntis monitor light bar pro white desk lamp",
+   "img": "images/quntis-monitor-light-bar-pro-white.svg",
+   "url": "https://www.amazon.com/dp/B0FT2NN862?tag=stickexplains-20"
+  },
+  {
+   "id": "amazon-basics-smart-led-light-strip-32ft",
+   "cat": "lighting",
+   "name": "Amazon Basics Smart LED Light Strip, 32.8 ft",
+   "solve": "Plain rooms and media setups often lack the accent lighting that makes a space feel finished. This long smart strip adds color or tunable white light behind furniture, shelves, or a TV.",
+   "why": "Two rolls in one kit cover longer runs without buying a second strip. App and Alexa voice control work over Wi-Fi with no separate hub required.",
+   "q": "Amazon Basics smart LED light strip Alexa",
+   "img": "images/amazon-basics-smart-led-light-strip-32ft.svg",
+   "url": "https://www.amazon.com/dp/B0CQP9MK2B?tag=stickexplains-20"
+  },
+  {
+   "id": "ge-ultrabrite-led-light-bar-night-light-2pack",
+   "cat": "lighting",
+   "name": "GE UltraBrite LED Light Bar Night Light, White, 100 Lumens, 2-Pack",
+   "solve": "Hallways, bathrooms, and kitchens are awkward to cross at night without switching on full overhead lights. These plug-in light bars provide brighter-than-typical night lighting exactly where an outlet already exists.",
+   "why": "The dusk-to-dawn sensor turns the light on when the room darkens, with an Auto, On, and Off switch for manual control. A 2-pack covers two problem spots, such as a hallway and a bathroom, in one purchase.",
+   "q": "GE UltraBrite LED light bar night light plug in",
+   "img": "images/ge-ultrabrite-led-light-bar-night-light-2pack.svg",
+   "url": "https://www.amazon.com/dp/B07QTLGHJK?tag=stickexplains-20"
+  },
+  {
+   "id": "kasa-kl135-smart-bulb-4pack",
+   "cat": "lighting",
+   "name": "Kasa Smart Light Bulbs KL135, 1000 Lumens, Color Changing, 4-Pack",
+   "solve": "Standard bulbs force one fixed brightness and color temperature for every activity in a room. These smart bulbs adjust from warm to cool white or full color for work, relaxing, and movie nights.",
+   "why": "At 1000 lumens these are brighter than typical 800-lumen smart bulbs, which helps in kitchens and home offices. They work with Alexa and Google Home over Wi-Fi with no hub required.",
+   "q": "Kasa KL135 smart light bulb color 4 pack",
+   "img": "images/kasa-kl135-smart-bulb-4pack.svg",
+   "url": "https://www.amazon.com/dp/B0BQCSC19C?tag=stickexplains-20"
   }
  ]
 }

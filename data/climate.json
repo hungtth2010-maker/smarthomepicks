@@ -729,6 +729,46 @@
    "q": "Qingping Air Monitor Lite CGDN1 CO2",
    "img": "images/qingping-air-monitor-lite-cgdn1.svg",
    "url": "https://www.amazon.com/dp/B092HK4BB1?tag=stickexplains-20"
+  },
+  {
+   "id": "iris-woozoo-air-circulator-fan-remote-pcf-sc15t",
+   "cat": "climate",
+   "name": "IRIS USA WOOZOO Air Circulator Fan with Remote, Oscillating, 5 Speeds, White (PCF-SC15T)",
+   "solve": "A desk fan that only blows in one fixed line leaves the rest of a small room stuffy. This globe circulator oscillates left-right and up-down to move air around a bedroom, office or dorm.",
+   "why": "Five speeds plus a natural-breeze mode let it run quietly at night or push harder during the day. The remote and 1/2/4-hour timer mean no getting out of bed to adjust it.",
+   "q": "IRIS Woozoo air circulator fan remote 5 speeds white",
+   "img": "images/iris-woozoo-air-circulator-fan-remote-pcf-sc15t.svg",
+   "url": "https://www.amazon.com/dp/B08GDDF56H?tag=stickexplains-20"
+  },
+  {
+   "id": "frigidaire-50-pint-dehumidifier-wifi-fhdd5034y1",
+   "cat": "climate",
+   "name": "Frigidaire 50 Pint Dehumidifier with Wi-Fi (FHDD5034Y1), White",
+   "solve": "Damp basements and garages grow musty odors and can damage stored gear when humidity stays high unnoticed. This 50-pint unit removes moisture and lets you check and adjust it over Wi-Fi instead of walking down to look.",
+   "why": "The large bucket means fewer emptying trips if you cannot run a drain hose. Auto shut-off stops the unit when the bucket is full instead of overflowing.",
+   "q": "Frigidaire 50 pint dehumidifier Wi-Fi FHDD5034Y1",
+   "img": "images/frigidaire-50-pint-dehumidifier-wifi-fhdd5034y1.svg",
+   "url": "https://www.amazon.com/dp/B0FP1L6W89?tag=stickexplains-20"
+  },
+  {
+   "id": "whynter-arc-14s-dual-hose-portable-ac",
+   "cat": "climate",
+   "name": "Whynter ARC-14S 14,000 BTU Dual Hose Portable Air Conditioner, Platinum/Black",
+   "solve": "Rooms without central air or a window unit option overheat, and single-hose portables pull warm air back in through gaps. The ARC-14S uses separate intake and exhaust hoses so cooled air stays in the room.",
+   "why": "It also works as a dehumidifier and fan, so it stays useful beyond the hottest weeks. The included window kit and storage bag make seasonal setup and storage simpler.",
+   "q": "Whynter ARC-14S dual hose portable air conditioner",
+   "img": "images/whynter-arc-14s-dual-hose-portable-ac.svg",
+   "url": "https://www.amazon.com/dp/B0028AYQDC?tag=stickexplains-20"
+  },
+  {
+   "id": "stadler-form-eva-humidifier-wifi-white",
+   "cat": "climate",
+   "name": "Stadler Form Eva Humidifier with WiFi, White (E-008A)",
+   "solve": "Dry heated indoor air irritates skin and throats, and a humidifier sensing only its own mist overshoots or undershoots the room. Eva uses a separate external humidity sensor placed away from the unit for a truer reading.",
+   "why": "Auto mode adjusts output to hold a target humidity, and Wi-Fi app control lets you change settings from the couch. The external sensor doubles as a remote, so controls stay within reach.",
+   "q": "Stadler Form Eva humidifier WiFi white",
+   "img": "images/stadler-form-eva-humidifier-wifi-white.svg",
+   "url": "https://www.amazon.com/dp/B09DGDS8FN?tag=stickexplains-20"
   }
  ]
 }

@@ -539,6 +539,56 @@
    "q": "Mohu Leaf 50 amplified indoor TV antenna MH-110584",
    "img": "images/mohu-leaf-50-amplified-indoor-antenna-mh-110584.svg",
    "url": "https://www.amazon.com/dp/B00APPDX86?tag=stickexplains-20"
+  },
+  {
+   "id": "jbl-clip-5-black",
+   "cat": "entertainment",
+   "name": "JBL Clip 5 Ultra-Portable Waterproof Bluetooth Speaker, Black",
+   "solve": "Phone speakers are too quiet and fragile for the pool, trail, or shower. This clip-on speaker gives bigger sound in a waterproof, dustproof body that attaches to a bag or belt loop.",
+   "why": "The fully integrated carabiner makes it genuinely grab-and-go rather than another speaker left at home. Up to 12 hours of playtime covers a full day out on one charge.",
+   "q": "JBL Clip 5 portable waterproof Bluetooth speaker black",
+   "img": "images/jbl-clip-5-black.svg",
+   "url": "https://www.amazon.com/dp/B0CTP56C5R?tag=stickexplains-20"
+  },
+  {
+   "id": "sony-wf-1000xm5-black",
+   "cat": "entertainment",
+   "name": "Sony WF-1000XM5 Noise Canceling Truly Wireless Earbuds, Black",
+   "solve": "Open-plan offices, flights, and commutes make it hard to hear calls and music clearly. These noise-canceling earbuds cut surrounding sound so listening stays clear without raising the volume.",
+   "why": "They pair premium noise cancellation with Alexa built in for hands-free control. The compact truly wireless design suits both work calls and travel.",
+   "q": "Sony WF-1000XM5 noise canceling wireless earbuds black",
+   "img": "images/sony-wf-1000xm5-black.svg",
+   "url": "https://www.amazon.com/dp/B0C33XXS56?tag=stickexplains-20"
+  },
+  {
+   "id": "playstation-dualsense-white",
+   "cat": "entertainment",
+   "name": "PlayStation DualSense Wireless Controller, White",
+   "solve": "A single controller limits couch multiplayer and leaves no backup when the battery runs low. A second official DualSense keeps a spare charged and ready for a second player.",
+   "why": "Haptic feedback and adaptive triggers are core to how PS5 games are designed to feel. Staying with the official controller avoids compatibility surprises with supported features.",
+   "q": "PlayStation DualSense wireless controller white PS5",
+   "img": "images/playstation-dualsense-white.svg",
+   "url": "https://www.amazon.com/dp/B0CQKLS4RP?tag=stickexplains-20"
+  },
+  {
+   "id": "sony-wh-ch720n-black",
+   "cat": "entertainment",
+   "name": "Sony WH-CH720N Wireless Noise Canceling Headphones, Black",
+   "solve": "Household noise and nearby conversations break concentration during work and study. These over-ear headphones reduce background sound while keeping calls clear through the built-in microphone.",
+   "why": "Up to 35 hours of battery life means charging is an occasional task, not a daily one. Multipoint connection lets the headphones switch between two paired devices, such as a laptop and a phone.",
+   "q": "Sony WH-CH720N wireless noise canceling headphones black",
+   "img": "images/sony-wh-ch720n-black.svg",
+   "url": "https://www.amazon.com/dp/B0BS1QCFHX?tag=stickexplains-20"
+  },
+  {
+   "id": "sony-srs-xb100-black",
+   "cat": "entertainment",
+   "name": "Sony SRS-XB100 Compact Portable Bluetooth Speaker, Black",
+   "solve": "Kitchens, bathrooms, and small bedrooms often have no good place for a full-size speaker. This compact speaker brings fuller sound to small spaces and can hang from its strap where shelf space is tight.",
+   "why": "Its waterproof and dustproof rating makes it safe around sinks, showers, and patios. Up to 16 hours of battery life keeps it playing through long days without a cable.",
+   "q": "Sony SRS-XB100 portable Bluetooth speaker black",
+   "img": "images/sony-srs-xb100-black.svg",
+   "url": "https://www.amazon.com/dp/B0C29CL98P?tag=stickexplains-20"
   }
  ]
 }

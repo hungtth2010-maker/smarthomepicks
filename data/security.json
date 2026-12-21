@@ -799,6 +799,36 @@
    "q": "myQ garage video keypad",
    "img": "images/chamberlain-myq-video-keypad-vkp1-white.svg",
    "url": "https://www.amazon.com/dp/B0C386N52S?tag=stickexplains-20"
+  },
+  {
+   "id": "ring-chime-3rd-gen-white",
+   "cat": "security",
+   "name": "Ring Chime (3rd Gen), White",
+   "solve": "A video doorbell alert on a phone is easy to miss in another room, the shower or a home office. This plug-in chime sounds doorbell presses and camera motion alerts out loud where you place it.",
+   "why": "Adjustable volume, tones and snooze settings let each room hear alerts at the right level. Multiple chimes can be added around the home without wiring.",
+   "q": "Ring Chime 3rd gen white plug in",
+   "img": "images/ring-chime-3rd-gen-white.svg",
+   "url": "https://www.amazon.com/dp/B0FBC8ZWDH?tag=stickexplains-20"
+  },
+  {
+   "id": "blink-add-on-sync-module-2",
+   "cat": "security",
+   "name": "Blink Add-On Sync Module 2",
+   "solve": "Blink camera owners who do not want a cloud plan still need somewhere for motion clips to go. The Sync Module 2 adds local USB storage and connects Blink devices through one hub.",
+   "why": "It is the add-on that makes a subscription-free Blink setup practical for clip storage. One module can serve a whole set of Blink cameras and doorbells.",
+   "q": "Blink add-on Sync Module 2 local storage",
+   "img": "images/blink-add-on-sync-module-2.svg",
+   "url": "https://www.amazon.com/dp/B084RQ6MHJ?tag=stickexplains-20"
+  },
+  {
+   "id": "ring-alarm-range-extender-2nd-gen-white",
+   "cat": "security",
+   "name": "Ring Alarm Range Extender (2nd Gen), White",
+   "solve": "Ring Alarm sensors far from the base station, or behind thick walls, can drop offline and leave gaps in coverage. This plug-in extender relays the alarm's Z-Wave signal to reach distant sensors and keypads.",
+   "why": "Built-in battery backup keeps the extended network running during a power outage. It plugs into a standard outlet, so fixing a dead zone needs no wiring.",
+   "q": "Ring Alarm range extender 2nd gen",
+   "img": "images/ring-alarm-range-extender-2nd-gen-white.svg",
+   "url": "https://www.amazon.com/dp/B07ZB2VP4K?tag=stickexplains-20"
   }
  ]
 }

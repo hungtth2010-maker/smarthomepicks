@@ -719,6 +719,56 @@
    "q": "COSORI Premium CP267-FD 6 tray food dehydrator Amazon ASIN B07PY5M579",
    "img": "images/cosori-cp267-fd-premium-6-tray-dehydrator.svg",
    "url": "https://www.amazon.com/dp/B07PY5M579?tag=stickexplains-20"
+  },
+  {
+   "id": "oxo-brew-8-cup-thermal-coffee-maker",
+   "cat": "kitchen",
+   "name": "OXO Brew 8-Cup Coffee Maker - Single-Serve & Carafe, Thermal Stainless Steel, SCA Certified (8718800)",
+   "solve": "Many drip machines brew a full pot well but make a single mug taste weak or uneven. This SCA-certified brewer is built to brew from a single serving up to a full 8-cup thermal carafe with controlled water temperature.",
+   "why": "The Rainmaker shower head spreads water over the grounds instead of dripping in one spot, which helps even extraction. The double-wall thermal carafe keeps coffee hot without a warming plate cooking it.",
+   "q": "OXO Brew 8 cup coffee maker thermal stainless steel SCA",
+   "img": "images/oxo-brew-8-cup-thermal-coffee-maker.svg",
+   "url": "https://www.amazon.com/dp/B07H9G93WK?tag=stickexplains-20"
+  },
+  {
+   "id": "zwilling-fresh-save-vacuum-starter-set-6pc-glass",
+   "cat": "kitchen",
+   "name": "ZWILLING Fresh & Save Vacuum Sealer Machine Starter Set, 6-Piece Glass Container and Bags (36806-005)",
+   "solve": "Leftovers, cheese and meal-prep ingredients spoil faster when containers trap a lot of air around the food. This rechargeable pump pulls air out of the included glass container and reusable bags at the press of a button.",
+   "why": "Reusable bags and a glass container avoid the disposable roll-and-cut bags of countertop vacuum sealers. The same bags work for fridge storage, freezing, marinating and sous vide cooking.",
+   "q": "Zwilling Fresh Save vacuum sealer starter set 6 piece glass",
+   "img": "images/zwilling-fresh-save-vacuum-starter-set-6pc-glass.svg",
+   "url": "https://www.amazon.com/dp/B08DHKPBHS?tag=stickexplains-20"
+  },
+  {
+   "id": "baratza-encore-esp-grinder-black",
+   "cat": "kitchen",
+   "name": "Baratza Encore ESP Coffee Grinder ZCG495BLK, Black",
+   "solve": "Entry grinders often jump in steps too coarse to dial in espresso, so shots run fast or choke with one click. The Encore ESP splits its 40 settings into fine micro-steps for espresso and larger steps for filter coffee.",
+   "why": "Its 40mm conical steel burrs and included portafilter adapters let you grind straight into a 54mm or 58mm basket. One compact grinder can cover both espresso and pour-over instead of needing two machines.",
+   "q": "Baratza Encore ESP coffee grinder black",
+   "img": "images/baratza-encore-esp-grinder-black.svg",
+   "url": "https://www.amazon.com/dp/B0BW272XCV?tag=stickexplains-20"
+  },
+  {
+   "id": "breville-joule-turbo-sous-vide-bsv600pss",
+   "cat": "kitchen",
+   "name": "Breville Joule Turbo Sous Vide Machine BSV600PSS, Polished Stainless Steel",
+   "solve": "Sous vide gives precise doneness, but guessing times and temperatures for each cut is intimidating for beginners. The Joule Turbo pairs with an app that offers visual doneness choices and a window for when food is at its prime.",
+   "why": "Its slim immersion design fits in a drawer and clamps to a pot you already own instead of needing a dedicated tank. App guidance lowers the learning curve for steak, chicken and eggs.",
+   "q": "Breville Joule Turbo sous vide BSV600PSS",
+   "img": "images/breville-joule-turbo-sous-vide-bsv600pss.svg",
+   "url": "https://www.amazon.com/dp/B0C384T4P2?tag=stickexplains-20"
+  },
+  {
+   "id": "hamilton-beach-flexbrew-trio-black-49902",
+   "cat": "kitchen",
+   "name": "Hamilton Beach FlexBrew Trio 2-Way Coffee Maker, Black (49902)",
+   "solve": "Households split between one quick cup and a full pot usually end up with two coffee machines crowding the counter. The FlexBrew Trio brews a single cup from a pod or grounds on one side and a 12-cup carafe on the other.",
+   "why": "The 56 oz removable reservoir covers several single servings before refilling. Programmable carafe brewing lets a full pot be ready on a schedule.",
+   "q": "Hamilton Beach FlexBrew Trio coffee maker black 12 cup",
+   "img": "images/hamilton-beach-flexbrew-trio-black-49902.svg",
+   "url": "https://www.amazon.com/dp/B095HZYNFM?tag=stickexplains-20"
   }
  ]
 }

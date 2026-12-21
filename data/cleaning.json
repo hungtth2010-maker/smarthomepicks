@@ -629,6 +629,46 @@
    "q": "Hoover CleanSlate Plus FH14050 spot cleaner",
    "img": "images/hoover-cleanslate-plus-fh14050-portable-spot-cleaner-white.svg",
    "url": "https://www.amazon.com/dp/B098JYFGWS?tag=stickexplains-20"
+  },
+  {
+   "id": "greenworks-2000-psi-pressure-washer",
+   "cat": "cleaning",
+   "name": "Greenworks Electric Pressure Washer 2000 PSI Max, Green",
+   "solve": "Driveways, siding, and patio furniture collect grime that a garden hose cannot shift. This corded electric pressure washer blasts away dirt without gas, oil, or pull-start hassle.",
+   "why": "Interchangeable spray tips let the same machine rinse delicate surfaces and strip stubborn buildup. The long power cord and hose reduce how often the unit itself has to be moved.",
+   "q": "Greenworks 2000 PSI electric pressure washer",
+   "img": "images/greenworks-2000-psi-pressure-washer.svg",
+   "url": "https://www.amazon.com/dp/B097R1MCMX?tag=stickexplains-20"
+  },
+  {
+   "id": "bissell-featherweight-2033-blue",
+   "cat": "cleaning",
+   "name": "BISSELL Featherweight Stick Vacuum 2033, Blue",
+   "solve": "Dragging out a full-size vacuum for crumbs and quick touch-ups is easy to put off. This lightweight stick vacuum handles everyday hard-floor and carpet messes and converts for stairs and tight spots.",
+   "why": "The bagless design avoids ongoing bag purchases for a quick-clean tool. A crevice tool and handheld conversion cover edges and upholstery that a floor head misses.",
+   "q": "BISSELL Featherweight stick vacuum lightweight",
+   "img": "images/bissell-featherweight-2033-blue.svg",
+   "url": "https://www.amazon.com/dp/B06ZY7BTWM?tag=stickexplains-20"
+  },
+  {
+   "id": "bissell-cleanview-swivel-pet-2252",
+   "cat": "cleaning",
+   "name": "BISSELL CleanView Swivel Pet Upright Vacuum 2252, Green",
+   "solve": "Pet hair works into carpet and upholstery faster than a basic vacuum can lift it. This upright is built around pet-hair pickup, with swivel steering for moving around furniture legs.",
+   "why": "The Triple Action brush roll is designed to loosen and lift embedded pet hair rather than push it around. A large-capacity dirt tank means fewer stops to empty during whole-home cleaning.",
+   "q": "BISSELL CleanView Swivel Pet upright vacuum",
+   "img": "images/bissell-cleanview-swivel-pet-2252.svg",
+   "url": "https://www.amazon.com/dp/B07F6N3RT6?tag=stickexplains-20"
+  },
+  {
+   "id": "dirt-devil-endura-max-xl-pet-ud70186",
+   "cat": "cleaning",
+   "name": "Dirt Devil Endura Max XL Pet Upright Vacuum UD70186, Purple",
+   "solve": "Homes with shedding pets need frequent vacuuming, and small dirt cups fill up fast. This bagless upright pairs a large dirt cup with pet-focused tools for hair on floors and furniture.",
+   "why": "The Turboclaw pet tool targets hair on stairs and upholstery where the main head cannot reach. An extension wand and crevice tools cover corners, edges, and above-floor cleaning.",
+   "q": "Dirt Devil Endura Max XL Pet upright vacuum",
+   "img": "images/dirt-devil-endura-max-xl-pet-ud70186.svg",
+   "url": "https://www.amazon.com/dp/B07G3FHHM1?tag=stickexplains-20"
   }
  ]
 }
