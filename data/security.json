@@ -829,6 +829,46 @@
    "q": "Ring Alarm range extender 2nd gen",
    "img": "images/ring-alarm-range-extender-2nd-gen-white.svg",
    "url": "https://www.amazon.com/dp/B07ZB2VP4K?tag=stickexplains-20"
+  },
+  {
+   "id": "eufy-indoor-cam-e220-white-t8410x",
+   "cat": "security",
+   "name": "eufy Security Indoor Cam E220 2K Pan & Tilt Plug-in Camera, White (T8410X)",
+   "solve": "A fixed indoor camera can miss a pet or child once they move out of its narrow view. This plug-in 2K camera pans and tilts with motion tracking, so one unit can follow activity across the room.",
+   "why": "Pan-and-tilt coverage reduces blind spots compared with a fixed indoor camera. Human and pet detection with motion-only alerts helps keep notifications focused on relevant movement.",
+   "q": "eufy Indoor Cam E220 pan tilt",
+   "img": "images/eufy-indoor-cam-e220-white-t8410x.svg",
+   "url": "https://www.amazon.com/dp/B0856W45VL?tag=stickexplains-20"
+  },
+  {
+   "id": "tp-link-tapo-d225-doorbell-chime",
+   "cat": "security",
+   "name": "TP-Link Tapo D225 2K+ Wired or Battery Video Doorbell with Chime",
+   "solve": "Packages left at the foot of the door often sit below a conventional doorbell camera's frame. The D225's 180-degree head-to-toe view is designed to show visitors and parcels in a single frame, with a plug-in chime included.",
+   "why": "Battery or wired power gives flexibility for homes with or without existing doorbell wiring. Person, vehicle and package detection plus local-storage support help users review doorstep events without relying only on cloud recording.",
+   "q": "Tapo D225 video doorbell chime",
+   "img": "images/tp-link-tapo-d225-doorbell-chime.svg",
+   "url": "https://www.amazon.com/dp/B0D8MKQ5RC?tag=stickexplains-20"
+  },
+  {
+   "id": "yale-assure-lock-2-touch-keyed-black-suede-yrd410-f-wf1-bsp",
+   "cat": "security",
+   "name": "Yale Assure Lock 2 Touch Keyed Deadbolt with Wi-Fi and Fingerprint, Black Suede (YRD410-F-WF1-BSP)",
+   "solve": "Sharing house keys or a single door code makes it hard to control who can enter and when. This deadbolt adds fingerprint, keypad code, app and backup-key entry, so access can be managed per person.",
+   "why": "Fingerprint entry is convenient for household members who do not want to carry keys or remember codes. The included Wi-Fi module and DoorSense support remote access and door-status awareness through the Yale app.",
+   "q": "Yale Assure Lock 2 Touch Wi-Fi fingerprint black",
+   "img": "images/yale-assure-lock-2-touch-keyed-black-suede-yrd410-f-wf1-bsp.svg",
+   "url": "https://www.amazon.com/dp/B0D96YWNYB?tag=stickexplains-20"
+  },
+  {
+   "id": "aqara-motion-light-sensor-p2-white-ml-s03e",
+   "cat": "security",
+   "name": "Aqara Motion and Light Sensor P2, Matter over Thread, White (ML-S03E)",
+   "solve": "Lights triggered only by motion can switch on even when a room is already bright. This sensor combines PIR motion detection with a separate light sensor, so automations can respond to both movement and ambient brightness.",
+   "why": "Matter over Thread lets the sensor work across compatible smart-home platforms without being limited to one hub ecosystem. The wide 170-degree detection angle suits hallways and room entrances where a narrow sensor would miss movement.",
+   "q": "Aqara Motion and Light Sensor P2 Matter Thread",
+   "img": "images/aqara-motion-light-sensor-p2-white-ml-s03e.svg",
+   "url": "https://www.amazon.com/dp/B0CT8W9NRB?tag=stickexplains-20"
   }
  ]
 }

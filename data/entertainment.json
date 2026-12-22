@@ -589,6 +589,56 @@
    "q": "Sony SRS-XB100 portable Bluetooth speaker black",
    "img": "images/sony-srs-xb100-black.svg",
    "url": "https://www.amazon.com/dp/B0C29CL98P?tag=stickexplains-20"
+  },
+  {
+   "id": "jbl-go-4-black-jblgo4blkam",
+   "cat": "entertainment",
+   "name": "JBL Go 4 Ultra-Portable Waterproof and Dustproof Bluetooth Speaker, Black (JBLGO4BLKAM)",
+   "solve": "A phone speaker is too quiet for a kitchen, bathroom or picnic and is easy to damage near water. The palm-sized Go 4 adds punchy portable sound with an IP67 waterproof and dustproof rating and an integrated carry loop.",
+   "why": "It fits in a palm yet delivers clear JBL Pro Sound with punchy bass for small rooms and outdoor use. Bluetooth 5.3 with Auracast also lets it pair in stereo or connect with other compatible JBL speakers.",
+   "q": "JBL Go 4 Black JBLGO4BLKAM",
+   "img": "images/jbl-go-4-black-jblgo4blkam.svg",
+   "url": "https://www.amazon.com/dp/B0CTNWBT1Z?tag=stickexplains-20"
+  },
+  {
+   "id": "audio-technica-ath-m50x-black",
+   "cat": "entertainment",
+   "name": "Audio-Technica ATH-M50X Professional Studio Monitor Headphones, Black, with Detachable Cable (ATH-M50x)",
+   "solve": "Room noise and thin earbuds make editing, podcast monitoring and focused listening hard to judge accurately. These closed-back over-ear headphones isolate sound passively while 45 mm drivers give detailed, controlled bass.",
+   "why": "Three detachable cables cover desk, portable and longer studio setups, and swiveling earcups allow one-ear monitoring. The collapsible design and carrying pouch make the same pair practical for home listening and travel.",
+   "q": "Audio-Technica ATH-M50x Black headphones",
+   "img": "images/audio-technica-ath-m50x-black.svg",
+   "url": "https://www.amazon.com/dp/B00HVLUR86?tag=stickexplains-20"
+  },
+  {
+   "id": "meta-quest-3s-128gb-white-sk-1000926-01",
+   "cat": "entertainment",
+   "name": "Meta Quest 3S 128GB VR Headset, White (SK-1000926-01)",
+   "solve": "PC VR needs a gaming computer, cables and a dedicated play space that many homes do not have. Quest 3S is a standalone wireless headset with Touch Plus controllers, so games, workouts and virtual theater screens work in an ordinary room.",
+   "why": "Full-color passthrough blends digital objects with the room for mixed-reality games and safer setup. The 128GB storage, 8GB RAM and 1832x1920 per-eye display cover a rotating library of standalone VR titles without a PC.",
+   "q": "Meta Quest 3S 128GB headset",
+   "img": "images/meta-quest-3s-128gb-white-sk-1000926-01.svg",
+   "url": "https://www.amazon.com/dp/B0F2GYMC8H?tag=stickexplains-20"
+  },
+  {
+   "id": "xbox-wireless-controller-carbon-black-qat-00001",
+   "cat": "entertainment",
+   "name": "Microsoft Xbox Wireless Controller, Carbon Black (QAT-00001)",
+   "solve": "A single controller limits couch multiplayer, and many third-party pads need separate dongles for console, PC and phone. This first-party controller connects by Xbox Wireless, Bluetooth or USB-C and switches between Xbox, Windows, Android and iOS devices.",
+   "why": "Textured grips, a hybrid D-pad and a dedicated Share button suit both competitive play and capturing clips. The 3.5mm headset jack adds wired chat audio without a separate adapter.",
+   "q": "Xbox Wireless Controller Carbon Black QAT-00001",
+   "img": "images/xbox-wireless-controller-carbon-black-qat-00001.svg",
+   "url": "https://www.amazon.com/dp/B08DF248LD?tag=stickexplains-20"
+  },
+  {
+   "id": "samsung-hw-b550f-soundbar-titan-black",
+   "cat": "entertainment",
+   "name": "Samsung B-Series HW-B550F 2.1Ch DTS Virtual:X Soundbar with Subwoofer, Titan Black (HW-B550F/ZA) (2025 Model)",
+   "solve": "Thin TV speakers make dialogue hard to follow and give movies and games almost no bass. This 2.1-channel bar adds a wireless subwoofer plus Voice Enhance and Adaptive Sound modes to clarify speech while filling the room.",
+   "why": "HDMI ARC connects and controls the soundbar through the TV with one cable, with optical and Bluetooth as alternatives. Bass Boost, Night Mode and Game Mode let the same setup adapt to films, late viewing and console play.",
+   "q": "Samsung HW-B550F soundbar subwoofer",
+   "img": "images/samsung-hw-b550f-soundbar-titan-black.svg",
+   "url": "https://www.amazon.com/dp/B0DY1VSC7F?tag=stickexplains-20"
   }
  ]
 }

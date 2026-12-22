@@ -759,6 +759,46 @@
    "q": "ThirdReality Smart Button ZB2 rechargeable",
    "img": "images/thirdreality-smart-button-zb2.svg",
    "url": "https://www.amazon.com/dp/B0GJDDWXJH?tag=stickexplains-20"
+  },
+  {
+   "id": "kasa-ep25p4-smart-plug-mini-4pack-white",
+   "cat": "smart",
+   "name": "Kasa Smart Plug Mini 15A with Energy Monitoring, Apple HomeKit Supported, 4-Pack (EP25P4), White",
+   "solve": "Lamps, fans and chargers left on standby quietly waste power with no way to see which device is responsible. These four slim plugs add app, voice and schedule control while reporting each connected device's energy use in the Kasa app.",
+   "why": "Four plugs cover a whole room at once and the slim body leaves the second outlet free. HomeKit plus Alexa/Google support and per-device energy history make it a strong first smart-home upgrade.",
+   "q": "Kasa EP25P4 smart plug mini energy monitoring 4 pack",
+   "img": "images/kasa-ep25p4-smart-plug-mini-4pack-white.svg",
+   "url": "https://www.amazon.com/dp/B0B14C719T?tag=stickexplains-20"
+  },
+  {
+   "id": "tapo-s505-matter-smart-light-switch-white",
+   "cat": "smart",
+   "name": "TP-Link Tapo Matter Smart Wi-Fi Light Switch S505, Single Pole, Neutral Wire Required, White, 1-Pack",
+   "solve": "A regular wall switch cannot turn lights off after you leave or run on a schedule. This hardwired Matter switch adds app and voice control, timers and away mode while still working as a normal rocker at the wall.",
+   "why": "Matter support lets it join Apple Home, Alexa, Google Home or SmartThings without locking into one brand's hub. It is a low-cost way to make existing ceiling lights smart instead of replacing every bulb.",
+   "q": "TP-Link Tapo S505 Matter smart light switch single pole",
+   "img": "images/tapo-s505-matter-smart-light-switch-white.svg",
+   "url": "https://www.amazon.com/dp/B0C2B6RSDX?tag=stickexplains-20"
+  },
+  {
+   "id": "meross-msg200hk-garage-door-opener-external-antenna",
+   "cat": "smart",
+   "name": "meross Smart Garage Door Opener Remote with External Antenna, Up to 3 Single Doors, HomeKit Compatible (MSG200HK)",
+   "solve": "Driving away unsure whether the garage door closed means turning back or leaving the house exposed. This retrofit controller adds app and voice open/close plus door-status alerts to an existing opener, for up to three single doors from one unit.",
+   "why": "Native HomeKit alongside Alexa, Google Assistant and SmartThings is rare in garage controllers, with no hub or monthly fee. The external antenna helps in detached or metal-heavy garages where Wi-Fi is weak.",
+   "q": "meross MSG200HK smart garage door opener external antenna 3 doors",
+   "img": "images/meross-msg200hk-garage-door-opener-external-antenna.svg",
+   "url": "https://www.amazon.com/dp/B08JYSXXSK?tag=stickexplains-20"
+  },
+  {
+   "id": "switchbot-meter-plus-w2301500-white-1pack",
+   "cat": "smart",
+   "name": "SwitchBot Meter Plus Smart Thermo-Hygrometer, 3-Inch LCD, White, 1-Pack (W2301500)",
+   "solve": "Rooms can feel damp, dry or stuffy with no objective reading to act on. This meter shows temperature and humidity on a large 3-inch display and logs history in the app so heating, cooling or a dehumidifier can be adjusted with data.",
+   "why": "The big display with dry/comfort/wet indicators is readable at a glance in a nursery, basement or greenhouse. Magnetic, stand and wall placement plus exportable history make it more useful than a basic dial hygrometer.",
+   "q": "SwitchBot Meter Plus W2301500 thermometer hygrometer",
+   "img": "images/switchbot-meter-plus-w2301500-white-1pack.svg",
+   "url": "https://www.amazon.com/dp/B09QBR7XJD?tag=stickexplains-20"
   }
  ]
 }

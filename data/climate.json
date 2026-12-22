@@ -769,6 +769,56 @@
    "q": "Stadler Form Eva humidifier WiFi white",
    "img": "images/stadler-form-eva-humidifier-wifi-white.svg",
    "url": "https://www.amazon.com/dp/B09DGDS8FN?tag=stickexplains-20"
+  },
+  {
+   "id": "levoit-core-mini-p-white-lap-c161-wus",
+   "cat": "climate",
+   "name": "LEVOIT Core Mini-P Air Purifier, White (LAP-C161-WUS)",
+   "solve": "A desk, dorm corner or nightstand can collect dust and pet dander in air that a large purifier is oversized for. This compact 3-stage unit filters that small zone quietly and adds an aroma pad for optional scent.",
+   "why": "It fills the personal-space gap below the Core 200S/300S models already in the shop. The small footprint and quiet sleep-friendly operation make it an easy add for bedrooms, dorms and home offices.",
+   "q": "LEVOIT Core Mini-P air purifier white LAP-C161-WUS",
+   "img": "images/levoit-core-mini-p-white-lap-c161-wus.svg",
+   "url": "https://www.amazon.com/dp/B09GTRVJQM?tag=stickexplains-20"
+  },
+  {
+   "id": "dreo-nomad-one-36-black-dr-htf007",
+   "cat": "climate",
+   "name": "DREO Nomad One Tower Fan 36-Inch, Black (DR-HTF007)",
+   "solve": "A bedroom corner often has no room for a wide pedestal fan but still needs moving air at night. This slim 36-inch oscillating tower fits that footprint and includes a remote and timer for bedside control.",
+   "why": "It is a recognizable, space-saving tower format that complements the box and pedestal fans in this batch. Oscillation, multiple modes and a remote give it broader bedroom appeal than a basic manual fan.",
+   "q": "DREO Nomad One tower fan 36 inch black DR-HTF007",
+   "img": "images/dreo-nomad-one-36-black-dr-htf007.svg",
+   "url": "https://www.amazon.com/dp/B09MKPDJRT?tag=stickexplains-20"
+  },
+  {
+   "id": "lasko-3733-20-box-fan-white",
+   "cat": "climate",
+   "name": "Lasko 3733 20-Inch Box Fan, White",
+   "solve": "Hot rooms and stuffy windows need high-volume air movement without a complicated appliance. This slim 20-inch box fan sits in a window or on the floor and moves air with a simple top-mounted three-speed knob.",
+   "why": "It is the classic American box fan and a natural fit for window cooling and DIY filter-fan setups. The carry handle, slim frame and fused safety plug keep it practical for seasonal use and storage.",
+   "q": "Lasko 3733 20 inch box fan white",
+   "img": "images/lasko-3733-20-box-fan-white.svg",
+   "url": "https://www.amazon.com/dp/B00002ND67?tag=stickexplains-20"
+  },
+  {
+   "id": "coway-airmega-200m-white",
+   "cat": "climate",
+   "name": "Coway Airmega 200M Air Purifier, White (AIRMEGA 200M(W))",
+   "solve": "Medium bedrooms and living rooms accumulate pollen, dust and pet dander faster than a desktop purifier can handle. This True HEPA unit adds air-quality monitoring, auto/eco modes and a filter indicator sized for that larger zone.",
+   "why": "It bridges the shop's Coway Mighty and Airmega 400 with a monitored mid-size option. Smart auto operation and a washable pre-filter make ongoing ownership simpler than a manual-only purifier.",
+   "q": "Coway Airmega 200M air purifier white",
+   "img": "images/coway-airmega-200m-white.svg",
+   "url": "https://www.amazon.com/dp/B08LSC9HLS?tag=stickexplains-20"
+  },
+  {
+   "id": "levoit-vital-100s-p-white-lap-v102s-wus",
+   "cat": "climate",
+   "name": "LEVOIT Vital 100S-P Smart Air Purifier, White (LAP-V102S-WUS)",
+   "solve": "Pet hair, dander and everyday dust build up in bedrooms where owners also want hands-off control. This smart purifier combines a washable pre-filter, air-quality monitoring and app/voice control with a quiet sleep mode.",
+   "why": "It gives the shop a pet-focused smart Levoit below the Vital 200S-P already listed. The washable pre-filter and sensor-driven auto mode address the two upkeep complaints shoppers raise most.",
+   "q": "LEVOIT Vital 100S-P smart air purifier white LAP-V102S-WUS",
+   "img": "images/levoit-vital-100s-p-white-lap-v102s-wus.svg",
+   "url": "https://www.amazon.com/dp/B0BNDM2RNG?tag=stickexplains-20"
   }
  ]
 }

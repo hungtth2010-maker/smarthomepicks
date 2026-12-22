@@ -669,6 +669,56 @@
    "q": "Dirt Devil Endura Max XL Pet upright vacuum",
    "img": "images/dirt-devil-endura-max-xl-pet-ud70186.svg",
    "url": "https://www.amazon.com/dp/B07G3FHHM1?tag=stickexplains-20"
+  },
+  {
+   "id": "shark-rotator-professional-lift-away-nv501-white-red",
+   "cat": "cleaning",
+   "name": "Shark NV501 Rotator Professional Lift-Away Upright Vacuum with HEPA Filter, Swivel Steering, LED Headlights, White/Red (NV501)",
+   "solve": "A full-size upright is awkward on stairs and upholstery, while a handheld alone struggles with whole-room carpet. The Lift-Away pod detaches for above-floor cleaning, and the sealed HEPA system with swivel steering handles carpet and hard floors in one corded machine.",
+   "why": "It adds a proven corded Lift-Away upright distinct from the catalog's Shark Navigator NV352, with pet/upholstery tools and LED headlights. Bagless operation avoids ongoing bag purchases for mixed-floor homes.",
+   "q": "Shark Rotator Professional Lift-Away NV501 White Red upright vacuum",
+   "img": "images/shark-rotator-professional-lift-away-nv501-white-red.svg",
+   "url": "https://www.amazon.com/dp/B0091JG0LY?tag=stickexplains-20"
+  },
+  {
+   "id": "bissell-proheat-2x-revolution-pet-pro-plus-3588f",
+   "cat": "cleaning",
+   "name": "BISSELL ProHeat 2X Revolution Pet Pro Plus Upright Deep Cleaner, Purple (3588F)",
+   "solve": "Pet accidents and tracked-in mud sink below carpet surface where a regular vacuum cannot reach. Dual DirtLifter brushes, a CleanShot pretreater and hose tools deep-clean carpet and upholstery, with an Express mode for faster drying.",
+   "why": "It is a full-size upright carpet washer, complementing the catalog's portable BISSELL spot cleaners rather than duplicating them. The hose and pet upholstery tool also cover stairs, furniture and pet beds.",
+   "q": "BISSELL ProHeat 2X Revolution Pet Pro Plus 3588F carpet cleaner",
+   "img": "images/bissell-proheat-2x-revolution-pet-pro-plus-3588f.svg",
+   "url": "https://www.amazon.com/dp/B0B94P5LDK?tag=stickexplains-20"
+  },
+  {
+   "id": "miele-classic-c1-pure-suction-graphite-grey-11181020",
+   "cat": "cleaning",
+   "name": "Miele Classic C1 Pure Suction Bagged Canister Vacuum, Graphite Grey (11181020 / SBAN0)",
+   "solve": "Bagless uprights can be heavy to push and messy to empty in hard-floor homes. This corded bagged canister rolls behind the user, uses a combination floorhead for hard floors and low-pile carpet, and seals dust in a GN bag.",
+   "why": "It gives the catalog an entry Miele canister below the existing Complete C3 Calima, suited to mostly hard floors. The six suction settings and included dusting, crevice and upholstery tools make it versatile for above-floor cleaning.",
+   "q": "Miele Classic C1 Pure Suction Graphite Grey canister vacuum 11181020",
+   "img": "images/miele-classic-c1-pure-suction-graphite-grey-11181020.svg",
+   "url": "https://www.amazon.com/dp/B07P97CD5T?tag=stickexplains-20"
+  },
+  {
+   "id": "ocedar-easywring-rinseclean-spin-mop-bucket-169453",
+   "cat": "cleaning",
+   "name": "O-Cedar EasyWring RinseClean Microfiber Spin Mop & Bucket Floor Cleaning System, Grey (169453)",
+   "solve": "A single mop bucket quickly turns rinse water dirty, spreading grime back across hard floors. The two-tank RinseClean system separates clean and dirty water, while the foot pedal wrings the washable microfiber head hands-free.",
+   "why": "It is a distinct two-tank upgrade over the catalog's single-tank O-Cedar EasyWring and ProMist MAX. The triangle microfiber head reaches corners and suits hardwood, tile, laminate and vinyl.",
+   "q": "O-Cedar EasyWring RinseClean spin mop bucket system 169453",
+   "img": "images/ocedar-easywring-rinseclean-spin-mop-bucket-169453.svg",
+   "url": "https://www.amazon.com/dp/B08ZBDK8BT?tag=stickexplains-20"
+  },
+  {
+   "id": "switchbot-mini-robot-vacuum-k10-plus-white",
+   "cat": "cleaning",
+   "name": "SwitchBot Mini Robot Vacuum K10+ with Auto-Empty Station, White (W3011020)",
+   "solve": "Standard robot vacuums are too wide for tight corners, chair legs and small apartments. The compact K10+ uses LiDAR mapping to clean narrow spaces, then empties into its 4-liter auto-empty station.",
+   "why": "Its mini footprint is a clear differentiator from the catalog's full-size robot vacuums and fits small homes or a second floor. Quiet operation, app mapping, no-go zones and voice-assistant support add smart-home appeal.",
+   "q": "SwitchBot Mini Robot Vacuum K10+ self-emptying white",
+   "img": "images/switchbot-mini-robot-vacuum-k10-plus-white.svg",
+   "url": "https://www.amazon.com/dp/B0CHBC7BW1?tag=stickexplains-20"
   }
  ]
 }

@@ -462,6 +462,56 @@
    "q": "Fels Naptha laundry soap bar stain remover pack of 2",
    "img": "images/fels-naptha-laundry-bar-pack-of-2.svg",
    "url": "https://www.amazon.com/dp/B01AVK332A?tag=stickexplains-20"
+  },
+  {
+   "id": "lysol-laundry-sanitizer-crisp-linen-90oz",
+   "cat": "laundry",
+   "name": "Lysol Laundry Sanitizer Liquid, Detergent Additive, Crisp Linen, 90 fl oz",
+   "solve": "Towels, gym clothes and bedding can still carry odor-causing bacteria after a normal cold wash. This bleach-free rinse-cycle additive is added with detergent to sanitize laundry and target odors at the source.",
+   "why": "It works in standard and HE machines and is made for whites and colors without bleach. The large 90 fl oz bottle suits households that sanitize towels, bedding and workout laundry regularly.",
+   "q": "Lysol Laundry Sanitizer Crisp Linen 90 oz",
+   "img": "images/lysol-laundry-sanitizer-crisp-linen-90oz.svg",
+   "url": "https://www.amazon.com/dp/B01N6BP63M?tag=stickexplains-20"
+  },
+  {
+   "id": "persil-original-liquid-detergent-110-loads-82-5oz",
+   "cat": "laundry",
+   "name": "Persil Original Liquid Laundry Detergent, 110 Loads, 82.5 Fl Oz",
+   "solve": "Everyday loads need strong stain cleaning without fading colors or leaving whites dull. This concentrated Original-scent liquid is formulated for deep cleaning and fabric care in all water temperatures.",
+   "why": "The ultra-concentrated formula is HE-safe and works in cold water as well as warm washes. One bottle covers many regular loads, which keeps a busy laundry shelf simpler.",
+   "q": "Persil Original liquid detergent 110 loads 82.5 oz",
+   "img": "images/persil-original-liquid-detergent-110-loads-82-5oz.svg",
+   "url": "https://www.amazon.com/dp/B07L67Z4CQ?tag=stickexplains-20"
+  },
+  {
+   "id": "downy-rinse-refresh-cool-cotton-48oz",
+   "cat": "laundry",
+   "name": "Downy Rinse & Refresh Laundry Odor Remover and Fabric Softener, Cool Cotton, 48 Fl Oz",
+   "solve": "Activewear and towels can hold onto trapped residue and stubborn odors even after washing. This rinse-cycle liquid goes in the fabric-softener dispenser to help rinse away odor and residue instead of coating fabrics.",
+   "why": "It is HE-compatible and made to leave fabrics softer and fresher with a light Cool Cotton scent. It fits the rinse step households already use for softener, so no extra soak is needed.",
+   "q": "Downy Rinse Refresh Cool Cotton 48 fl oz",
+   "img": "images/downy-rinse-refresh-cool-cotton-48oz.svg",
+   "url": "https://www.amazon.com/dp/B0B83T9H8C?tag=stickexplains-20"
+  },
+  {
+   "id": "mollys-suds-original-powder-unscented-120-loads-79oz",
+   "cat": "laundry",
+   "name": "Molly's Suds Original Laundry Detergent Powder, Unscented, 120 Loads, 79 Ounce (Pack of 1)",
+   "solve": "Fragrance-heavy detergents are a poor fit for households that want a short ingredient list and no added scent. This unscented powder uses a one-tablespoon scoop per load and includes a measuring scoop in the 79 oz bag.",
+   "why": "The simple four-ingredient unscented formula avoids synthetic fragrance and dyes. It is made for standard, commercial and HE washers and is described as septic and grey-water safe.",
+   "q": "Molly's Suds Original powder unscented 120 loads",
+   "img": "images/mollys-suds-original-powder-unscented-120-loads-79oz.svg",
+   "url": "https://www.amazon.com/dp/B06WCZRHQR?tag=stickexplains-20"
+  },
+  {
+   "id": "shout-advanced-set-in-stain-scrubber-8-7oz",
+   "cat": "laundry",
+   "name": "Shout Advanced Set-In Stain Scrubber, 8.7 fl Ounce",
+   "solve": "Dried coffee, wine, food and makeup stains often survive a normal wash if they are not pretreated. This concentrated gel is squeezed onto the stain and worked in with its built-in brush before laundering.",
+   "why": "The dual-enzyme gel lets you treat a stain now and wash up to a week later. It is bleach-free and made for colorfast machine-washable fabrics in all water temperatures.",
+   "q": "Shout Advanced Set-In Stain Scrubber 8.7 oz",
+   "img": "images/shout-advanced-set-in-stain-scrubber-8-7oz.svg",
+   "url": "https://www.amazon.com/dp/B00I9JKBH6?tag=stickexplains-20"
   }
  ]
 }

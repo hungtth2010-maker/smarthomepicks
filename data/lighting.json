@@ -699,6 +699,56 @@
    "q": "Kasa KL135 smart light bulb color 4 pack",
    "img": "images/kasa-kl135-smart-bulb-4pack.svg",
    "url": "https://www.amazon.com/dp/B0BQCSC19C?tag=stickexplains-20"
+  },
+  {
+   "id": "lutron-caseta-dimmer-pd-6wcl-wh-2pack",
+   "cat": "lighting",
+   "name": "Lutron Caseta Original Smart Dimmer Switch, 150W LED, Single-Pole/3-Way, No Neutral Required, PD-6WCL-WH, White, 2-Pack",
+   "solve": "Older switch boxes without a neutral wire rule out most smart dimmers. This Caseta dimmer needs no neutral and controls up to 150W of dimmable LED from the wall, app, or voice through the hub.",
+   "why": "Caseta is the go-to retrofit dimmer for homes without neutral wires and works with major voice platforms via its hub. The 2-pack covers two rooms in one purchase.",
+   "q": "Lutron Caseta PD-6WCL-WH smart dimmer 2 pack",
+   "img": "images/lutron-caseta-dimmer-pd-6wcl-wh-2pack.svg",
+   "url": "https://www.amazon.com/dp/B07C5YZMG6?tag=stickexplains-20"
+  },
+  {
+   "id": "philips-hue-play-hdmi-sync-box-8k-579755",
+   "cat": "lighting",
+   "name": "Philips Hue Play HDMI Sync Box 8K, Syncs up to 10 Hue Lights, Requires Hue Bridge (579755)",
+   "solve": "TV bias lights that use a camera can lag and misread dark scenes. This box reads the HDMI signal directly and syncs up to 10 Hue lights with movies and games at up to 8K 60Hz or 4K 120Hz.",
+   "why": "It is the premium way to extend an existing Hue setup around a TV or gaming console. HDMI 2.1 passthrough keeps high-refresh consoles from being downgraded.",
+   "q": "Philips Hue Play HDMI Sync Box 8K",
+   "img": "images/philips-hue-play-hdmi-sync-box-8k-579755.svg",
+   "url": "https://www.amazon.com/dp/B0DKRHBBZZ?tag=stickexplains-20"
+  },
+  {
+   "id": "tapo-l530e-smart-bulbs-4pack",
+   "cat": "lighting",
+   "name": "TP-Link Tapo L530E Smart Light Bulbs, Multicolor A19, 800 Lumens, 4-Pack",
+   "solve": "Adding color scenes room by room usually means buying a hub first. These four Wi-Fi bulbs connect directly to 2.4GHz Wi-Fi for app and voice dimming and color without extra hardware.",
+   "why": "A four-pack makes whole-home color lighting affordable in one box. Tunable white plus 16M colors covers both everyday light and scenes.",
+   "q": "Tapo L530E smart bulb 4 pack",
+   "img": "images/tapo-l530e-smart-bulbs-4pack.svg",
+   "url": "https://www.amazon.com/dp/B0B2KWJLZT?tag=stickexplains-20"
+  },
+  {
+   "id": "energizer-weatheready-pro-360-lantern",
+   "cat": "lighting",
+   "name": "Energizer WeatheReady LED Camping Lantern PRO-360, IPX4, 500 Lumens, Battery Powered",
+   "solve": "A phone flashlight drains the battery you need during a power outage. This lantern throws 360-degree area light and runs on common D or AA cells you can swap from a drawer.",
+   "why": "Long stated runtime and dual battery sizes make it a dependable emergency-kit lantern. IPX4 and impact resistance suit camping and storm use alike.",
+   "q": "Energizer WeatheReady PRO-360 LED lantern",
+   "img": "images/energizer-weatheready-pro-360-lantern.svg",
+   "url": "https://www.amazon.com/dp/B09329QHWN?tag=stickexplains-20"
+  },
+  {
+   "id": "philips-hue-white-ambiance-a19-2pack",
+   "cat": "lighting",
+   "name": "Philips Hue Smart 60W A19 LED Bulbs, White Ambiance Warm-to-Cool White, 800 Lumens, 2-Pack",
+   "solve": "Fixed-temperature bulbs force one mood for work, reading, and winding down. These tunable-white bulbs shift from warm to cool white and dim smoothly in the Hue app or by voice.",
+   "why": "Tunable white is the most useful Hue upgrade for bedrooms and living rooms where color scenes go unused. Two bulbs cover a pair of lamps or a small room.",
+   "q": "Philips Hue White Ambiance A19 2 pack",
+   "img": "images/philips-hue-white-ambiance-a19-2pack.svg",
+   "url": "https://www.amazon.com/dp/B07QV9XLSD?tag=stickexplains-20"
   }
  ]
 }

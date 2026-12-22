@@ -559,6 +559,56 @@
    "q": "Mr Heater Portable Buddy 9000 BTU radiant propane heater MH9BX",
    "img": "images/mr-heater-portable-buddy-mh9bx-f232000.svg",
    "url": "https://www.amazon.com/dp/B002G51BZU?tag=stickexplains-20"
+  },
+  {
+   "id": "rachio-3-16-zone-16zulw-c",
+   "cat": "outdoor",
+   "name": "Rachio 3 Smart Sprinkler Controller, 16-Zone (16ZULW-C)",
+   "solve": "Large yards with many watering areas outgrow basic timers and fixed schedules waste water after rain. This 16-zone controller replaces the sprinkler control box and adjusts watering with app scheduling and local weather intelligence.",
+   "why": "Sixteen zones cover larger irrigation systems in one controller instead of splitting schedules across timers. Weather-based skips and app control help avoid watering when rain, wind or freeze make it unnecessary.",
+   "q": "Rachio 3 16 zone sprinkler controller",
+   "img": "images/rachio-3-16-zone-16zulw-c.svg",
+   "url": "https://www.amazon.com/dp/B07CZ5K355?tag=stickexplains-20"
+  },
+  {
+   "id": "bluetti-ac180-1152wh-power-station",
+   "cat": "outdoor",
+   "name": "BLUETTI AC180 Portable Power Station, 1152Wh LiFePO4, 1800W AC Output",
+   "solve": "Outages and off-grid trips leave fridges, lights and devices without a quiet power source. This 1,152Wh LiFePO4 station supplies up to 1,800W AC output from four outlets and can recharge from AC or solar input.",
+   "why": "Its larger 1,152Wh battery gives more single-box capacity than typical 1,024Wh stations in this class. Fast AC recharging and solar input make it practical for both home backup and camping.",
+   "q": "BLUETTI AC180 1152Wh power station",
+   "img": "images/bluetti-ac180-1152wh-power-station.svg",
+   "url": "https://www.amazon.com/dp/B0C1SMJTDT?tag=stickexplains-20"
+  },
+  {
+   "id": "meross-mss630-outdoor-plug-3-sockets",
+   "cat": "outdoor",
+   "name": "meross Outdoor Smart Plug, 3 Independent Sockets, Black (MSS630)",
+   "solve": "Porch lights, fountains and holiday strings on one outlet usually need separate timers or manual switching in bad weather. This plug gives three independently scheduled sockets with app and voice control in an IP44 outdoor housing.",
+   "why": "Three separate schedules let different outdoor loads run on different timetables from one receptacle. Sunrise/sunset timers and HomeKit/Alexa/SmartThings support fit seasonal lighting without rewiring.",
+   "q": "meross outdoor smart plug 3 sockets",
+   "img": "images/meross-mss630-outdoor-plug-3-sockets.svg",
+   "url": "https://www.amazon.com/dp/B08BFGRY9C?tag=stickexplains-20"
+  },
+  {
+   "id": "wyze-plug-outdoor-wlppo1-1-black",
+   "cat": "outdoor",
+   "name": "Wyze Plug Outdoor, Dual Outlets with Energy Monitoring, IP64, Black, 1-Pack (WLPPO1-1)",
+   "solve": "Outdoor lights and pumps are easy to leave running, with no visibility into how much power they use. This IP64 dual-outlet plug adds independent app/voice control, schedules and energy monitoring for each connected load.",
+   "why": "Energy monitoring shows what outdoor lighting or a pump actually consumes instead of guessing. Two independently controlled outlets plus a light sensor support dusk-to-dawn style automation.",
+   "q": "Wyze Plug Outdoor dual outlets",
+   "img": "images/wyze-plug-outdoor-wlppo1-1-black.svg",
+   "url": "https://www.amazon.com/dp/B08NXY7WWX?tag=stickexplains-20"
+  },
+  {
+   "id": "govee-outdoor-ground-lights-2-50ft-15pack-h7052",
+   "cat": "outdoor",
+   "name": "Govee Outdoor Ground Lights 2, 50ft, 15-Pack RGBIC Pathway Lights (H7052)",
+   "solve": "Dark paths and garden edges are hard to light evenly without trenching for wired landscape fixtures. This 50ft stake-mounted RGBIC set adds app-controlled pathway lighting with warm white and color scenes in IP67-rated lights.",
+   "why": "Fifteen ground lights spread illumination along a walkway or planting bed from one connected string. App scenes and Alexa/Google Assistant support let the same path switch between everyday warm white and seasonal color.",
+   "q": "Govee Outdoor Ground Lights 2 50ft",
+   "img": "images/govee-outdoor-ground-lights-2-50ft-15pack-h7052.svg",
+   "url": "https://www.amazon.com/dp/B0CV3SWWL8?tag=stickexplains-20"
   }
  ]
 }
