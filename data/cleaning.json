@@ -719,6 +719,56 @@
    "q": "SwitchBot Mini Robot Vacuum K10+ self-emptying white",
    "img": "images/switchbot-mini-robot-vacuum-k10-plus-white.svg",
    "url": "https://www.amazon.com/dp/B0CHBC7BW1?tag=stickexplains-20"
+  },
+  {
+   "id": "bissell-little-green-1400b-green",
+   "cat": "cleaning",
+   "name": "BISSELL Little Green Multi-Purpose Portable Carpet and Upholstery Cleaner, Green, 1400B",
+   "solve": "It sprays, scrubs and suctions small carpet, upholstery, stair and car-seat stains before they set. The 48 oz clean tank and portable body make spot cleanup far easier than hauling out a full-size extractor.",
+   "why": "It is the classic, long-running portable spot cleaner with a simple corded design and widely available formula and tools. It complements full-size vacuums by handling wet messes they cannot touch.",
+   "q": "BISSELL Little Green 1400B portable carpet cleaner",
+   "img": "images/bissell-little-green-1400b-green.svg",
+   "url": "https://www.amazon.com/dp/B0016HF5GK?tag=stickexplains-20"
+  },
+  {
+   "id": "bissell-crosswave-omniforce-edge-3930f",
+   "cat": "cleaning",
+   "name": "BISSELL CrossWave OmniForce Edge Cordless Multi-Surface Hard Floor Cleaner Wet Dry Vacuum, 3930F",
+   "solve": "It vacuums and washes hard floors in one pass, then switches to a dry-only mode for rugs and dry debris. ZeroGap edge cleaning reaches right up to baseboards where mops and vacuums usually leave a dirty line.",
+   "why": "One cordless machine replaces a separate vacuum and mop for everyday hard-floor messes, especially in pet homes. The self-cleaning cycle and separate clean/dirty tanks keep maintenance manageable.",
+   "q": "BISSELL CrossWave OmniForce Edge 3930F cordless wet dry vacuum",
+   "img": "images/bissell-crosswave-omniforce-edge-3930f.svg",
+   "url": "https://www.amazon.com/dp/B0D19F4NMQ?tag=stickexplains-20"
+  },
+  {
+   "id": "shark-powerdetect-nevertouch-av2810ys-black",
+   "cat": "cleaning",
+   "name": "Shark PowerDetect NeverTouch Robot Vacuum & Mop, Black, AV2810YS",
+   "solve": "It vacuums and mops on schedule while the base empties debris, refills the water tank and dries the pad. That removes the daily bin-emptying and pad-rinsing chores that make many robot mops get abandoned.",
+   "why": "The bagless 30-day HEPA base avoids ongoing dust-bag costs while keeping hands-off operation. LiDAR mapping plus obstacle-lifting suits mixed hard floors and carpets in a busy home.",
+   "q": "Shark PowerDetect NeverTouch AV2810YS robot vacuum mop",
+   "img": "images/shark-powerdetect-nevertouch-av2810ys-black.svg",
+   "url": "https://www.amazon.com/dp/B0DGRZHXZN?tag=stickexplains-20"
+  },
+  {
+   "id": "kenmore-bc3005-canister-vacuum-blue",
+   "cat": "cleaning",
+   "name": "Kenmore BC3005 Pet Friendly Lightweight Bagged Canister Vacuum Cleaner, Blue",
+   "solve": "A bagged canister with HEPA filtration traps pet hair and dust in the bag instead of puffing it back when emptied. The telescoping wand, retractable cord and four tools cover carpets, hard floors, stairs and upholstery.",
+   "why": "For allergy and pet households, a sealed bagged canister is still hard to beat for clean disposal. It offers strong corded suction without battery runtime limits.",
+   "q": "Kenmore BC3005 bagged canister vacuum blue",
+   "img": "images/kenmore-bc3005-canister-vacuum-blue.svg",
+   "url": "https://www.amazon.com/dp/B08M36B5JZ?tag=stickexplains-20"
+  },
+  {
+   "id": "ecovacs-deebot-t30s-combo-black",
+   "cat": "cleaning",
+   "name": "ECOVACS DEEBOT T30S Combo Robot Vacuum and Mop with Handheld Vacuum, Black",
+   "solve": "The robot handles daily floor vacuuming and mopping while the included handheld vacuum tackles sofas, stairs and corners. Both share one OMNI station that empties dust, washes mop pads with hot water and dries them.",
+   "why": "It solves the two cleaning jobs robots cannot do alone: above-floor handheld pickup and hands-free floor care. TruEdge extending mop and ZeroTangle brush target edges and hair wrap, two common robot complaints.",
+   "q": "ECOVACS DEEBOT T30S Combo robot vacuum handheld",
+   "img": "images/ecovacs-deebot-t30s-combo-black.svg",
+   "url": "https://www.amazon.com/dp/B0D1FMPJJJ?tag=stickexplains-20"
   }
  ]
 }

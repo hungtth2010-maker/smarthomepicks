@@ -799,6 +799,46 @@
    "q": "SwitchBot Meter Plus W2301500 thermometer hygrometer",
    "img": "images/switchbot-meter-plus-w2301500-white-1pack.svg",
    "url": "https://www.amazon.com/dp/B09QBR7XJD?tag=stickexplains-20"
+  },
+  {
+   "id": "zooz-zen77-800lr-dimmer-white",
+   "cat": "smart",
+   "name": "Zooz 800 Series Z-Wave Long Range S2 Dimmer Switch, White (ZEN77 800LR)",
+   "solve": "It smartens a 3-way or 4-way light circuit while keeping the existing mechanical switches in the other boxes. No add-on switches to buy, and Z-Wave Long Range reaches far corners of the house.",
+   "why": "Zooz dimmers are favorites in Home Assistant and Hubitat homes for deep configuration and multi-tap scenes. The slim body fits shallow, crowded switch boxes.",
+   "q": "Zooz ZEN77 800LR Z-Wave dimmer switch white",
+   "img": "images/zooz-zen77-800lr-dimmer-white.svg",
+   "url": "https://www.amazon.com/dp/B0921T7L2V?tag=stickexplains-20"
+  },
+  {
+   "id": "tapo-s515-matter-switch-white",
+   "cat": "smart",
+   "name": "TP-Link Tapo Smart Switch, Single-Pole/3-Way/4-Way, Matter, White (Tapo S515)",
+   "solve": "One switch smartens a light controlled from two or three locations, without replacing every switch in the circuit. Matter support keeps it working across Alexa, Apple Home, Google Home and SmartThings.",
+   "why": "The S515 adds energy monitoring that most multi-way smart switches skip. App-guided wiring and UL certification make it a safer DIY install.",
+   "q": "TP-Link Tapo S515 Matter smart switch 3-way",
+   "img": "images/tapo-s515-matter-switch-white.svg",
+   "url": "https://www.amazon.com/dp/B0DKHCF53T?tag=stickexplains-20"
+  },
+  {
+   "id": "petlibro-dockstream-cordless-plwf115-white",
+   "cat": "smart",
+   "name": "PETLIBRO Dockstream Cordless Cat Water Fountain, 2.5L, White (PLWF115)",
+   "solve": "It keeps fresh, filtered water flowing for cats anywhere in the home, with no cord to chew or outlet to hunt for. The rechargeable battery and radar-triggered flow stretch weeks between charges.",
+   "why": "PETLIBRO's Dockstream design separates the tank for easy refills and cleaning. The stainless tray and quiet pump suit picky drinkers and light sleepers alike.",
+   "q": "PETLIBRO Dockstream cordless cat water fountain PLWF115",
+   "img": "images/petlibro-dockstream-cordless-plwf115-white.svg",
+   "url": "https://www.amazon.com/dp/B0BQW3MP4N?tag=stickexplains-20"
+  },
+  {
+   "id": "thirdreality-zigbee-contact-sensor-4pack",
+   "cat": "smart",
+   "name": "THIRDREALITY Zigbee Contact Sensor 4-Pack, Door and Window Monitor (3RDS17BZ)",
+   "solve": "Four sensors cover the main doors and windows so automations know the moment something opens. Lights, alerts and routines can react without a proprietary alarm system.",
+   "why": "THIRDREALITY sensors pair with an unusually wide range of Zigbee hubs, from Echo to Home Assistant. AAA batteries and up to two-year battery life keep maintenance simple.",
+   "q": "THIRDREALITY Zigbee contact sensor 4 pack door window",
+   "img": "images/thirdreality-zigbee-contact-sensor-4pack.svg",
+   "url": "https://www.amazon.com/dp/B09XCZJMC5?tag=stickexplains-20"
   }
  ]
 }

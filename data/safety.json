@@ -569,6 +569,56 @@
    "q": "First Alert SMI105-AC hardwire smoke alarm 10 year battery",
    "img": "images/first-alert-smi105-ac-hardwire-smoke-alarm-1pack.svg",
    "url": "https://www.amazon.com/dp/B0CJMPZ65Q?tag=stickexplains-20"
+  },
+  {
+   "id": "kidde-kitchen-fire-extinguisher-711a-ressp-white",
+   "cat": "safety",
+   "name": "Kidde Fire Extinguisher for Kitchen, Residential, Single-Use, 711A (RESSP), White, 1-Pack",
+   "solve": "Cooking grease fires need a fast response that does not splash burning oil. This kitchen extinguisher uses a flared, low-velocity nozzle made for residential cooking fires.",
+   "why": "It is compact enough to mount near the kitchen exit with the included hanger. A pressure gauge makes readiness easy to check.",
+   "q": "Kidde kitchen fire extinguisher 711A RESSP white",
+   "img": "images/kidde-kitchen-fire-extinguisher-711a-ressp-white.svg",
+   "url": "https://www.amazon.com/dp/B0C634VLTV?tag=stickexplains-20"
+  },
+  {
+   "id": "fireavert-electric-stove-shutoff-3prong",
+   "cat": "safety",
+   "name": "FireAvert Electric Auto Stove Shut-Off Safety Device, 3-Prong",
+   "solve": "A forgotten burner can turn into a kitchen fire before anyone notices. FireAvert listens for the smoke alarm and cuts power to the electric stove automatically.",
+   "why": "It adds protection for older parents and busy households without changing how they cook. Installation sits behind the stove with no daily routine to remember.",
+   "q": "FireAvert electric auto stove shut-off 3 prong",
+   "img": "images/fireavert-electric-stove-shutoff-3prong.svg",
+   "url": "https://www.amazon.com/dp/B01DNRGGK4?tag=stickexplains-20"
+  },
+  {
+   "id": "toddleroo-easy-swing-lock-gate-series2-matte-bronze-31",
+   "cat": "safety",
+   "name": "Toddleroo by North States Easy Swing & Lock Baby Gate Series 2, 28.68-47.85\" Wide, 31\" Tall, Matte Bronze (5050)",
+   "solve": "Pressure gates are not suitable for the top of stairs. This hardware-mounted metal gate secures stairways and doorways with no threshold bar to trip over.",
+   "why": "The wide adjustment covers many openings without extensions. One-hand operation and swing control suit daily family use.",
+   "q": "Toddleroo North States Easy Swing Lock gate Series 2 matte bronze 31",
+   "img": "images/toddleroo-easy-swing-lock-gate-series2-matte-bronze-31.svg",
+   "url": "https://www.amazon.com/dp/B09JKVBHKS?tag=stickexplains-20"
+  },
+  {
+   "id": "quakehold-museum-putty-88111-neutral-2-64oz",
+   "cat": "safety",
+   "name": "Quakehold! 88111 Museum Putty Neutral 2.64 Oz.",
+   "solve": "Vases, collectibles and decor slide and fall during bumps, pets or tremors. A small pad of museum putty holds them in place without permanent adhesive.",
+   "why": "It is removable and reusable, so displays can be rearranged. One pack secures many small items around the home.",
+   "q": "Quakehold Museum Putty 88111 neutral 2.64 oz",
+   "img": "images/quakehold-museum-putty-88111-neutral-2-64oz.svg",
+   "url": "https://www.amazon.com/dp/B0002VA9NA?tag=stickexplains-20"
+  },
+  {
+   "id": "astroai-l7-cordless-tire-inflator-150psi",
+   "cat": "safety",
+   "name": "AstroAI L7 Tire Inflator Portable Air Compressor, 150 PSI Cordless",
+   "solve": "A low tire at home or on the road should not mean hunting for a gas-station air pump. This cordless inflator tops up car, bike and motorcycle tires with auto shut-off.",
+   "why": "The digital gauge and LED light make nighttime use easier. Its compact size fits in a trunk emergency kit.",
+   "q": "AstroAI L7 cordless tire inflator 150 PSI",
+   "img": "images/astroai-l7-cordless-tire-inflator-150psi.svg",
+   "url": "https://www.amazon.com/dp/B0CS3B7MD8?tag=stickexplains-20"
   }
  ]
 }

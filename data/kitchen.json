@@ -819,6 +819,56 @@
    "q": "Cuisinart ICE-21P1 1.5 quart ice cream maker white",
    "img": "images/cuisinart-ice-21p1-1-5-quart-ice-cream-maker-white.svg",
    "url": "https://www.amazon.com/dp/B003KYSLMW?tag=stickexplains-20"
+  },
+  {
+   "id": "dash-deluxe-egg-cooker-dec012bk-black",
+   "cat": "kitchen",
+   "name": "Dash Deluxe Egg Cooker, 12 Eggs, Black (DEC012BK)",
+   "solve": "It turns a dozen eggs into hard-boiled, poached or scrambled servings with one button and an auto shut-off. Meal-prep breakfasts stop depending on watching a pot and guessing doneness.",
+   "why": "Dash's Deluxe cooker doubles the capacity of the original 6-egg model while staying counter-friendly. Included trays cover poaching and omelets, not just boiling.",
+   "q": "Dash Deluxe egg cooker 12 eggs black DEC012BK",
+   "img": "images/dash-deluxe-egg-cooker-dec012bk-black.svg",
+   "url": "https://www.amazon.com/dp/B00ZGCKLE2?tag=stickexplains-20"
+  },
+  {
+   "id": "chemex-classic-8cup-cm-8a",
+   "cat": "kitchen",
+   "name": "Chemex Pour-Over Glass Coffeemaker, Classic Series, 8-Cup (CM-8A)",
+   "solve": "It brews clean, sweet pour-over coffee for a household without a machine taking over the counter. The thick bonded filters trap sediment and oils that make drip coffee taste muddy.",
+   "why": "The Chemex Classic is a decades-proven design that doubles as its own serving carafe. Borosilicate glass does not absorb flavors or odors between brews.",
+   "q": "Chemex Classic 8 cup pour over coffeemaker CM-8A",
+   "img": "images/chemex-classic-8cup-cm-8a.svg",
+   "url": "https://www.amazon.com/dp/B000I1WP7W?tag=stickexplains-20"
+  },
+  {
+   "id": "nordic-ware-anniversary-bundt-15cup-silver",
+   "cat": "kitchen",
+   "name": "Nordic Ware Anniversary Bundt Pan, 15 Cup, Silver (50037AMZM)",
+   "solve": "It bakes a large, evenly browned Bundt cake that releases with the classic fluted pattern intact. The 15-cup capacity handles full-size recipes that overflow smaller pans.",
+   "why": "Nordic Ware cast-aluminum Bundt pans are the benchmark for even baking and clean release. The Anniversary design's handles make a heavy filled pan safer to move.",
+   "q": "Nordic Ware Anniversary Bundt pan 15 cup silver",
+   "img": "images/nordic-ware-anniversary-bundt-15cup-silver.svg",
+   "url": "https://www.amazon.com/dp/B00004RFQ4?tag=stickexplains-20"
+  },
+  {
+   "id": "instant-pot-pro-6qt-black",
+   "cat": "kitchen",
+   "name": "Instant Pot Pro 6-Quart 10-in-1 Electric Pressure Cooker, Black (112-0123-01)",
+   "solve": "It pressure cooks, slow cooks, sautes and steams in one pot, cutting weeknight cooking time dramatically. The 6-quart size handles family meals and batch cooking without dominating the counter.",
+   "why": "The Pro line adds a better inner pot, steam-release handling and more programs over the basic Duo. It is one of the most recipe-supported appliances you can buy.",
+   "q": "Instant Pot Pro 6 quart 10-in-1 pressure cooker black",
+   "img": "images/instant-pot-pro-6qt-black.svg",
+   "url": "https://www.amazon.com/dp/B08PQ2KWHS?tag=stickexplains-20"
+  },
+  {
+   "id": "cosori-gooseneck-kettle-co108-nk-matte-black",
+   "cat": "kitchen",
+   "name": "COSORI Gooseneck Electric Kettle, 0.8L, Matte Black (CO108-NK)",
+   "solve": "Its precision gooseneck spout gives pour-over coffee the slow, controlled stream a regular kettle cannot. Preset temperatures take the guesswork out of green tea versus French press water.",
+   "why": "COSORI's kettle is a compact, well-built entry into temperature-controlled pouring. The matte black finish and counterbalanced handle suit a daily coffee station.",
+   "q": "COSORI gooseneck electric kettle 0.8L matte black CO108-NK",
+   "img": "images/cosori-gooseneck-kettle-co108-nk-matte-black.svg",
+   "url": "https://www.amazon.com/dp/B07T1CH2HH?tag=stickexplains-20"
   }
  ]
 }

@@ -819,6 +819,56 @@
    "q": "LEVOIT Vital 100S-P smart air purifier white LAP-V102S-WUS",
    "img": "images/levoit-vital-100s-p-white-lap-v102s-wus.svg",
    "url": "https://www.amazon.com/dp/B0BNDM2RNG?tag=stickexplains-20"
+  },
+  {
+   "id": "honeywell-home-t9-thermostat-rcht9510wfw",
+   "cat": "climate",
+   "name": "Honeywell Home T9 WiFi Smart Thermostat, Sensor-Ready, No Sensor Included (RCHT9510WFW)",
+   "solve": "It ends the daily fight over a hallway thermostat that never matches the rooms you actually live in. App and voice control plus room-sensor support let heating and cooling follow your schedule instead of guesswork.",
+   "why": "The T9 is a proven, widely supported smart thermostat with a clear color display and strong platform compatibility. Its sensor-ready design lets you add room sensors later without replacing the thermostat.",
+   "q": "Honeywell Home T9 WiFi smart thermostat RCHT9510WFW",
+   "img": "images/honeywell-home-t9-thermostat-rcht9510wfw.svg",
+   "url": "https://www.amazon.com/dp/B07N83WK9T?tag=stickexplains-20"
+  },
+  {
+   "id": "honeywell-quietset-tower-fan-hyf260-white",
+   "cat": "climate",
+   "name": "Honeywell QuietSet Whole Room Oscillating Tower Fan with Remote, White (HYF260)",
+   "solve": "It moves air through a stuffy bedroom or office without the roar of a box fan. Oscillation, multiple speed settings and a remote make overnight cooling easy to fine-tune from bed.",
+   "why": "QuietSet fans are a long-running, well-reviewed line built around low noise at sleep settings. The slim tower footprint fits corners where a pedestal fan will not.",
+   "q": "Honeywell QuietSet tower fan HYF260 white remote",
+   "img": "images/honeywell-quietset-tower-fan-hyf260-white.svg",
+   "url": "https://www.amazon.com/dp/B01N2P6V5P?tag=stickexplains-20"
+  },
+  {
+   "id": "delonghi-oil-radiator-trh0715ca-light-gray",
+   "cat": "climate",
+   "name": "De'Longhi Oil-Filled Radiator Space Heater, Light Gray (TRH0715CA)",
+   "solve": "It quietly warms a cold room without blowing dust around or drying the air like a fan heater. The sealed oil core keeps radiating gentle heat even as the thermostat cycles.",
+   "why": "De'Longhi oil radiators are a durable, silent option for bedrooms and home offices. Adjustable heat settings and caster wheels make it easy to move room to room.",
+   "q": "DeLonghi oil filled radiator heater TRH0715 light gray",
+   "img": "images/delonghi-oil-radiator-trh0715ca-light-gray.svg",
+   "url": "https://www.amazon.com/dp/B000FT1XZW?tag=stickexplains-20"
+  },
+  {
+   "id": "coway-airmega-250s-wifi",
+   "cat": "climate",
+   "name": "Coway Airmega 250S WiFi Air Purifier (AP-1720G)",
+   "solve": "It tackles dust, pollen and cooking odors in a living room while reporting air quality in the app. WiFi control lets you ramp it up before you get home instead of after the room already feels stale.",
+   "why": "Coway's Airmega line is consistently well regarded for filtration and quiet operation. The 250S adds app monitoring and scheduling over the non-WiFi model.",
+   "q": "Coway Airmega 250S WiFi air purifier",
+   "img": "images/coway-airmega-250s-wifi.svg",
+   "url": "https://www.amazon.com/dp/B08H4JLMYX?tag=stickexplains-20"
+  },
+  {
+   "id": "shark-clean-sense-hp102-white",
+   "cat": "climate",
+   "name": "Shark Clean Sense Air Purifier, White (HP102)",
+   "solve": "It senses airborne particles and adjusts fan speed automatically, so a dusty or smoky room gets cleaned without constant button presses. The display shows air quality at a glance, which makes it easy to tell when cooking or pollen is spiking.",
+   "why": "Shark's Clean Sense line pairs HEPA filtration with genuinely useful auto mode in a compact tower. It is a good fit for bedrooms and smaller living spaces.",
+   "q": "Shark Clean Sense air purifier HP102 white",
+   "img": "images/shark-clean-sense-hp102-white.svg",
+   "url": "https://www.amazon.com/dp/B09V1SS74T?tag=stickexplains-20"
   }
  ]
 }

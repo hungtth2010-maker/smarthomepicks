@@ -749,6 +749,56 @@
    "q": "Philips Hue White Ambiance A19 2 pack",
    "img": "images/philips-hue-white-ambiance-a19-2pack.svg",
    "url": "https://www.amazon.com/dp/B07QV9XLSD?tag=stickexplains-20"
+  },
+  {
+   "id": "philips-hue-dimmer-switch-v2-white-562777",
+   "cat": "lighting",
+   "name": "Philips Hue Smart Dimmer Switch with Remote, White, 1 Pack (562777)",
+   "solve": "Smart bulbs are useless to guests and kids when the only control is a phone app or a voice assistant. This wall-mountable remote gives anyone physical on/off, dimming and scene buttons exactly where a normal switch would be.",
+   "why": "It installs with adhesive and no wiring, detaches as a portable remote, and cycles four favorite scenes from one button. Battery life is measured in years, so it adds real wall control to a Hue setup without an electrician.",
+   "q": "Philips Hue Smart Dimmer Switch 562777 white 1 pack",
+   "img": "images/philips-hue-dimmer-switch-v2-white-562777.svg",
+   "url": "https://www.amazon.com/dp/B08W8GLPD5?tag=stickexplains-20"
+  },
+  {
+   "id": "philips-hue-bridge-pro-1pack",
+   "cat": "lighting",
+   "name": "Philips Hue Bridge Pro Smart Lighting Hub, 1-Pack (582114)",
+   "solve": "It unlocks full Hue automations, scenes and out-of-home control for large setups of 150+ lights and 50+ accessories. MotionAware can turn compatible Hue lights into motion sensors without extra hardware.",
+   "why": "For growing Hue homes it removes the original Bridge's device ceiling and adds Wi-Fi placement flexibility. Faster response and stronger encryption future-proof the lighting system.",
+   "q": "Philips Hue Bridge Pro smart lighting hub",
+   "img": "images/philips-hue-bridge-pro-1pack.svg",
+   "url": "https://www.amazon.com/dp/B0FMGNF87H?tag=stickexplains-20"
+  },
+  {
+   "id": "kasa-ks230-kit-v2-3way-dimmer-white",
+   "cat": "lighting",
+   "name": "Kasa Smart 3-Way Dimmer Switch Kit, White (KS230 KIT v2)",
+   "solve": "It makes a two-switch hallway or stairway circuit smart and dimmable from both ends, which single smart switches cannot do alone. App and voice control add schedules and away mode without a hub.",
+   "why": "It is an affordable, hub-free fix for the common 3-way dimming problem. ETL certification and Alexa/Google/SmartThings support suit most smart homes.",
+   "q": "Kasa KS230 KIT v2 3-way dimmer switch",
+   "img": "images/kasa-ks230-kit-v2-3way-dimmer-white.svg",
+   "url": "https://www.amazon.com/dp/B0BC2MWTR9?tag=stickexplains-20"
+  },
+  {
+   "id": "zooz-zen72-800lr-dimmer-white",
+   "cat": "lighting",
+   "name": "Zooz 800 Series Z-Wave Long Range Dimmer Switch ZEN72 800LR, White",
+   "solve": "Many smart dimmers force you to buy a matching add-on switch for the other end of a 3-way circuit. The ZEN72 wires directly to the existing regular switch, so hallways and staircases get smart dimming with one device.",
+   "why": "The 800-series Z-Wave Long Range radio, SmartStart and S2 security give it far better range and reliability than Wi-Fi dimmers in larger homes. Adjustable ramp rates, minimum brightness, multi-tap scenes and a night-light mode make it a favorite for serious Home Assistant, Hubitat and SmartThings setups.",
+   "q": "Zooz ZEN72 800LR Z-Wave dimmer switch white",
+   "img": "images/zooz-zen72-800lr-dimmer-white.svg",
+   "url": "https://www.amazon.com/dp/B09482M85Y?tag=stickexplains-20"
+  },
+  {
+   "id": "govee-smart-outdoor-string-lights-h7021-96ft",
+   "cat": "lighting",
+   "name": "Govee Smart Outdoor String Lights H7021, RGBIC Warm White 96ft (2 Ropes of 48ft)",
+   "solve": "Two 48ft smart strands turn a patio, balcony or backyard into usable evening space with warm white or color scenes. App and voice control remove the need to unplug outdoor lights manually every night.",
+   "why": "Shatterproof bulbs and scene/music modes suit year-round outdoor entertaining better than basic string lights. The two-rope layout fits L-shaped patios and fences.",
+   "q": "Govee Smart Outdoor String Lights H7021 96ft",
+   "img": "images/govee-smart-outdoor-string-lights-h7021-96ft.svg",
+   "url": "https://www.amazon.com/dp/B095K8MX7Y?tag=stickexplains-20"
   }
  ]
 }

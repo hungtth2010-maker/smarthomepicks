@@ -639,6 +639,56 @@
    "q": "Samsung HW-B550F soundbar subwoofer",
    "img": "images/samsung-hw-b550f-soundbar-titan-black.svg",
    "url": "https://www.amazon.com/dp/B0DY1VSC7F?tag=stickexplains-20"
+  },
+  {
+   "id": "sony-wh-1000xm6-black",
+   "cat": "entertainment",
+   "name": "Sony WH-1000XM6 Wireless Noise Canceling Headphones, Black (WH1000XM6B.UC)",
+   "solve": "Strong adaptive noise cancellation makes flights, open offices and noisy homes far easier to concentrate or rest in. The foldable design and compact case fix a key travel complaint of the previous generation.",
+   "why": "It is Sony's current flagship over-ear with 30-hour battery, multipoint Bluetooth and hi-res codec support. For frequent travelers it is a buy-once upgrade over budget ANC headphones.",
+   "q": "Sony WH-1000XM6 black noise canceling headphones",
+   "img": "images/sony-wh-1000xm6-black.svg",
+   "url": "https://www.amazon.com/dp/B0F3PQHWTZ?tag=stickexplains-20"
+  },
+  {
+   "id": "apple-airpods-4-anc-mxp93lla",
+   "cat": "entertainment",
+   "name": "Apple AirPods 4 Wireless Earbuds with Active Noise Cancellation, White (MXP93LL/A)",
+   "solve": "Open-ear earbuds usually force a choice between comfort and quiet, so household noise breaks focus during calls, work and TV listening. Active Noise Cancellation, Adaptive Audio and Transparency mode cut that background noise while still letting voices through when needed.",
+   "why": "The H2 chip, personalized spatial audio and wireless charging case make these an easy everyday upgrade for iPhone, iPad, Mac and Apple TV users. The Find My speaker in the case and IP54 resistance solve the two most common earbud annoyances: losing the case and worrying about sweat or splashes.",
+   "q": "Apple AirPods 4 with Active Noise Cancellation MXP93LL/A",
+   "img": "images/apple-airpods-4-anc-mxp93lla.svg",
+   "url": "https://www.amazon.com/dp/B0DGJ7HYG1?tag=stickexplains-20"
+  },
+  {
+   "id": "jbl-charge-6-black",
+   "cat": "entertainment",
+   "name": "JBL Charge 6 Portable Waterproof Bluetooth Speaker, Black (JBLCHARGE6BLKAM)",
+   "solve": "It delivers room-filling portable sound that survives pool, beach and backyard use with IP68 waterproofing and drop resistance. The built-in powerbank can top up a phone while music keeps playing.",
+   "why": "Up to 28 hours of playtime with Playtime Boost and Auracast pairing make it a durable group speaker. The removable strap makes it genuinely easy to carry between rooms and outdoors.",
+   "q": "JBL Charge 6 black portable speaker",
+   "img": "images/jbl-charge-6-black.svg",
+   "url": "https://www.amazon.com/dp/B0DN2ZCZX6?tag=stickexplains-20"
+  },
+  {
+   "id": "sennheiser-momentum-4-wireless-black",
+   "cat": "entertainment",
+   "name": "Sennheiser Momentum 4 Wireless Noise Cancelling Headphones, Black (509266)",
+   "solve": "Adaptive noise cancellation and a 60-hour battery remove the two biggest hassles of wireless headphones: background noise and constant charging. Smart Pause and transparency mode make interruptions at home or work painless.",
+   "why": "It is the long-battery alternative to flagship ANC headphones, often at a lower street price. Sennheiser's tuning and app EQ suit listeners who prioritize sound quality for music and movies.",
+   "q": "Sennheiser Momentum 4 Wireless black headphones",
+   "img": "images/sennheiser-momentum-4-wireless-black.svg",
+   "url": "https://www.amazon.com/dp/B0B6GHW1SX?tag=stickexplains-20"
+  },
+  {
+   "id": "bose-soundlink-plus-black",
+   "cat": "entertainment",
+   "name": "Bose SoundLink Plus Portable Bluetooth Speaker, Black (894040-0100)",
+   "solve": "It fills a room or patio with bigger bass than pocket speakers while staying portable enough to carry by its rope loop. Waterproof, dustproof construction handles kitchens, bathrooms and outdoor use.",
+   "why": "Up to 20 hours of battery and Bose app EQ make it a strong one-speaker solution for home and gatherings. It sits between the smaller Flex and larger Max for buyers who want fuller sound.",
+   "q": "Bose SoundLink Plus black portable speaker",
+   "img": "images/bose-soundlink-plus-black.svg",
+   "url": "https://www.amazon.com/dp/B0F7HVC62G?tag=stickexplains-20"
   }
  ]
 }

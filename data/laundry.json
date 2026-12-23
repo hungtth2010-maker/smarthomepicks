@@ -512,6 +512,56 @@
    "q": "Shout Advanced Set-In Stain Scrubber 8.7 oz",
    "img": "images/shout-advanced-set-in-stain-scrubber-8-7oz.svg",
    "url": "https://www.amazon.com/dp/B00I9JKBH6?tag=stickexplains-20"
+  },
+  {
+   "id": "clorox-2-for-colors-22oz",
+   "cat": "laundry",
+   "name": "Clorox 2 for Colors - Stain Remover and Color Brightener, 22 Ounces (Packaging May Vary)",
+   "solve": "Color loads often need stain help that chlorine bleach cannot give. This bleach-free additive can be added to the wash or used to pretreat stains while brightening colors.",
+   "why": "It is a familiar, low-cost laundry problem-solver for mixed color loads. The small 22 oz bottle also suits shoppers who want to try it before buying a large jug.",
+   "q": "Clorox 2 for Colors stain remover 22 oz",
+   "img": "images/clorox-2-for-colors-22oz.svg",
+   "url": "https://www.amazon.com/dp/B001GKZP6W?tag=stickexplains-20"
+  },
+  {
+   "id": "tru-earth-laundry-sheets-fresh-linen-32",
+   "cat": "laundry",
+   "name": "Tru Earth Laundry Detergent Sheets, Fresh Linen, 32 Sheets (Up to 64 Loads)",
+   "solve": "Heavy detergent jugs are awkward to carry, store and measure. These pre-measured strips dissolve in the wash and take almost no shelf space.",
+   "why": "They suit apartments, travel and shared laundry rooms where carrying liquid detergent is a hassle. The format also cuts plastic packaging compared with a jug.",
+   "q": "Tru Earth laundry detergent sheets Fresh Linen 64 loads",
+   "img": "images/tru-earth-laundry-sheets-fresh-linen-32.svg",
+   "url": "https://www.amazon.com/dp/B07SPVZLVQ?tag=stickexplains-20"
+  },
+  {
+   "id": "polder-wall-mount-accordion-drying-rack-white",
+   "cat": "laundry",
+   "name": "Polder Folding Wall-Mount 24-Inch Accordion Drying Rack, White",
+   "solve": "Delicates and sweaters need air-drying space that small laundry rooms rarely have. This rack expands for drying, then folds close to the wall.",
+   "why": "It turns unused wall space into roughly 12 feet of drying rods. Two bracket sets let it move between laundry room and bathroom.",
+   "q": "Polder wall mount accordion drying rack 24 inch white",
+   "img": "images/polder-wall-mount-accordion-drying-rack-white.svg",
+   "url": "https://www.amazon.com/dp/B000GBK2WO?tag=stickexplains-20"
+  },
+  {
+   "id": "nikwax-tech-wash-10oz",
+   "cat": "laundry",
+   "name": "Nikwax Tech Wash, 10 fl. oz.",
+   "solve": "Regular detergent residue can stop rain jackets and ski gear from shedding water. Tech Wash cleans technical fabrics while helping restore water repellency and breathability.",
+   "why": "It protects the performance of expensive Gore-Tex and DWR outerwear. One small bottle covers several garment washes.",
+   "q": "Nikwax Tech Wash 10 fl oz technical cleaner",
+   "img": "images/nikwax-tech-wash-10oz.svg",
+   "url": "https://www.amazon.com/dp/B000LN5O8O?tag=stickexplains-20"
+  },
+  {
+   "id": "salav-gs18-dj-standing-garment-steamer-black",
+   "cat": "laundry",
+   "name": "SALAV GS18-DJ Standing Garment Steamer, 1.8L Tank, 1500W, Black",
+   "solve": "Wrinkled shirts, dresses and curtains are slow to iron one by one. A standing steamer with a large tank handles a whole rail of clothes in one session.",
+   "why": "The 1.8L tank supports long continuous steaming without constant refills. Roll wheels and an adjustable pole make it practical for home use.",
+   "q": "SALAV GS18-DJ standing garment steamer 1.8L",
+   "img": "images/salav-gs18-dj-standing-garment-steamer-black.svg",
+   "url": "https://www.amazon.com/dp/B075Y9CB6K?tag=stickexplains-20"
   }
  ]
 }

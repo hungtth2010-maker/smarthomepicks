@@ -869,6 +869,46 @@
    "q": "Aqara Motion and Light Sensor P2 Matter Thread",
    "img": "images/aqara-motion-light-sensor-p2-white-ml-s03e.svg",
    "url": "https://www.amazon.com/dp/B0CT8W9NRB?tag=stickexplains-20"
+  },
+  {
+   "id": "ring-alarm-keypad-2nd-gen-white",
+   "cat": "security",
+   "name": "Ring Alarm Keypad (2nd Gen), White",
+   "solve": "A second keypad by a side door or bedroom lets household members arm and disarm without walking to the main entry. Clear Home, Away, and Disarmed modes reduce mistakes when people come and go.",
+   "why": "One keypad at the front door is awkward for garages, side doors, and bedrooms. Adding a second control point makes a Ring Alarm system easier for the whole household to use correctly.",
+   "q": "Ring Alarm Keypad 2nd Gen white",
+   "img": "images/ring-alarm-keypad-2nd-gen-white.svg",
+   "url": "https://www.amazon.com/dp/B07ZB2DFMB?tag=stickexplains-20"
+  },
+  {
+   "id": "schlage-be365-camelot-satin-nickel-keypad-deadbolt",
+   "cat": "security",
+   "name": "Schlage Camelot Electronic Keypad Deadbolt, Satin Nickel, BE365 V CAM 619",
+   "solve": "Keypad codes let family members and trusted guests enter without copying or hiding physical keys. A mechanical key backup still works if the battery runs down.",
+   "why": "Spare keys under mats and flowerpots are a weak security plan. A keypad deadbolt gives controlled code access without depending on Wi-Fi or an app.",
+   "q": "Schlage BE365 Camelot satin nickel keypad deadbolt",
+   "img": "images/schlage-be365-camelot-satin-nickel-keypad-deadbolt.svg",
+   "url": "https://www.amazon.com/dp/B000NJJ1MQ?tag=stickexplains-20"
+  },
+  {
+   "id": "tp-link-tapo-c225-pan-tilt-camera-white",
+   "cat": "security",
+   "name": "TP-Link Tapo C225 2K QHD Pan/Tilt Wi-Fi Camera, White",
+   "solve": "Pan and tilt coverage lets one indoor camera watch a wider room than a fixed lens. A physical privacy shield gives a clear way to block the lens when monitoring is not wanted.",
+   "why": "Indoor cameras are useful for pets, kids, and entry rooms, but a fixed view leaves blind spots. This pan and tilt model covers more of the room while keeping a physical privacy option.",
+   "q": "TP-Link Tapo C225 pan tilt camera white",
+   "img": "images/tp-link-tapo-c225-pan-tilt-camera-white.svg",
+   "url": "https://www.amazon.com/dp/B0CHM81YY4?tag=stickexplains-20"
+  },
+  {
+   "id": "reolink-argus-4-pro-solar-panel-black",
+   "cat": "security",
+   "name": "Reolink Argus 4 Pro 4K Dual-Lens 180-Degree Wireless Camera with 6W Solar Panel, Black",
+   "solve": "A dual-lens 180-degree view covers a driveway or yard with fewer blind spots than a narrow single-lens camera. Solar charging reduces ladder trips to swap or recharge batteries.",
+   "why": "Battery cameras often fail at the exact moment their charge runs out. A wide-view solar model keeps watch over outdoor areas with much less routine maintenance.",
+   "q": "Reolink Argus 4 Pro black solar panel",
+   "img": "images/reolink-argus-4-pro-solar-panel-black.svg",
+   "url": "https://www.amazon.com/dp/B0D8HY411D?tag=stickexplains-20"
   }
  ]
 }

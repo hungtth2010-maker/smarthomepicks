@@ -569,6 +569,56 @@
    "q": "OXO Good Grips StrongHold suction corner basket",
    "img": "images/oxo-stronghold-suction-corner-basket-clear.svg",
    "url": "https://www.amazon.com/dp/B06X16HNR3?tag=stickexplains-20"
+  },
+  {
+   "id": "bio-bidet-bb2000-bliss-elongated-white",
+   "cat": "bathroom",
+   "name": "Bio Bidet BB2000 Bliss Electric Bidet Toilet Seat, Elongated, White",
+   "solve": "Warm-water washing, a heated seat, and air drying upgrade an existing elongated toilet without replacing the whole fixture. The wireless remote keeps controls off the seat side, which helps in tight bathrooms.",
+   "why": "It turns a standard elongated toilet into a full bidet seat with warm water and a heated seat. That is a comfort and hygiene upgrade many bathrooms can add without a full remodel.",
+   "q": "Bio Bidet BB2000 Bliss elongated white bidet seat",
+   "img": "images/bio-bidet-bb2000-bliss-elongated-white.svg",
+   "url": "https://www.amazon.com/dp/B00GRM11R6?tag=stickexplains-20"
+  },
+  {
+   "id": "wet-and-forget-shower-cleaner-fresh-64oz",
+   "cat": "bathroom",
+   "name": "Wet & Forget Shower Cleaner Spray, Fresh Scent, 64 fl oz",
+   "solve": "A once-a-week spray-and-rinse routine attacks soap scum and grime before they harden into a scrubbing project. The large bottle covers many weekly applications, so the shower stays presentable with very little hands-on time.",
+   "why": "Soap scum builds quietly until glass and tile look permanently cloudy. A no-scrub weekly spray is an easy habit that keeps the shower clearer between deep cleans.",
+   "q": "Wet and Forget shower cleaner fresh scent 64 oz",
+   "img": "images/wet-and-forget-shower-cleaner-fresh-64oz.svg",
+   "url": "https://www.amazon.com/dp/B0B57SFPQT?tag=stickexplains-20"
+  },
+  {
+   "id": "moen-donnor-p5860-chrome-towel-ring",
+   "cat": "bathroom",
+   "name": "Moen Donnor Collection Chrome 6.25-Inch Wall-Mount Hand-Towel Ring, P5860",
+   "solve": "A wall-mounted ring keeps a hand towel beside the sink instead of draped over the counter or faucet. The open ring lets the towel hang unfolded enough to dry between uses.",
+   "why": "Hand towels end up on counters when there is no dedicated spot beside the sink. A simple chrome ring matches many faucets and makes the vanity look finished.",
+   "q": "Moen Donnor P5860 chrome towel ring",
+   "img": "images/moen-donnor-p5860-chrome-towel-ring.svg",
+   "url": "https://www.amazon.com/dp/B002FB2DEI?tag=stickexplains-20"
+  },
+  {
+   "id": "moen-gibson-6145-chrome-bathroom-faucet",
+   "cat": "bathroom",
+   "name": "Moen Gibson One-Handle Single-Hole Bathroom Sink Faucet, Chrome, 6145",
+   "solve": "One lever controls both flow and temperature, which is simpler than separate hot and cold handles for everyday use. The high-arc spout gives more clearance for handwashing and filling containers at the sink.",
+   "why": "A dated two-handle faucet makes a whole vanity look tired and is slower to adjust. This tall single-handle chrome model gives the sink a cleaner modern look and easier control.",
+   "q": "Moen Gibson 6145 chrome single handle bathroom faucet",
+   "img": "images/moen-gibson-6145-chrome-bathroom-faucet.svg",
+   "url": "https://www.amazon.com/dp/B01M0E3ZYS?tag=stickexplains-20"
+  },
+  {
+   "id": "clorox-toiletwand-system-16-refills",
+   "cat": "bathroom",
+   "name": "Clorox ToiletWand Disposable Toilet Cleaning System with Storage Caddy and 16 Refill Heads",
+   "solve": "Each disposable head clicks on, scrubs under the rim, and goes in the trash, so no dirty brush sits beside the toilet. The caddy keeps the wand and spare heads together for quick touch-ups.",
+   "why": "A reusable toilet brush is one of the least pleasant tools to store in a bathroom. Disposable scrubbing heads remove that storage problem and make quick cleans more likely to happen.",
+   "q": "Clorox ToiletWand system caddy 16 refill heads",
+   "img": "images/clorox-toiletwand-system-16-refills.svg",
+   "url": "https://www.amazon.com/dp/B07ZGHZVRY?tag=stickexplains-20"
   }
  ]
 }
