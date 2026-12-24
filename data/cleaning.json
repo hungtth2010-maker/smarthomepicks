@@ -769,6 +769,66 @@
    "q": "ECOVACS DEEBOT T30S Combo robot vacuum handheld",
    "img": "images/ecovacs-deebot-t30s-combo-black.svg",
    "url": "https://www.amazon.com/dp/B0D1FMPJJJ?tag=stickexplains-20"
+  },
+  {
+   "id": "bissell-steam-shot-omni-4171",
+   "cat": "cleaning",
+   "name": "BISSELL Steam Shot Omni Handheld Steam Cleaner with 7 Tools (4171)",
+   "solve": "Grout lines, stovetop edges and faucet bases collect grime that sprays and scrubbing barely touch. This handheld steamer blasts pressurized steam with seven interchangeable tools to loosen dirt in crevices without chemicals.",
+   "why": "It heats quickly, reaches the spots a mop and cloth cannot, and the tool set covers tile, grout, windows and upholstery in one small unit that stores in a cabinet.",
+   "q": "BISSELL Steam Shot Omni 4171",
+   "img": "images/bissell-steam-shot-omni-4171.svg",
+   "url": "https://www.amazon.com/dp/B0DCHDQZ4S?tag=stickexplains-20"
+  },
+  {
+   "id": "shark-vacmop-vm252-gray",
+   "cat": "cleaning",
+   "name": "Shark VACMOP Cordless Vacuum and Spray Mop, Gray (VM252)",
+   "solve": "Hard floors need vacuuming and then mopping, which means dragging out two machines for one room. The VACMOP vacuums debris and spray-mops in a single cordless pass, with disposable pads that trap the dirt you pick up.",
+   "why": "It is a proven Shark design for quick daily hard-floor cleanups, light enough to grab for spills and pet messes without a cord or a bucket.",
+   "q": "Shark VACMOP VM252 cordless spray mop",
+   "img": "images/shark-vacmop-vm252-gray.svg",
+   "url": "https://www.amazon.com/dp/B084BS1J9K?tag=stickexplains-20"
+  },
+  {
+   "id": "shark-rocket-pet-hv302-orange",
+   "cat": "cleaning",
+   "name": "Shark HV302 Rocket Pet Corded Stick Vacuum, Orange",
+   "solve": "Cordless sticks die mid-clean and full-size vacuums are too bulky for stairs and sofa seams. This corded Rocket Pet converts to a handheld, swivels around furniture, and includes a crevice tool, pet multi-tool and precision duster for hair and detail work.",
+   "why": "Corded power means suction never fades and there is no battery to replace, while the under-9-pound body and pet tools make it a strong small-home and pet-owner pick.",
+   "q": "Shark Rocket Pet HV302 corded stick vacuum",
+   "img": "images/shark-rocket-pet-hv302-orange.svg",
+   "url": "https://www.amazon.com/dp/B00EUKHACW?tag=stickexplains-20"
+  },
+  {
+   "id": "bissell-pet-hair-eraser-turbo-plus-24613",
+   "cat": "cleaning",
+   "name": "BISSELL Pet Hair Eraser Turbo Plus Lightweight Vacuum (24613)",
+   "solve": "Pet hair weaves into carpet and upholstery where ordinary vacuums skim over it. This lightweight upright uses a tangle-free brush roll and specialized pet tools to lift hair from floors, stairs and furniture.",
+   "why": "It is BISSELL's dedicated pet upright, distinct from their handheld erasers, with swivel steering and a quick-release wand for above-floor cleaning in pet homes.",
+   "q": "BISSELL Pet Hair Eraser Turbo Plus 24613",
+   "img": "images/bissell-pet-hair-eraser-turbo-plus-24613.svg",
+   "url": "https://www.amazon.com/dp/B07QXTS4KH?tag=stickexplains-20"
+  },
+  {
+   "id": "mr-clean-magic-eraser-extra-durable-10ct",
+   "cat": "cleaning",
+   "name": "Mr. Clean Magic Eraser Extra Durable Cleaning Pads with Durafoam, 10 Count (P_5854)",
+   "solve": "Scuffs on walls, soap scum in the shower and grime on sneaker soles resist ordinary sprays. These melamine Durafoam pads activate with water alone and micro-scrub marks off walls, tubs, doors and shoes.",
+   "why": "The Extra Durable version lasts longer than standard erasers before crumbling, and a 10-count box keeps a pad ready in the kitchen, bathroom and garage.",
+   "q": "Mr Clean Magic Eraser Extra Durable 10 count",
+   "img": "images/mr-clean-magic-eraser-extra-durable-10ct.svg",
+   "url": "https://www.amazon.com/dp/B08QTXPR9G?tag=stickexplains-20"
+  },
+  {
+   "id": "oxo-microfiber-extendable-duster-1334580",
+   "cat": "cleaning",
+   "name": "OXO Good Grips Microfiber Extendable Duster, Extends to 54 Inches (1334580)",
+   "solve": "Cabinet tops, ceiling fans and high shelves collect dust that a short duster cannot reach without a step stool. This duster extends to 54 inches with a pivoting, locking head that lies flat across shelf tops.",
+   "why": "The double-sided microfiber head traps dust without disposable refills and unsnaps for machine washing, and the twist-lock pole and soft grip make overhead dusting controlled rather than wobbly.",
+   "q": "OXO Good Grips microfiber extendable duster",
+   "img": "images/oxo-microfiber-extendable-duster-1334580.svg",
+   "url": "https://www.amazon.com/dp/B00940DV3K?tag=stickexplains-20"
   }
  ]
 }

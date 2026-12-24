@@ -909,6 +909,56 @@
    "q": "Reolink Argus 4 Pro black solar panel",
    "img": "images/reolink-argus-4-pro-solar-panel-black.svg",
    "url": "https://www.amazon.com/dp/B0D8HY411D?tag=stickexplains-20"
+  },
+  {
+   "id": "aqara-doorbell-camera-g410-black-ch-c09e",
+   "cat": "security",
+   "name": "Aqara Smart Doorbell Camera G410 with Chime, Black (CH-C09E)",
+   "solve": "A basic doorbell tells you nothing about who is at the door or what happened to a package. The G410 adds 2K video, HomeKit Secure Video, a chime and a built-in Matter hub, running wired or on battery.",
+   "why": "It is one of the few doorbells combining HomeKit Secure Video with a Matter hub, so it can anchor an Aqara/Apple smart home instead of just recording visitors.",
+   "q": "Aqara Doorbell Camera G410 black",
+   "img": "images/aqara-doorbell-camera-g410-black-ch-c09e.svg",
+   "url": "https://www.amazon.com/dp/B0F6CJ93GS?tag=stickexplains-20"
+  },
+  {
+   "id": "eufy-indoor-cam-e30-white-t8417",
+   "cat": "security",
+   "name": "eufy Indoor Cam E30 4K Pan/Tilt Plug-In Camera, White (T8417)",
+   "solve": "Checking on pets, kids or an empty room with a low-resolution fixed camera leaves blind spots and blurry faces. The E30 pans and tilts in 4K and can track movement automatically.",
+   "why": "eufy's on-device detection, HomeKit support and local microSD recording option make it a strong privacy-friendly indoor camera without a mandatory subscription.",
+   "q": "eufy Indoor Cam E30 white",
+   "img": "images/eufy-indoor-cam-e30-white-t8417.svg",
+   "url": "https://www.amazon.com/dp/B0DJVGZQW7?tag=stickexplains-20"
+  },
+  {
+   "id": "tapo-c246d-dual-lens-pan-tilt-camera-white",
+   "cat": "security",
+   "name": "TP-Link Tapo C246D 2K Indoor/Outdoor Dual-Lens Pan/Tilt Wired Security Camera, White, 1-Pack",
+   "solve": "One camera lens cannot watch a whole yard and zoom in on a face at the same time. The C246D pairs a fixed 125-degree 2K wide lens with a 2K pan/tilt telephoto lens that automatically tracks what the wide lens spots.",
+   "why": "IP65 weatherproofing, free AI person/pet/vehicle detection and local microSD storage up to 512 GB make it two cameras in one housing with no required subscription.",
+   "q": "Tapo C246D dual lens camera",
+   "img": "images/tapo-c246d-dual-lens-pan-tilt-camera-white.svg",
+   "url": "https://www.amazon.com/dp/B0F5KG51QF?tag=stickexplains-20"
+  },
+  {
+   "id": "arlo-essential-indoor-pan-tilt-2k-2cam-white-vmc3073",
+   "cat": "security",
+   "name": "Arlo Essential Indoor Pan Tilt Security Camera 2K, 2-Cam, White (VMC3073)",
+   "solve": "Covering two rooms usually means buying and managing two separate camera systems. This 2-pack of 2K pan/tilt indoor cameras watches both spaces from one Arlo app with automatic tracking.",
+   "why": "Arlo's mature app, privacy shutter-style indoor design and two-camera value make it an easy whole-home indoor monitoring starter kit.",
+   "q": "Arlo Essential Indoor Pan Tilt 2K 2 pack",
+   "img": "images/arlo-essential-indoor-pan-tilt-2k-2cam-white-vmc3073.svg",
+   "url": "https://www.amazon.com/dp/B0FLLJBGRN?tag=stickexplains-20"
+  },
+  {
+   "id": "wyze-cam-pan-v4-4k-white",
+   "cat": "security",
+   "name": "Wyze Cam Pan v4 4K Indoor/Outdoor Pan/Tilt Security Camera, White (WYZECPAN4_WH)",
+   "solve": "Budget pan/tilt cameras often blur faces and license plates beyond a few feet. The Cam Pan v4 steps up to 4K with 360-degree pan, color night vision and motion tracking for indoor or covered outdoor spots.",
+   "why": "Wyze keeps the price low while adding 4K, dual-band Wi-Fi and local microSD recording, making it a high-value upgrade over older 1080p pan cameras.",
+   "q": "Wyze Cam Pan v4 4K",
+   "img": "images/wyze-cam-pan-v4-4k-white.svg",
+   "url": "https://www.amazon.com/dp/B0F8VWZF5R?tag=stickexplains-20"
   }
  ]
 }

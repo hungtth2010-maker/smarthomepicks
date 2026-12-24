@@ -689,6 +689,56 @@
    "q": "Bose SoundLink Plus black portable speaker",
    "img": "images/bose-soundlink-plus-black.svg",
    "url": "https://www.amazon.com/dp/B0F7HVC62G?tag=stickexplains-20"
+  },
+  {
+   "id": "ugreen-hdmi-switch-3in1-55857",
+   "cat": "entertainment",
+   "name": "UGREEN HDMI Switch 3 in 1 Out 4K@60Hz with Remote, Black (55857)",
+   "solve": "TVs and monitors run out of HDMI ports once a console, streamer and Blu-ray player are connected. This switch routes three HDMI sources into one display input, selectable by remote or button, so cables stay plugged in.",
+   "why": "It supports 4K@60Hz with HDR10+ and HDCP 2.2, covering most streaming and console setups, and the IR remote means no reaching behind the TV to swap inputs.",
+   "q": "UGREEN HDMI switch 3 in 1 out 4K remote",
+   "img": "images/ugreen-hdmi-switch-3in1-55857.svg",
+   "url": "https://www.amazon.com/dp/B0DLN4RLQF?tag=stickexplains-20"
+  },
+  {
+   "id": "yamaha-rx-v385-av-receiver",
+   "cat": "entertainment",
+   "name": "Yamaha RX-V385 5.1-Channel 4K Ultra HD AV Receiver with Bluetooth, Black",
+   "solve": "TV speakers flatten movies and separate speakers need one hub to drive them. This 5.1-channel receiver powers a surround speaker setup, switches four HDMI sources, and adds Bluetooth music streaming.",
+   "why": "YPAO room calibration tunes the sound to the room with the included microphone, and 4K/60 HDR/Dolby Vision pass-through covers typical streaming and Blu-ray sources at an entry-level tier.",
+   "q": "Yamaha RX-V385 5.1 AV receiver Bluetooth",
+   "img": "images/yamaha-rx-v385-av-receiver.svg",
+   "url": "https://www.amazon.com/dp/B07BNXXJKB?tag=stickexplains-20"
+  },
+  {
+   "id": "polk-signa-s4-soundbar",
+   "cat": "entertainment",
+   "name": "Polk Audio Signa S4 Dolby Atmos 3.1.2 Soundbar with Wireless Subwoofer, Black",
+   "solve": "Flat-panel TV speakers make dialogue hard to hear and bass almost nonexistent. This 3.1.2 soundbar adds a dedicated center channel, up-firing Atmos height drivers and a wireless subwoofer in one package.",
+   "why": "VoiceAdjust lets you raise dialogue level independently, and one-cable HDMI eARC setup plus a slim bar profile suit most TVs without a full receiver/speaker system.",
+   "q": "Polk Signa S4 Dolby Atmos soundbar subwoofer",
+   "img": "images/polk-signa-s4-soundbar.svg",
+   "url": "https://www.amazon.com/dp/B09J753M18?tag=stickexplains-20"
+  },
+  {
+   "id": "sony-playstation-5-slim-disc-cfi-2015",
+   "cat": "entertainment",
+   "name": "Sony PlayStation 5 Disc Edition Console (Slim), 1TB SSD, White (CFI-2015)",
+   "solve": "Digital-only consoles lock buyers out of physical game discs, used games and 4K Blu-ray movies. The PS5 Slim disc edition plays PS5/PS4 discs and streams 4K entertainment from one compact console.",
+   "why": "The 1TB SSD and included DualSense controller cover current games, while the built-in Ultra HD Blu-ray drive doubles as the living-room movie player.",
+   "q": "PlayStation 5 slim disc edition console 1TB",
+   "img": "images/sony-playstation-5-slim-disc-cfi-2015.svg",
+   "url": "https://www.amazon.com/dp/B0CL61F39H?tag=stickexplains-20"
+  },
+  {
+   "id": "logitech-brio-4k-webcam-960-001105",
+   "cat": "entertainment",
+   "name": "Logitech Brio 4K Ultra HD Webcam with RightLight 3 and Dual Noise-Cancelling Mics, Black (960-001105)",
+   "solve": "Built-in laptop cameras look grainy and washed out on calls and streams, especially against a bright window. The Brio captures up to 4K/30 (1080p/60) with HDR RightLight 3 correction and adjustable field of view.",
+   "why": "Dual noise-cancelling mics, a privacy shade and Windows Hello face sign-in make it a strong one-device upgrade for work calls, streaming and recording.",
+   "q": "Logitech Brio 4K webcam RightLight",
+   "img": "images/logitech-brio-4k-webcam-960-001105.svg",
+   "url": "https://www.amazon.com/dp/B01N5UOYC4?tag=stickexplains-20"
   }
  ]
 }

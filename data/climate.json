@@ -869,6 +869,56 @@
    "q": "Shark Clean Sense air purifier HP102 white",
    "img": "images/shark-clean-sense-hp102-white.svg",
    "url": "https://www.amazon.com/dp/B09V1SS74T?tag=stickexplains-20"
+  },
+  {
+   "id": "ecobee-smart-thermostat-essential-white-eb-state7-01",
+   "cat": "climate",
+   "name": "ecobee Smart Thermostat Essential, White (EB-STATE7-01)",
+   "solve": "A basic thermostat heats and cools on a fixed schedule whether anyone is home or not. The Essential adds app/voice control, energy reports and ecobee's eco+ savings features at ecobee's lowest price tier.",
+   "why": "It brings the polished ecobee app and remote-sensor compatibility to buyers who do not need the Premium model's built-in voice assistant and air-quality sensing.",
+   "q": "ecobee Smart Thermostat Essential",
+   "img": "images/ecobee-smart-thermostat-essential-white-eb-state7-01.svg",
+   "url": "https://www.amazon.com/dp/B0DT9MC2Z9?tag=stickexplains-20"
+  },
+  {
+   "id": "honeywell-home-t6-pro-z-wave-th6320zw2007",
+   "cat": "climate",
+   "name": "Honeywell Home T6 Pro Z-Wave Programmable Thermostat, White (TH6320ZW2007/U)",
+   "solve": "Z-Wave smart-home owners often cannot find a thermostat that joins their hub instead of another Wi-Fi app. This T6 Pro variant speaks Z-Wave with SmartStart for hub-based schedules and automations.",
+   "why": "Honeywell's contractor-grade T6 platform and Z-Wave Long Range-era SmartStart pairing make it a dependable choice for Hubitat, SmartThings and similar systems.",
+   "q": "Honeywell T6 Pro Z-Wave TH6320ZW2007",
+   "img": "images/honeywell-home-t6-pro-z-wave-th6320zw2007.svg",
+   "url": "https://www.amazon.com/dp/B0BHTQF8NL?tag=stickexplains-20"
+  },
+  {
+   "id": "aranet4-home-co2-monitor-white-tdspc003",
+   "cat": "climate",
+   "name": "SAF Aranet4 Home Wireless CO2, Temperature and Humidity Monitor, White (TDSPC003.001)",
+   "solve": "Stuffy bedrooms and home offices build up CO2 that makes people drowsy, but you cannot see or smell it. The Aranet4 Home shows CO2, temperature and humidity on an e-ink screen so you know when to open a window or run ventilation.",
+   "why": "Its NDIR CO2 sensor, years-long AA battery life and app history have made it the reference portable CO2 monitor for homes, classrooms and offices.",
+   "q": "Aranet4 Home CO2 monitor",
+   "img": "images/aranet4-home-co2-monitor-white-tdspc003.svg",
+   "url": "https://www.amazon.com/dp/B07YY7BH2W?tag=stickexplains-20"
+  },
+  {
+   "id": "levoit-smart-pedestal-circulator-fan-grey-lpf-r432s",
+   "cat": "climate",
+   "name": "LEVOIT Smart Pedestal Circulator Fan, Grey (LPF-R432S-AUS)",
+   "solve": "A fixed fan cools one spot while the rest of the room stays stuffy. This 2-in-1 pedestal/tabletop circulator oscillates 120 degrees vertically and 90 degrees horizontally across 12 speeds to move air through the whole room.",
+   "why": "Wi-Fi app and voice control, a remote, four modes and quiet DC-motor operation make it a flexible bedroom or living-room air mover for warm nights.",
+   "q": "Levoit smart pedestal circulator fan",
+   "img": "images/levoit-smart-pedestal-circulator-fan-grey-lpf-r432s.svg",
+   "url": "https://www.amazon.com/dp/B0DZGPJCLY?tag=stickexplains-20"
+  },
+  {
+   "id": "dreo-solaris-718-tower-heater-30in-black-dr-hsh008",
+   "cat": "climate",
+   "name": "DREO Solaris 718 30-Inch Tower Space Heater with Remote, Black (DR-HSH008)",
+   "solve": "Heating the whole house for one cold room wastes energy, while small desk heaters cannot warm a living room. This 30-inch 1500W ceramic tower oscillates up to 120 degrees with a thermostat, ECO mode and remote to heat a large room zone.",
+   "why": "Five heat levels, three fan levels, a 1-12 hour timer and multiple safety protections make it a versatile winter room heater that also circulates air in fan mode.",
+   "q": "Dreo Solaris 718 tower heater 30 inch",
+   "img": "images/dreo-solaris-718-tower-heater-30in-black-dr-hsh008.svg",
+   "url": "https://www.amazon.com/dp/B0D9PXNHL6?tag=stickexplains-20"
   }
  ]
 }

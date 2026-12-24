@@ -869,6 +869,66 @@
    "q": "COSORI gooseneck electric kettle 0.8L matte black CO108-NK",
    "img": "images/cosori-gooseneck-kettle-co108-nk-matte-black.svg",
    "url": "https://www.amazon.com/dp/B07T1CH2HH?tag=stickexplains-20"
+  },
+  {
+   "id": "ninja-blast-portable-blender-bc151bk",
+   "cat": "kitchen",
+   "name": "Ninja Blast Portable Blender, Cordless, 18 oz Vessel, Black (BC151BK)",
+   "solve": "A full-size blender is overkill for one smoothie and useless away from an outlet. This cordless 18 oz blender recharges over USB-C and blends in the same vessel you drink from, with a leakproof sip lid and carry handle.",
+   "why": "It is Ninja's well-known single-serve portable model, so parts, reviews and support are easy to find, and the blend-and-go vessel means one less cup to wash.",
+   "q": "Ninja Blast portable blender BC151BK",
+   "img": "images/ninja-blast-portable-blender-bc151bk.svg",
+   "url": "https://www.amazon.com/dp/B0C2FF4JD1?tag=stickexplains-20"
+  },
+  {
+   "id": "owala-freesip-32oz-very-very-dark",
+   "cat": "kitchen",
+   "name": "Owala FreeSip Insulated Stainless Steel Water Bottle with Straw, 32 oz, Very, Very Dark (C03772)",
+   "solve": "Most straw bottles leak in a bag and force you to tilt or suck, never both. The FreeSip spout lets you sip upright through the built-in straw or tilt to swig, and the push-button lid locks shut with the carry loop.",
+   "why": "It is one of the most popular insulated bottles in the US, with triple-layer insulation, a wide mouth for ice and cleaning, and a genuinely leakproof locked lid for gym bags and backpacks.",
+   "q": "Owala FreeSip 32 oz Very Very Dark",
+   "img": "images/owala-freesip-32oz-very-very-dark.svg",
+   "url": "https://www.amazon.com/dp/B085DVHQ57?tag=stickexplains-20"
+  },
+  {
+   "id": "cuisinart-cpt180p1-4slice-toaster",
+   "cat": "kitchen",
+   "name": "Cuisinart 4-Slice Compact Stainless Steel Toaster, Brushed Stainless (CPT-180P1)",
+   "solve": "Families queue at a 2-slice toaster and fight over browning settings. This compact 4-slice toaster has two independent control panels with their own 6-setting dials and bagel, defrost and reheat buttons, so two pairs toast differently at once.",
+   "why": "Extra-wide 1.5-inch slots take bagels and thick bread, the brushed stainless body hides smudges, and Cuisinart backs it with a limited 3-year warranty.",
+   "q": "Cuisinart CPT-180P1 4 slice toaster",
+   "img": "images/cuisinart-cpt180p1-4slice-toaster.svg",
+   "url": "https://www.amazon.com/dp/B0000A1ZN1?tag=stickexplains-20"
+  },
+  {
+   "id": "joseph-joseph-nest9-plus-multicolor",
+   "cat": "kitchen",
+   "name": "Joseph Joseph Nest 9 Plus, 9-Piece Compact Food Preparation Set, MultiColor (40087)",
+   "solve": "Loose mixing bowls, a colander, a sieve and measuring cups eat a whole cabinet. The Nest 9 Plus stacks two mixing bowls, a colander, a stainless mesh sieve and five measuring cups into the footprint of the large bowl.",
+   "why": "It is the reference design for nesting prep sets: non-slip bases, wide carry handles, a pouring spout and moulded measurements on the small bowl, all dishwasher safe per the listing.",
+   "q": "Joseph Joseph Nest 9 Plus mixing bowls",
+   "img": "images/joseph-joseph-nest9-plus-multicolor.svg",
+   "url": "https://www.amazon.com/dp/B006BSBRWK?tag=stickexplains-20"
+  },
+  {
+   "id": "greenpan-valencia-pro-11in-skillet-gray",
+   "cat": "kitchen",
+   "name": "GreenPan Valencia Pro Ceramic Nonstick 11-Inch Frying Pan Skillet, Hard Anodized, Gray (CC002453-001)",
+   "solve": "Worn PTFE pans stick, scratch and cannot go from stovetop to a hot oven. This hard-anodized ceramic nonstick skillet is induction compatible and oven safe to 600F, so eggs release easily and the pan can finish dishes in the oven.",
+   "why": "Valencia Pro is GreenPan's established mid-range line, sized at 11 inches for everyday family cooking, with a stay-cool handle and a coating made without PFAS.",
+   "q": "GreenPan Valencia Pro 11 inch skillet",
+   "img": "images/greenpan-valencia-pro-11in-skillet-gray.svg",
+   "url": "https://www.amazon.com/dp/B07Z4R4JYS?tag=stickexplains-20"
+  },
+  {
+   "id": "insinkerator-badger5-half-hp-disposal",
+   "cat": "kitchen",
+   "name": "InSinkErator Badger 5 Garbage Disposal, Standard Series 1/2 HP Continuous Feed, Black",
+   "solve": "Food scraps clogging the sink and smelling up the trash are a daily kitchen annoyance. The Badger 5 grinds scraps with a 1/2 HP continuous-feed motor so they flush away instead of sitting in the bin.",
+   "why": "It is the long-running budget standard from the biggest disposal brand, compact enough for tight under-sink cabinets and simple for a plumber or handy homeowner to swap in.",
+   "q": "InSinkErator Badger 5 1/2 HP disposal",
+   "img": "images/insinkerator-badger5-half-hp-disposal.svg",
+   "url": "https://www.amazon.com/dp/B00004U9JO?tag=stickexplains-20"
   }
  ]
 }

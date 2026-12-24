@@ -562,6 +562,56 @@
    "q": "SALAV GS18-DJ standing garment steamer 1.8L",
    "img": "images/salav-gs18-dj-standing-garment-steamer-black.svg",
    "url": "https://www.amazon.com/dp/B075Y9CB6K?tag=stickexplains-20"
+  },
+  {
+   "id": "lg-styler-s3mfbn",
+   "cat": "laundry",
+   "name": "LG Styler Steam Closet with TrueSteam and Moving Hangers, Wi-Fi, Mirror Finish (S3MFBN)",
+   "solve": "Suits, dresses and coats pick up odors and wrinkles between wears but cannot go through a normal wash. This steam closet refreshes, deodorizes, sanitizes and gently dries up to 3 hangers plus pants using steam and moving hangers, no plumbing needed.",
+   "why": "It cuts dry-cleaning trips for lightly worn garments, the mirror door doubles as a dressing mirror, and Wi-Fi/ThinQ control fits a smart laundry or bedroom corner.",
+   "q": "LG Styler steam closet S3MFBN mirror",
+   "img": "images/lg-styler-s3mfbn.svg",
+   "url": "https://www.amazon.com/dp/B0932K1LR7?tag=stickexplains-20"
+  },
+  {
+   "id": "ge-profile-ultrafast-combo-pfq97hspvds",
+   "cat": "laundry",
+   "name": "GE Profile UltraFast 4.8 Cu Ft Smart Front Load Washer/Dryer Combo with Ventless Heat Pump, Carbon Graphite (PFQ97HSPVDS)",
+   "solve": "Small laundry spaces and homes without a dryer vent cannot fit a separate washer and dryer, and transferring loads is easy to forget. This all-in-one combo washes and ventless heat-pump dries in a single 28-inch unit, so a load goes in dirty and comes out dry.",
+   "why": "The 4.8 cu ft drum handles family-size loads, there is no external vent to install, and smart controls send cycle alerts to a phone.",
+   "q": "GE Profile UltraFast washer dryer combo ventless",
+   "img": "images/ge-profile-ultrafast-combo-pfq97hspvds.svg",
+   "url": "https://www.amazon.com/dp/B0C72WLSJ1?tag=stickexplains-20"
+  },
+  {
+   "id": "nori-press-steam-iron-navy-npg2",
+   "cat": "laundry",
+   "name": "Nori Press Travel Steam Iron, Handheld Dual-Plate Press with Optional Steam, 6 Fabric Settings, Navy (NPG2)",
+   "solve": "Small apartments and travel leave no room for an ironing board, and hanging steamers struggle with crisp collars and creases. The Nori Press sandwiches fabric between two heated plates to press and steam wrinkles out while the garment hangs.",
+   "why": "Six fabric settings cover delicates through linen, it packs like a hair straightener for trips, and it handles touch-ups faster than setting up a board.",
+   "q": "Nori Press travel steam iron no ironing board",
+   "img": "images/nori-press-steam-iron-navy-npg2.svg",
+   "url": "https://www.amazon.com/dp/B0BHZXKCQY?tag=stickexplains-20"
+  },
+  {
+   "id": "joseph-joseph-pocket-plus-50010",
+   "cat": "laundry",
+   "name": "Joseph Joseph Pocket Plus Folding Table-Top Ironing Board with Iron Storage Compartment, Black/Blue (50010)",
+   "solve": "Full-size ironing boards are bulky to store in small homes, yet ironing on a bed or table risks scorching surfaces. This board folds in half, hangs on a wall hook, and stores the iron inside its compartment.",
+   "why": "The 35.4 x 13 inch surface is big enough for shirts and trousers, the DripLock cover handles steam, and it disappears into a closet or behind a door between uses.",
+   "q": "Joseph Joseph Pocket Plus folding ironing board",
+   "img": "images/joseph-joseph-pocket-plus-50010.svg",
+   "url": "https://www.amazon.com/dp/B08QN4NPRH?tag=stickexplains-20"
+  },
+  {
+   "id": "blueland-laundry-tablets-120-free-clear",
+   "cat": "laundry",
+   "name": "BLUELAND 100% Plastic-Free Laundry Detergent Tablets, 120 Count, Free & Clear (TAB-AZ-120P-LD)",
+   "solve": "Liquid detergent jugs are bulky, easy to over-pour and leave plastic waste. These pre-measured tablets drop straight into the drum, one per load, in a compact compostable pouch.",
+   "why": "The Free & Clear formula suits fragrance-sensitive households, the 120-count pack covers months of laundry, and dosing is foolproof for shared or family laundry rooms.",
+   "q": "Blueland laundry detergent tablets 120 Free Clear",
+   "img": "images/blueland-laundry-tablets-120-free-clear.svg",
+   "url": "https://www.amazon.com/dp/B0CGV7HPHM?tag=stickexplains-20"
   }
  ]
 }

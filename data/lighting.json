@@ -799,6 +799,56 @@
    "q": "Govee Smart Outdoor String Lights H7021 96ft",
    "img": "images/govee-smart-outdoor-string-lights-h7021-96ft.svg",
    "url": "https://www.amazon.com/dp/B095K8MX7Y?tag=stickexplains-20"
+  },
+  {
+   "id": "philips-hue-solo-lightstrip-16ft-589903",
+   "cat": "lighting",
+   "name": "Philips Hue Solo Lightstrip 16 ft / 5 m Indoor Smart LED Base Kit (589903)",
+   "solve": "Plain rooms and shelves look flat with a single ceiling light. This cuttable 16 ft color strip adds indirect accent light along cabinets, desks or headboards and works by Bluetooth or with a Hue Bridge.",
+   "why": "It is Philips Hue's simpler, lower-cost strip line with full white-and-color output, so it fits existing Hue homes without the premium Gradient price.",
+   "q": "Philips Hue Solo lightstrip 16ft",
+   "img": "images/philips-hue-solo-lightstrip-16ft-589903.svg",
+   "url": "https://www.amazon.com/dp/B0D326FYQ4?tag=stickexplains-20"
+  },
+  {
+   "id": "elgato-light-strip-2m-10laa9901",
+   "cat": "lighting",
+   "name": "Elgato Light Strip 2 m RGBWW Smart LED Strip (10LAA9901)",
+   "solve": "Desk and streaming setups often have harsh shadows and dull backgrounds. This 2 m, 2000-lumen RGBWW strip mounts behind a desk or monitor and is controlled from the Elgato app or a Stream Deck.",
+   "why": "Elgato's creator-focused controls and bright, accurate whites make it a strong pick for home offices and streamers who already use Stream Deck.",
+   "q": "Elgato Light Strip 2m",
+   "img": "images/elgato-light-strip-2m-10laa9901.svg",
+   "url": "https://www.amazon.com/dp/B08WCFCP7J?tag=stickexplains-20"
+  },
+  {
+   "id": "lifx-indoor-supercolor-neon-flex-6-5ft",
+   "cat": "lighting",
+   "name": "LIFX Indoor SuperColor Neon Flex 6.5 ft 800-Lumen Matter LED Rope Light (LFXNEON6.5)",
+   "solve": "Bare LED strips show dotted hotspots and cannot hold a clean neon shape. This bendable matte-silicone rope gives a smooth glowing line with 24 color zones for desks, headboards and gaming setups, with Matter and no hub.",
+   "why": "LIFX SuperColor output, 1500K-9000K whites and hub-free Matter control make it one of the brightest, most flexible neon-style accents for a small space.",
+   "q": "LIFX Neon Flex 6.5ft indoor",
+   "img": "images/lifx-indoor-supercolor-neon-flex-6-5ft.svg",
+   "url": "https://www.amazon.com/dp/B0DRXVR632?tag=stickexplains-20"
+  },
+  {
+   "id": "kasa-ks200m-motion-sensor-switch-white",
+   "cat": "lighting",
+   "name": "Kasa Smart Motion Sensor Switch KS200M, White, 1-Pack",
+   "solve": "Hallways, laundry rooms and garages are easy to leave lit or fumble for in the dark. This switch turns lights on automatically when it senses motion and ambient darkness, then off again on a schedule.",
+   "why": "It combines motion sensing, schedules and Alexa/Google voice control in one wall switch with no hub, solving both convenience and wasted-light problems.",
+   "q": "Kasa KS200M motion switch",
+   "img": "images/kasa-ks200m-motion-sensor-switch-white.svg",
+   "url": "https://www.amazon.com/dp/B099KGWGQM?tag=stickexplains-20"
+  },
+  {
+   "id": "govee-gaming-light-bars-pro-h6048",
+   "cat": "lighting",
+   "name": "Govee Gaming Light Bars Pro 16-Inch Smart RGBIC Light Bars, 2-Pack (H6048)",
+   "solve": "A gaming or TV setup with only screen light feels flat and strains the eyes. These two 16-inch triple-sided RGBIC bars add music-sync bias and ambient color on either side of the monitor.",
+   "why": "Govee's app scene library, music sync and Alexa/Google support make it a plug-and-play ambience upgrade without adhesive strips.",
+   "q": "Govee Gaming Light Bars Pro H6048",
+   "img": "images/govee-gaming-light-bars-pro-h6048.svg",
+   "url": "https://www.amazon.com/dp/B0DYNX1WYG?tag=stickexplains-20"
   }
  ]
 }

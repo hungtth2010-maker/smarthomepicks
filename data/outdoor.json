@@ -659,6 +659,46 @@
    "q": "BLACK+DECKER LHT2436 40V hedge trimmer kit",
    "img": "images/black-decker-lht2436-40v-hedge-trimmer-kit.svg",
    "url": "https://www.amazon.com/dp/B00602J4MM?tag=stickexplains-20"
+  },
+  {
+   "id": "traeger-pro-575-bronze-tfb57gzeo",
+   "cat": "outdoor",
+   "name": "Traeger Pro 575 WiFIRE Wood Pellet Grill and Smoker, 575 Sq In, Bronze (TFB57GZEO)",
+   "solve": "Tending a charcoal or offset smoker for hours keeps the cook tied to the grill. This pellet grill holds temperature automatically and lets you monitor and adjust the cook from the WiFIRE app.",
+   "why": "575 sq in over two tiers, an 18 lb hopper and a 165-500°F range cover low-and-slow ribs through weeknight grilling for most families without the footprint of larger models.",
+   "q": "Traeger Pro 575 WiFIRE pellet grill bronze",
+   "img": "images/traeger-pro-575-bronze-tfb57gzeo.svg",
+   "url": "https://www.amazon.com/dp/B07T2FWL8Q?tag=stickexplains-20"
+  },
+  {
+   "id": "greenworks-40v-16in-mower-25322",
+   "cat": "outdoor",
+   "name": "Greenworks 40V 16-Inch Cordless Push Lawn Mower Kit with 4.0Ah Battery and Charger (25322)",
+   "solve": "Gas mowers need fuel, oil, pull-starts and storage space that small yards do not justify. This 40V cordless mower starts with a button, mulches or bags, and folds its handles for compact storage.",
+   "why": "The kit includes a 4.0Ah battery and charger that also fit other Greenworks 40V tools, and the light 16-inch deck suits small, flat lawns and tight gates.",
+   "q": "Greenworks 40V 16 inch cordless mower kit",
+   "img": "images/greenworks-40v-16in-mower-25322.svg",
+   "url": "https://www.amazon.com/dp/B00BBQVL5U?tag=stickexplains-20"
+  },
+  {
+   "id": "biolite-campstove-2-plus-csc0200",
+   "cat": "outdoor",
+   "name": "BioLite CampStove 2+ Wood-Burning Camp Stove with Electricity Generation and USB Charging, Stove Only (CSC0200)",
+   "solve": "Off-grid camping means carrying fuel canisters and watching phone batteries die. This stove burns twigs and sticks to cook, and its thermoelectric generator charges USB devices while the fire runs.",
+   "why": "Four fan speeds keep the fire efficient and nearly smokeless, the internal battery stores charge for later, and it packs down small for car camping and emergency kits.",
+   "q": "BioLite CampStove 2+ wood burning USB charging",
+   "img": "images/biolite-campstove-2-plus-csc0200.svg",
+   "url": "https://www.amazon.com/dp/B00FU8RBPE?tag=stickexplains-20"
+  },
+  {
+   "id": "flowtron-bk-15d-bug-zapper",
+   "cat": "outdoor",
+   "name": "Flowtron BK-15D Electronic Insect Killer Bug Zapper, 1/2 Acre Coverage, 15W UV Bulb",
+   "solve": "Mosquitoes and biting flies can make a patio or deck unusable on summer evenings. This hanging zapper lures flying insects with a 15W UV bulb (plus optional octenol attractant) and kills them on a 5,600V grid covering up to 1/2 acre.",
+   "why": "It is a long-running, simple plug-in design with a replaceable bulb and no sprays, suited to suburban yards where a half-acre unit is enough.",
+   "q": "Flowtron BK-15D electronic insect killer half acre",
+   "img": "images/flowtron-bk-15d-bug-zapper.svg",
+   "url": "https://www.amazon.com/dp/B00004R9VZ?tag=stickexplains-20"
   }
  ]
 }

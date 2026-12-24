@@ -839,6 +839,46 @@
    "q": "THIRDREALITY Zigbee contact sensor 4 pack door window",
    "img": "images/thirdreality-zigbee-contact-sensor-4pack.svg",
    "url": "https://www.amazon.com/dp/B09XCZJMC5?tag=stickexplains-20"
+  },
+  {
+   "id": "click-grow-smart-garden-9-gray-sgs98us",
+   "cat": "smart",
+   "name": "Click & Grow Smart Garden 9 Indoor Herb Garden Kit with Grow Light, 9 Plant Pods, Gray, SGS98US",
+   "solve": "Fresh herbs die on windowsills from wrong light and watering. The Smart Garden 9 automates LED light cycles and passive watering for nine pods, so basil, lettuce and tomatoes grow year-round indoors.",
+   "why": "The established countertop garden system with pre-seeded pods and a big refill catalog — no soil, pumps or gardening skill needed.",
+   "q": "Click Grow Smart Garden 9 gray",
+   "img": "images/click-grow-smart-garden-9-gray-sgs98us.svg",
+   "url": "https://www.amazon.com/dp/B076CN7764?tag=stickexplains-20"
+  },
+  {
+   "id": "withings-sleep-pad-wsm02-all-us",
+   "cat": "smart",
+   "name": "Withings Sleep - Sleep Tracking Pad Under the Mattress, WSM02-All-US",
+   "solve": "Wearables are uncomfortable to sleep in and easy to forget to charge. This thin pad slides under the mattress and tracks sleep cycles, heart rate, snoring and breathing disturbances automatically via Wi-Fi.",
+   "why": "Set-and-forget tracking from Withings' mature health app ecosystem, with nothing to wear and no nightly charging.",
+   "q": "Withings Sleep pad WSM02",
+   "img": "images/withings-sleep-pad-wsm02-all-us.svg",
+   "url": "https://www.amazon.com/dp/B078Z1B34S?tag=stickexplains-20"
+  },
+  {
+   "id": "phonesoap-3-uv-sanitizer-black",
+   "cat": "smart",
+   "name": "PhoneSoap 3 UV Cell Phone Sanitizer & Dual Universal Charger Box, Black 3.0",
+   "solve": "Phones pick up germs everywhere and wipes miss seams and speaker grilles. PhoneSoap 3 runs a 10-minute 360-degree UV-C cycle while charging through USB-A and USB-C ports.",
+   "why": "The original, best-known UV phone sanitizer, sized for large phones plus keys, earbuds and cards, so sanitizing becomes part of the nightly charge routine.",
+   "q": "PhoneSoap 3 black UV sanitizer",
+   "img": "images/phonesoap-3-uv-sanitizer-black.svg",
+   "url": "https://www.amazon.com/dp/B072R6MJKQ?tag=stickexplains-20"
+  },
+  {
+   "id": "furbo-360-dog-camera-furbo3",
+   "cat": "smart",
+   "name": "Furbo 360 Dog Camera with Barking Alerts, Rotating View and Treat Toss, No Subscription Needed, Furbo3",
+   "solve": "Leaving a dog home alone means no idea if it's barking, anxious or into trouble. Furbo 360 rotates for a full-room view, sends barking alerts, and lets you talk and toss treats from the app.",
+   "why": "The best-known treat-tossing pet camera, and this no-subscription edition keeps live view, rotation, two-way audio and treat toss working without a plan.",
+   "q": "Furbo 360 dog camera Furbo3",
+   "img": "images/furbo-360-dog-camera-furbo3.svg",
+   "url": "https://www.amazon.com/dp/B09GDQZLD1?tag=stickexplains-20"
   }
  ]
 }

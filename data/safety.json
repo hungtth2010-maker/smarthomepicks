@@ -619,6 +619,56 @@
    "q": "AstroAI L7 cordless tire inflator 150 PSI",
    "img": "images/astroai-l7-cordless-tire-inflator-150psi.svg",
    "url": "https://www.amazon.com/dp/B0CS3B7MD8?tag=stickexplains-20"
+  },
+  {
+   "id": "klein-ncvt3p-voltage-tester",
+   "cat": "safety",
+   "name": "Klein Tools NCVT3P Dual Range Non-Contact Voltage Tester, 12-1000V AC, with Flashlight",
+   "solve": "Guessing whether a wire or outlet is live before DIY electrical work is dangerous. This pen tester detects AC voltage without contact across two ranges and adds a flashlight for dark boxes.",
+   "why": "Klein is the electrician-standard brand; dual range covers low-voltage wiring through standard household circuits in a pocket tool.",
+   "q": "Klein NCVT3P voltage tester",
+   "img": "images/klein-ncvt3p-voltage-tester.svg",
+   "url": "https://www.amazon.com/dp/B08DQMX7YF?tag=stickexplains-20"
+  },
+  {
+   "id": "nar-cat-gen7-tourniquet-orange-30-0023",
+   "cat": "safety",
+   "name": "North American Rescue C-A-T Combat Application Tourniquet Gen 7, Rescue Orange, 30-0023",
+   "solve": "Severe limb bleeding can be fatal in minutes before help arrives. The C-A-T Gen 7 windlass tourniquet is designed for one-handed self-application to stop extremity bleeding in emergencies.",
+   "why": "The genuine North American Rescue Gen 7 is the widely issued standard; rescue orange is easy to spot in a kit, car or range bag.",
+   "q": "North American Rescue CAT Gen 7 orange",
+   "img": "images/nar-cat-gen7-tourniquet-orange-30-0023.svg",
+   "url": "https://www.amazon.com/dp/B07CP6Z1C4?tag=stickexplains-20"
+  },
+  {
+   "id": "zacurate-500dl-pulse-oximeter-royal-black",
+   "cat": "safety",
+   "name": "Zacurate Pro Series 500DL Fingertip Pulse Oximeter, Royal Black",
+   "solve": "Checking blood oxygen and pulse at home usually means a clinic visit. This fingertip oximeter gives a quick SpO2 and pulse reading for sports, aviation and general wellness tracking.",
+   "why": "A well-known consumer oximeter brand with a clear display and simple one-button use, sized for a first-aid kit or travel bag.",
+   "q": "Zacurate 500DL royal black",
+   "img": "images/zacurate-500dl-pulse-oximeter-royal-black.svg",
+   "url": "https://www.amazon.com/dp/B07PQ8WTC4?tag=stickexplains-20"
+  },
+  {
+   "id": "braun-thermoscan-7-irt6520us",
+   "cat": "safety",
+   "name": "Braun ThermoScan 7 Digital Ear Thermometer, IRT6520US",
+   "solve": "Checking a sick child's temperature with a slow underarm thermometer is stressful and often inaccurate. The ThermoScan 7 reads in the ear in seconds with Age Precision color guidance by age group.",
+   "why": "Braun's flagship ear thermometer is a pharmacy staple with pre-warmed tip for repeatable readings and disposable lens filters for hygiene.",
+   "q": "Braun ThermoScan 7 IRT6520US",
+   "img": "images/braun-thermoscan-7-irt6520us.svg",
+   "url": "https://www.amazon.com/dp/B07F4JJH1Z?tag=stickexplains-20"
+  },
+  {
+   "id": "zircon-studsensor-hd55",
+   "cat": "safety",
+   "name": "Zircon StudSensor HD55 Stud Finder / 4-Mode Multiscanner",
+   "solve": "Hanging shelves or a TV into drywall alone risks pull-out, and drilling blind can hit wires or pipes. The HD55 scans for stud edges/center plus metal and live AC wiring in four modes.",
+   "why": "Zircon is the category-standard brand, and the HD55 adds deep-scan and wire warning beyond basic stud finders at a homeowner price tier.",
+   "q": "Zircon StudSensor HD55",
+   "img": "images/zircon-studsensor-hd55.svg",
+   "url": "https://www.amazon.com/dp/B00OEIGOPO?tag=stickexplains-20"
   }
  ]
 }
