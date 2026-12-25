@@ -959,6 +959,46 @@
    "q": "Wyze Cam Pan v4 4K",
    "img": "images/wyze-cam-pan-v4-4k-white.svg",
    "url": "https://www.amazon.com/dp/B0F8VWZF5R?tag=stickexplains-20"
+  },
+  {
+   "id": "ring-spotlight-cam-4k-pro-plug-in-white",
+   "cat": "security",
+   "name": "Ring Spotlight Cam 4K Pro Plug-In Security Camera, White",
+   "solve": "Driveways and side yards are too dark and too far for a doorbell camera to identify people. This plug-in spotlight camera adds 4K wide-angle video, motion-activated lights and two-way talk with continuous power, so there is no battery to recharge.",
+   "why": "Continuous plug-in power plus spotlights makes it a fixed security light and camera in one for homes already on Ring or Alexa. The 4K sensor helps with faces and plates at driveway distance.",
+   "q": "Ring Spotlight Cam 4K Pro plug-in white",
+   "img": "images/ring-spotlight-cam-4k-pro-plug-in-white.svg",
+   "url": "https://www.amazon.com/dp/B0DZ8L5CWZ?tag=stickexplains-20"
+  },
+  {
+   "id": "schlage-encode-century-matte-black-be489",
+   "cat": "security",
+   "name": "Schlage Encode Smart Wi-Fi Deadbolt Lock with Century Trim, Matte Black (BE489WB CEN 622)",
+   "solve": "Sharing physical keys with guests, cleaners and dog walkers means rekeying when access should end. This Wi-Fi deadbolt lets owners create and delete touchscreen codes from an app, with a physical keyway as backup.",
+   "why": "Built-in Wi-Fi means no extra hub, and Schlage hardware has a long track record on front doors. Code management suits rentals and busy households alike.",
+   "q": "Schlage Encode Century matte black BE489",
+   "img": "images/schlage-encode-century-matte-black-be489.svg",
+   "url": "https://www.amazon.com/dp/B07HXMLCBT?tag=stickexplains-20"
+  },
+  {
+   "id": "tp-link-tapo-c110-2k-camera-4pack",
+   "cat": "security",
+   "name": "TP-Link Tapo C110 2K Indoor Wired Security Camera, 4-Pack (Tapo C110P4)",
+   "solve": "Checking on pets, kids and entry points room by room gets expensive with subscription cameras. This 4-pack of wired 2K indoor cameras covers several rooms with person/motion detection, two-way audio and local microSD storage options.",
+   "why": "Four wired cameras remove battery-charging chores and per-camera subscription pressure. A practical whole-home indoor set for pet and nursery monitoring.",
+   "q": "TP-Link Tapo C110 4-pack camera",
+   "img": "images/tp-link-tapo-c110-2k-camera-4pack.svg",
+   "url": "https://www.amazon.com/dp/B0BTTZQC79?tag=stickexplains-20"
+  },
+  {
+   "id": "philips-hue-secure-wired-camera-white-581504",
+   "cat": "security",
+   "name": "Philips Hue Secure Wired Smart Home Security Camera, White, 1 Pack (581504)",
+   "solve": "Hue households otherwise need a second app and ecosystem just for a camera. This wired 1080p indoor/outdoor camera puts motion alerts and live view in the Hue app, where motion can also trigger Hue lights.",
+   "why": "The natural camera for homes already invested in Hue lighting, with wired power instead of battery swaps. Light-and-alert automation is its edge over standalone cameras.",
+   "q": "Philips Hue Secure wired camera white 581504",
+   "img": "images/philips-hue-secure-wired-camera-white-581504.svg",
+   "url": "https://www.amazon.com/dp/B0CLBLFBNY?tag=stickexplains-20"
   }
  ]
 }

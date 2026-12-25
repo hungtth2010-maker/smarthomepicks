@@ -879,6 +879,46 @@
    "q": "Furbo 360 dog camera Furbo3",
    "img": "images/furbo-360-dog-camera-furbo3.svg",
    "url": "https://www.amazon.com/dp/B09GDQZLD1?tag=stickexplains-20"
+  },
+  {
+   "id": "switchbot-wifi-water-leak-detector-cable-w4402010-1pack",
+   "cat": "smart",
+   "name": "SwitchBot WiFi Water Leak Detector with 3.28 ft Sensing Cable, White, 1-Pack (W4402010)",
+   "solve": "Detects drips, leaks, and rising water under sinks, water heaters, and appliances, sounding a 100 dB adjustable alarm and sending app alerts. The 3.28 ft sensing cable reaches into tight spots the main unit cannot.",
+   "why": "Hub-free Wi-Fi alerts make it simple leak insurance for one high-risk spot like a water heater or washing machine. The IP67 body and long cable suit damp, hard-to-reach placements.",
+   "q": "SwitchBot WiFi water leak detector cable",
+   "img": "images/switchbot-wifi-water-leak-detector-cable-w4402010-1pack.svg",
+   "url": "https://www.amazon.com/dp/B0CRRMD559?tag=stickexplains-20"
+  },
+  {
+   "id": "inkbird-ibs-th3-wifi-temp-humidity-sensor-white",
+   "cat": "smart",
+   "name": "INKBIRD IBS-TH3 Wi-Fi Temperature and Humidity Sensor, White",
+   "solve": "Monitors temperature and humidity remotely over Wi-Fi with alarms, historical graphs, and exportable records, so problems in a nursery, wine cellar, terrarium, or storage room surface early. No gateway is needed.",
+   "why": "Direct Wi-Fi with a year of cloud history makes it a low-effort logger for spaces where conditions matter. Calibration support helps align readings with a trusted reference.",
+   "q": "INKBIRD IBS-TH3 WiFi temperature humidity sensor",
+   "img": "images/inkbird-ibs-th3-wifi-temp-humidity-sensor-white.svg",
+   "url": "https://www.amazon.com/dp/B0CHYBFRBB?tag=stickexplains-20"
+  },
+  {
+   "id": "sonoff-snzb-02d-zigbee-lcd-temp-humidity-sensor",
+   "cat": "smart",
+   "name": "SONOFF SNZB-02D Zigbee LCD Temperature and Humidity Sensor, 1-Pack",
+   "solve": "Shows room temperature and humidity on a large LCD while reporting to a Zigbee hub for automations like running a fan or humidifier at set thresholds. Stand, magnetic back, and adhesive options fit desks, fridges, and walls.",
+   "why": "The on-device display gives an instant reading without opening an app, which screenless sensors lack. Zigbee 3.0 support fits SONOFF bridges, Echo hubs, and Home Assistant setups.",
+   "q": "SONOFF SNZB-02D Zigbee LCD sensor",
+   "img": "images/sonoff-snzb-02d-zigbee-lcd-temp-humidity-sensor.svg",
+   "url": "https://www.amazon.com/dp/B0BYZP8NK2?tag=stickexplains-20"
+  },
+  {
+   "id": "aqara-valve-controller-t1-vc-x01d",
+   "cat": "smart",
+   "name": "Aqara Smart Valve Controller T1",
+   "solve": "Clamps onto an existing lever-handle water valve to open or shut it remotely from an app, with no plumbing changes. Paired with leak sensors, it can close the main supply automatically when water is detected.",
+   "why": "It turns a manual shutoff into an automatable safety device without cutting pipe, which suits leak-protection setups and vacation shutoffs. Battery power avoids wiring near plumbing.",
+   "q": "Aqara Smart Valve Controller T1",
+   "img": "images/aqara-valve-controller-t1-vc-x01d.svg",
+   "url": "https://www.amazon.com/dp/B0DB8KS8Q3?tag=stickexplains-20"
   }
  ]
 }

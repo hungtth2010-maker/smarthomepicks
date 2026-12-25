@@ -929,6 +929,66 @@
    "q": "InSinkErator Badger 5 1/2 HP disposal",
    "img": "images/insinkerator-badger5-half-hp-disposal.svg",
    "url": "https://www.amazon.com/dp/B00004U9JO?tag=stickexplains-20"
+  },
+  {
+   "id": "wusthof-classic-8-inch-chefs-knife-1040100120",
+   "cat": "kitchen",
+   "name": "Wusthof Classic 8-Inch Chef's Knife, Black (1040100120)",
+   "solve": "A dull, flexible stamped knife makes everyday prep slow and unsafe. This forged 8-inch chef's knife with a full bolster and riveted handle handles chopping, slicing and mincing as one main kitchen knife.",
+   "why": "A buy-once forged German chef's knife that can be honed and sharpened for decades. The classic profile suits cooks who want one dependable primary knife.",
+   "q": "Wusthof Classic 8 inch chef knife 1040100120",
+   "img": "images/wusthof-classic-8-inch-chefs-knife-1040100120.svg",
+   "url": "https://www.amazon.com/dp/B085V653KM?tag=stickexplains-20"
+  },
+  {
+   "id": "thermoworks-thermopop-2-dove-grey",
+   "cat": "kitchen",
+   "name": "ThermoWorks ThermoPop 2 Instant Read Thermometer, Dove Grey",
+   "solve": "Guessing doneness by time or color overcooks chicken and undercooks thick cuts. This instant-read thermometer gives a fast spot check with a large rotating display that stays readable at awkward angles.",
+   "why": "ThermoWorks accuracy and build quality at the value end of its range. A simple probe-and-display design with no app or pairing to manage.",
+   "q": "ThermoWorks ThermoPop 2 Dove Grey",
+   "img": "images/thermoworks-thermopop-2-dove-grey.svg",
+   "url": "https://www.amazon.com/dp/B0DC84NMV6?tag=stickexplains-20"
+  },
+  {
+   "id": "bodum-chambord-french-press-34oz-polished",
+   "cat": "kitchen",
+   "name": "Bodum 34oz Chambord French Press Coffee Maker, High-Heat Borosilicate Glass, Polished Stainless Steel",
+   "solve": "Paper-filter brewers strip body from coffee and need consumables on hand. This 34 oz French press brews full-immersion coffee for several cups with a stainless mesh filter and no electricity or pods.",
+   "why": "The original Chambord design with replaceable glass and filter parts, so it can be maintained for years. Sized for a household pot rather than a single mug.",
+   "q": "Bodum Chambord French press 34 oz polished",
+   "img": "images/bodum-chambord-french-press-34oz-polished.svg",
+   "url": "https://www.amazon.com/dp/B00008XEWG?tag=stickexplains-20"
+  },
+  {
+   "id": "cuisinart-griddler-gr-4nnas-stainless",
+   "cat": "kitchen",
+   "name": "Cuisinart Griddler Indoor Grill, Panini Press, Sandwich Maker & More, 5-in-1, Stainless Steel (GR-4NNAS)",
+   "solve": "Apartment kitchens without outdoor grilling still want pressed sandwiches, burgers and griddle breakfasts. The Griddler's reversible plates work as a contact grill, panini press and open flat griddle in one footprint.",
+   "why": "Reversible, removable plates are the difference between a press that gets used and one that is hard to clean. It covers panini, grilling and griddle jobs without three appliances.",
+   "q": "Cuisinart Griddler GR-4NNAS panini press",
+   "img": "images/cuisinart-griddler-gr-4nnas-stainless.svg",
+   "url": "https://www.amazon.com/dp/B0FFTRHTNP?tag=stickexplains-20"
+  },
+  {
+   "id": "keurig-k-supreme-coffee-maker-black",
+   "cat": "kitchen",
+   "name": "Keurig K-Supreme Single Serve K-Cup Pod Coffee Maker, MultiStream Technology, 4 Brew Sizes, 66oz Dual-Position Removable Reservoir, Black",
+   "solve": "Single-cup households waste coffee and time brewing full pots or refilling a tiny tank daily. The K-Supreme's 66oz dual-position reservoir fits narrow counters and brews four sizes back to back.",
+   "why": "The dual-position reservoir is the practical fix for tight counters, and MultiStream brewing is Keurig's step up from basic pod extraction. A proven mainstream model with pods available everywhere.",
+   "q": "Keurig K-Supreme coffee maker black",
+   "img": "images/keurig-k-supreme-coffee-maker-black.svg",
+   "url": "https://www.amazon.com/dp/B0892TW82K?tag=stickexplains-20"
+  },
+  {
+   "id": "panasonic-sd-r2550-bread-machine",
+   "cat": "kitchen",
+   "name": "Panasonic Bread Machine, Automatic Bread Maker with 20 Presets and Advanced Temperature Sensor, Gluten Free Baking, Raisin Nut Dispenser (SD-R2550)",
+   "solve": "Homemade bread fails when room temperature throws off rising and baking times. This Panasonic machine uses a temperature sensor and 20 presets, including gluten-free, and adds raisins or nuts automatically from its dispenser.",
+   "why": "Panasonic bread machines are the long-running benchmark for consistent loaves, and the dispenser removes the mid-cycle add-in step. Gluten-free presets widen its use beyond basic white bread.",
+   "q": "Panasonic SD-R2550 bread machine",
+   "img": "images/panasonic-sd-r2550-bread-machine.svg",
+   "url": "https://www.amazon.com/dp/B0B6GPNQBN?tag=stickexplains-20"
   }
  ]
 }

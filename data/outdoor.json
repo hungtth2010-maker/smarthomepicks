@@ -699,6 +699,56 @@
    "q": "Flowtron BK-15D electronic insect killer half acre",
    "img": "images/flowtron-bk-15d-bug-zapper.svg",
    "url": "https://www.amazon.com/dp/B00004R9VZ?tag=stickexplains-20"
+  },
+  {
+   "id": "weber-q1200-portable-gas-grill-black-51010001",
+   "cat": "outdoor",
+   "name": "Weber Q1200 Liquid Propane Portable Gas Grill, Black (51010001)",
+   "solve": "Gives small patios, tailgates and campsites a real cast-iron-grate gas grill without a full-size cart. Its single 8,500 BTU burner and folding side tables suit cooking for a small group in tight outdoor space.",
+   "why": "A long-running, well-known portable grill from Weber that fills a tabletop-grilling gap next to the catalog's kettle, pellet and pizza-oven picks. Replacement-part support and the folding-table format make it an easy problem-solver to explain.",
+   "q": "Weber Q1200 portable gas grill black",
+   "img": "images/weber-q1200-portable-gas-grill-black-51010001.svg",
+   "url": "https://www.amazon.com/dp/B00RFXS1Z6?tag=stickexplains-20"
+  },
+  {
+   "id": "coleman-sundome-4-person-tent-navy-blue-2207036",
+   "cat": "outdoor",
+   "name": "Coleman Sundome Camping Tent with Rainfly, 4-Person, Navy Blue (2207036)",
+   "solve": "Provides simple, weather-sheltered sleeping space for car camping, festivals and backyard sleepovers without a complex pitch. The 9 x 7 ft floor fits one queen air bed and the included rainfly and WeatherTec construction help block wind and rain.",
+   "why": "Coleman's classic entry-level dome tent is a recognizable, broadly useful outdoor staple the catalog does not yet cover. Its quick setup and queen-bed fit are clear, demonstrable benefits for casual campers.",
+   "q": "Coleman Sundome 4 person tent navy",
+   "img": "images/coleman-sundome-4-person-tent-navy-blue-2207036.svg",
+   "url": "https://www.amazon.com/dp/B0D7QHY574?tag=stickexplains-20"
+  },
+  {
+   "id": "thermacell-mr300g-mosquito-repeller-green",
+   "cat": "outdoor",
+   "name": "Thermacell Fuel-ZoneGuard Extreme Fuel Powered Mosquito Repeller, Green (MR300G)",
+   "solve": "Creates a scent-free 15-foot mosquito-protection zone around a patio chair, campsite or fishing spot without spray on skin. It runs on a compact fuel cartridge with replaceable repellent mats, so there is no cord or charging to manage outdoors.",
+   "why": "A fuel-powered, grab-and-go alternative to the catalog's rechargeable Thermacell E55, suited to camping and hunting where charging is inconvenient. The no-spray zone concept is a distinct, easy-to-show benefit.",
+   "q": "Thermacell MR300 portable mosquito repeller green",
+   "img": "images/thermacell-mr300g-mosquito-repeller-green.svg",
+   "url": "https://www.amazon.com/dp/B07JCQ8GQJ?tag=stickexplains-20"
+  },
+  {
+   "id": "solo-stove-mesa-xl-tabletop-fire-pit-stainless-steel",
+   "cat": "outdoor",
+   "name": "Solo Stove Mesa XL 7-Inch Tabletop Fire Pit with Stand, Stainless Steel (SSMESA-XL-SS)",
+   "solve": "Brings a small, low-smoke wood or pellet flame to a patio table where a full-size fire pit will not fit. The 7-inch, 2.3 lb stainless body with folding stand and carry bag suits s'mores and short evening fires in small outdoor spaces.",
+   "why": "It extends the catalog's Solo Stove Bonfire/Ranger line into tabletop and balcony-scale spaces those pits cannot serve. The smokeless secondary-burn design is the brand's proven hook in a giftable size.",
+   "q": "Solo Stove Mesa XL tabletop fire pit stainless",
+   "img": "images/solo-stove-mesa-xl-tabletop-fire-pit-stainless-steel.svg",
+   "url": "https://www.amazon.com/dp/B0BV6B3QWG?tag=stickexplains-20"
+  },
+  {
+   "id": "rtic-52qt-ultra-light-wheeled-cooler-dark-grey",
+   "cat": "outdoor",
+   "name": "RTIC 52 QT Ultra-Light Wheeled Hard Cooler, Dark Grey & Cool Grey (19331)",
+   "solve": "Lets one person roll a large load of drinks and ice to the beach, tailgate or campsite instead of carrying a heavy rotomolded box. All-terrain wheels, a tow handle and thick foam insulation keep contents cold for multi-day outings.",
+   "why": "A wheeled, lighter-weight alternative to the catalog's YETI hard coolers, aimed at group beach and tailgate loads. The one-person tow story is a clear, visual problem-solver angle.",
+   "q": "RTIC 52 QT Ultra-Light wheeled cooler grey",
+   "img": "images/rtic-52qt-ultra-light-wheeled-cooler-dark-grey.svg",
+   "url": "https://www.amazon.com/dp/B0C7WL677D?tag=stickexplains-20"
   }
  ]
 }

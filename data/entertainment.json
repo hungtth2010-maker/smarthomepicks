@@ -739,6 +739,56 @@
    "q": "Logitech Brio 4K webcam RightLight",
    "img": "images/logitech-brio-4k-webcam-960-001105.svg",
    "url": "https://www.amazon.com/dp/B01N5UOYC4?tag=stickexplains-20"
+  },
+  {
+   "id": "jbl-flip-7-black-jblflip7blkam",
+   "cat": "entertainment",
+   "name": "JBL Flip 7 Portable Waterproof and Drop-Proof Bluetooth Speaker, Black (JBLFLIP7BLKAM)",
+   "solve": "Gives room-to-room and outdoor listening from a bottle-sized speaker instead of thin phone audio. Its IP68 waterproof/dustproof and drop-proof build suits pools, beaches, and kitchens where splashes and knocks are common.",
+   "why": "It is JBL's current Flip generation, a well-known portable-speaker line, with stronger sealing and USB-C audio than the Flip 6 already in the catalog. The familiar form factor makes it an easy upgrade pick for everyday home and travel use.",
+   "q": "JBL Flip 7 black portable speaker",
+   "img": "images/jbl-flip-7-black-jblflip7blkam.svg",
+   "url": "https://www.amazon.com/dp/B0DMV3BMGP?tag=stickexplains-20"
+  },
+  {
+   "id": "beats-pill-2024-matte-black-mw443lla",
+   "cat": "entertainment",
+   "name": "Beats Pill (2024) Portable Bluetooth Speaker, Matte Black (MW443LL/A)",
+   "solve": "Replaces weak phone or laptop speakers with fuller portable sound that works with both iPhone and Android. Up to 24 hours of battery, IP67 resistance, and USB-C charge-out also help when a phone battery runs low away from an outlet.",
+   "why": "A recognizable Apple-owned brand with dual iOS/Android pairing and Find My support on both ecosystems, which few portable speakers match. Its long battery life differentiates it from shorter-lived compact speakers already in the catalog.",
+   "q": "Beats Pill 2024 Matte Black speaker",
+   "img": "images/beats-pill-2024-matte-black-mw443lla.svg",
+   "url": "https://www.amazon.com/dp/B0D4SX9RC6?tag=stickexplains-20"
+  },
+  {
+   "id": "sony-ult-field-1-black-srsult10b",
+   "cat": "entertainment",
+   "name": "Sony ULT FIELD 1 Waterproof Portable Bluetooth Speaker, Black (SRSULT10B)",
+   "solve": "Adds bass-forward portable sound for patios, garages, showers, and beach trips where a regular speaker risks water or drop damage. The IP67, shockproof build and detachable strap make it easy to hang or carry between rooms and outdoors.",
+   "why": "Sony's ULT bass-boost line gives this compact speaker a distinct identity next to the smaller SRS-XB100 already cataloged. It is a durable, mainstream-brand option for wet or rough-use spots around the home.",
+   "q": "Sony ULT FIELD 1 black speaker SRSULT10B",
+   "img": "images/sony-ult-field-1-black-srsult10b.svg",
+   "url": "https://www.amazon.com/dp/B0CXL4FQBK?tag=stickexplains-20"
+  },
+  {
+   "id": "marshall-acton-iii-black-1006008",
+   "cat": "entertainment",
+   "name": "Marshall Acton III Bluetooth Home Speaker, Black (1006008)",
+   "solve": "Fills a bedroom, kitchen, or office with stereo sound from one shelf-sized box, without separate speakers or an amplifier. Physical volume, bass, and treble knobs plus Bluetooth and a 3.5mm aux input make phone, laptop, and turntable playback simple.",
+   "why": "Its amp-style design and tactile knobs suit buyers who want a permanent home speaker that looks good on a shelf, unlike the portable speakers dominating this category. Marshall is a well-known audio brand and this is its compact home model.",
+   "q": "Marshall Acton III black home speaker",
+   "img": "images/marshall-acton-iii-black-1006008.svg",
+   "url": "https://www.amazon.com/dp/B0BC27MM5Z?tag=stickexplains-20"
+  },
+  {
+   "id": "beyerdynamic-dt-770-pro-80-ohm-gray-474746",
+   "cat": "entertainment",
+   "name": "beyerdynamic DT 770 PRO 80 Ohm Over-Ear Closed-Back Studio Headphones, Gray (474746)",
+   "solve": "Lets home-studio, podcast, and late-night listeners hear detailed audio without disturbing others or leaking sound into a microphone. The closed-back design and soft velour ear pads support long recording, editing, and monitoring sessions.",
+   "why": "It is a long-standing studio standard from a respected headphone maker, adding a wired monitoring option beside the wireless noise-cancelling models already in the catalog. Replaceable parts and pads support long-term ownership.",
+   "q": "beyerdynamic DT 770 PRO 80 ohm headphones",
+   "img": "images/beyerdynamic-dt-770-pro-80-ohm-gray-474746.svg",
+   "url": "https://www.amazon.com/dp/B0016MNAAI?tag=stickexplains-20"
   }
  ]
 }

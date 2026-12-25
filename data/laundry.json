@@ -612,6 +612,56 @@
    "q": "Blueland laundry detergent tablets 120 Free Clear",
    "img": "images/blueland-laundry-tablets-120-free-clear.svg",
    "url": "https://www.amazon.com/dp/B0CGV7HPHM?tag=stickexplains-20"
+  },
+  {
+   "id": "nellies-laundry-soda-100-load",
+   "cat": "laundry",
+   "name": "Nellie's Laundry Soda, Concentrated Laundry Detergent Powder, 100 Load, Fragrance-Free, 52.8 oz / 3.3 lb",
+   "solve": "A concentrated fragrance-free powder for households that want laundry cleaned without added scent. The 100-load tin keeps a compact supply by the machine instead of bulky liquid jugs.",
+   "why": "Nellie's is a well-known laundry brand and this is its flagship powder in a clearly defined size. It fills the fragrance-free, powder-detergent slot that liquid and pac picks do not cover.",
+   "q": "Nellie's Laundry Soda 100 load fragrance free",
+   "img": "images/nellies-laundry-soda-100-load.svg",
+   "url": "https://www.amazon.com/dp/B00M39VE0G?tag=stickexplains-20"
+  },
+  {
+   "id": "woolite-darks-defense-50oz",
+   "cat": "laundry",
+   "name": "Woolite Darks Defense Liquid Laundry Detergent, 33 Loads, 50 Fl Oz, Moonlight Breeze",
+   "solve": "Dark clothes fade and pick up lint-like dullness when washed with regular detergent. This formula is made for dark loads to help keep blacks and deep colors looking dark.",
+   "why": "Woolite is the established name in fabric-care detergents, and a darks-specific wash is a distinct problem-solver rather than another general detergent. The 50 oz size and scent are consistently tied to this ASIN.",
+   "q": "Woolite Darks Defense 50 oz Moonlight Breeze",
+   "img": "images/woolite-darks-defense-50oz.svg",
+   "url": "https://www.amazon.com/dp/B00IB199HU?tag=stickexplains-20"
+  },
+  {
+   "id": "tide-pods-original-76ct",
+   "cat": "laundry",
+   "name": "Tide PODS Laundry Detergent Pacs, 3-in-1, 76 Count, Original Scent, HE Compatible",
+   "solve": "Measuring liquid detergent is messy and easy to over-pour. These pre-measured pacs drop straight into the drum for a consistent dose per load.",
+   "why": "Tide PODS are the category-defining laundry pac from a major brand, and the 76-count Original tub is a standard household size. Count, scent and model agree across sources.",
+   "q": "Tide PODS 76 count Original",
+   "img": "images/tide-pods-original-76ct.svg",
+   "url": "https://www.amazon.com/dp/B0BJMTY6X1?tag=stickexplains-20"
+  },
+  {
+   "id": "carbona-stain-devils-8-3pack",
+   "cat": "laundry",
+   "name": "Carbona Stain Devils #8, Coffee, Tea, Wine & Juice, 1.7 Fl Oz, 3 Pack",
+   "solve": "Coffee, tea, red wine and juice stains often survive a normal wash and set permanently. This targeted formula is made specifically for those drink stains before laundering.",
+   "why": "Carbona's numbered Stain Devils line is a long-standing stain-removal specialist, and #8 covers the most common drink spills. The 3-pack keeps a bottle in the kitchen and laundry room.",
+   "q": "Carbona Stain Devils number 8 coffee wine",
+   "img": "images/carbona-stain-devils-8-3pack.svg",
+   "url": "https://www.amazon.com/dp/B07VX9MHV2?tag=stickexplains-20"
+  },
+  {
+   "id": "oxiclean-white-revive-5lb",
+   "cat": "laundry",
+   "name": "OxiClean White Revive Laundry Whitener and Stain Remover Powder, 5 lb (80 oz)",
+   "solve": "Whites turn grey and dingy over time, and chlorine bleach can damage fabrics and colors. This chlorine-free, color-safe powder is made to whiten whites and lift stains in the wash.",
+   "why": "OxiClean is a household-name laundry booster and White Revive targets the specific dingy-whites problem. Recent tracker checks tie this ASIN to the 5 lb tub consistently.",
+   "q": "OxiClean White Revive 5 lb powder",
+   "img": "images/oxiclean-white-revive-5lb.svg",
+   "url": "https://www.amazon.com/dp/B00IA9QTAI?tag=stickexplains-20"
   }
  ]
 }

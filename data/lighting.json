@@ -849,6 +849,56 @@
    "q": "Govee Gaming Light Bars Pro H6048",
    "img": "images/govee-gaming-light-bars-pro-h6048.svg",
    "url": "https://www.amazon.com/dp/B0DYNX1WYG?tag=stickexplains-20"
+  },
+  {
+   "id": "feit-electric-smart-a19-rgbw-3pack-om60-rgbw-ca-ag-3",
+   "cat": "lighting",
+   "name": "Feit Electric Smart Wi-Fi A19 LED Bulbs, RGBW Color Changing and Tunable White, 3-Pack (OM60/RGBW/CA/AG/3)",
+   "solve": "Turns standard E26 lamps into app- and voice-controlled color lights with tunable white from soft white to daylight, without a hub. Scheduling and grouping let several bulbs run routines together.",
+   "why": "A three-pack of hub-free color bulbs is an easy way to smarten a living room or bedroom in one purchase. Alexa and Google Assistant support covers hands-free control and scenes.",
+   "q": "Feit Electric smart Wi-Fi A19 bulbs 3 pack",
+   "img": "images/feit-electric-smart-a19-rgbw-3pack-om60-rgbw-ca-ag-3.svg",
+   "url": "https://www.amazon.com/dp/B07ZWSZ431?tag=stickexplains-20"
+  },
+  {
+   "id": "elgato-key-light-2800lm-10gak9901",
+   "cat": "lighting",
+   "name": "Elgato Key Light Professional 2800-Lumen Studio Light with Desk Clamp (10GAK9901)",
+   "solve": "A clamp-mounted studio panel that lights faces evenly for streaming, recording, and video calls without a floor stand. Brightness and color temperature adjust over Wi-Fi from the Control Center app.",
+   "why": "The large opal-glass panel gives soft, glare-free light that small ring lights struggle to match. The telescopic pole and clamp keep the desk surface clear while positioning light above the monitor.",
+   "q": "Elgato Key Light 2800 lumens desk clamp",
+   "img": "images/elgato-key-light-2800lm-10gak9901.svg",
+   "url": "https://www.amazon.com/dp/B07L755X9G?tag=stickexplains-20"
+  },
+  {
+   "id": "logitech-g-litra-beam-lx-graphite-946-000013",
+   "cat": "lighting",
+   "name": "Logitech G Litra Beam LX Premium Dual-Sided RGB LED Streaming Key Light, Graphite (946-000013)",
+   "solve": "Lights the person on camera with a front TrueSoft white key light while the rear RGB side accents the room behind them. Both sides adjust independently via top buttons, Bluetooth, or USB through G HUB.",
+   "why": "One slim bar replaces a separate key light plus background RGB lamp on a streaming or call desk. The included stand allows horizontal or vertical mounting around monitors.",
+   "q": "Logitech G Litra Beam LX",
+   "img": "images/logitech-g-litra-beam-lx-graphite-946-000013.svg",
+   "url": "https://www.amazon.com/dp/B0BSQYC6BJ?tag=stickexplains-20"
+  },
+  {
+   "id": "philips-hue-white-75w-a19-2pack-563049",
+   "cat": "lighting",
+   "name": "Philips Hue Smart 75W A19 LED Bulb, Soft Warm White, 2-Pack (563049)",
+   "solve": "Adds app, voice, and routine control to everyday lamps with brighter 1100-lumen soft warm white light than standard 60W-equivalent smart bulbs. Works over Bluetooth for one room or with a Hue Bridge for whole-home automations.",
+   "why": "The 75W-equivalent output suits main room lighting where dimmer smart bulbs fall short, while staying in the mature Hue ecosystem. A 2-pack covers a pair of bedside or living-room lamps at once.",
+   "q": "Philips Hue 75W A19 soft warm white 2 pack",
+   "img": "images/philips-hue-white-75w-a19-2pack-563049.svg",
+   "url": "https://www.amazon.com/dp/B095KRSGHJ?tag=stickexplains-20"
+  },
+  {
+   "id": "nanoleaf-essentials-matter-hd-lightstrip-5m-nf085k03-5als",
+   "cat": "lighting",
+   "name": "Nanoleaf Essentials Matter Smart Multicolor HD Lightstrip, 16.4 ft / 5 m (NF085K03-5ALS)",
+   "solve": "Adds gradient color backlighting behind TVs, desks, and shelves with individually addressable LEDs showing multiple colors along one strip. It also provides tunable white from 2700K to 6500K for everyday accent lighting.",
+   "why": "The HD strip's 300 addressable zones produce smooth gradients that basic single-color strips cannot. Matter support ties it into Apple Home, Google Home, Alexa, or SmartThings alongside the Nanoleaf app.",
+   "q": "Nanoleaf Essentials Matter HD lightstrip 16.4ft",
+   "img": "images/nanoleaf-essentials-matter-hd-lightstrip-5m-nf085k03-5als.svg",
+   "url": "https://www.amazon.com/dp/B0D2Y9ZK1Y?tag=stickexplains-20"
   }
  ]
 }

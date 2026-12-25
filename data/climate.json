@@ -919,6 +919,56 @@
    "q": "Dreo Solaris 718 tower heater 30 inch",
    "img": "images/dreo-solaris-718-tower-heater-30in-black-dr-hsh008.svg",
    "url": "https://www.amazon.com/dp/B0D9PXNHL6?tag=stickexplains-20"
+  },
+  {
+   "id": "vornado-evap40-evaporative-humidifier-white",
+   "cat": "climate",
+   "name": "Vornado Evap40 4-Gallon Evaporative Humidifier, Adjustable Humidistat, 3 Speed Settings, White (HU1-0045-65)",
+   "solve": "Dry winter air in larger rooms needs more output than a small ultrasonic unit provides. The Evap40's dual tanks and wicks add evaporative humidity with an adjustable humidistat and three speeds, without a visible mist plume.",
+   "why": "A large-capacity evaporative option for open-plan rooms where frequent refills are the main annoyance. The dual-tank design and humidistat make it a set-and-check appliance rather than a bedside gadget.",
+   "q": "Vornado Evap40 evaporative humidifier",
+   "img": "images/vornado-evap40-evaporative-humidifier-white.svg",
+   "url": "https://www.amazon.com/dp/B00O0WOO74?tag=stickexplains-20"
+  },
+  {
+   "id": "levoit-classic-300s-smart-humidifier-gray",
+   "cat": "climate",
+   "name": "LEVOIT Classic 300S Ultrasonic Smart Top-Fill Humidifier, 6L, Gray",
+   "solve": "Bedrooms that dry out overnight often need refilling and manual adjustment. This 6L top-fill ultrasonic humidifier has a humidity sensor, auto mode and app/voice control to hold a target level with fewer refills.",
+   "why": "Top-fill cleaning access plus sensor-driven auto mode is the practical combination most bedroom humidifiers lack. The large tank suits master bedrooms and plant corners.",
+   "q": "LEVOIT Classic 300S smart humidifier gray",
+   "img": "images/levoit-classic-300s-smart-humidifier-gray.svg",
+   "url": "https://www.amazon.com/dp/B08HS45N13?tag=stickexplains-20"
+  },
+  {
+   "id": "vornado-683dc-pedestal-circulator-white",
+   "cat": "climate",
+   "name": "Vornado 683DC Energy Smart Medium Pedestal Air Circulator Fan with Variable Speed Control, White (CR1-0275-73)",
+   "solve": "Rooms with stagnant corners stay stuffy even when a small desk fan runs. This adjustable-height pedestal circulator moves air across the room from standing height, with variable speed instead of only fixed steps.",
+   "why": "Pedestal height clears sofas and beds that block tabletop circulators. Variable speed lets it run as quiet background circulation or a stronger cooling breeze.",
+   "q": "Vornado 683DC pedestal circulator white",
+   "img": "images/vornado-683dc-pedestal-circulator-white.svg",
+   "url": "https://www.amazon.com/dp/B01N4TZOHE?tag=stickexplains-20"
+  },
+  {
+   "id": "honeywell-hpa5200b-hepa-air-purifier-black",
+   "cat": "climate",
+   "name": "Honeywell Allergen Plus HEPA Air Purifier, Black (HPA5200B)",
+   "solve": "Large living rooms collect dust, pollen and pet dander faster than small purifiers can cycle the air. This HEPA model with an air-quality indicator and auto mode is sized for large rooms and adjusts cleaning level itself.",
+   "why": "A mainstream large-room HEPA pick with widely available Honeywell replacement filters. Auto mode and the air-quality indicator remove guesswork about which speed to run.",
+   "q": "Honeywell HPA5200B HEPA air purifier",
+   "img": "images/honeywell-hpa5200b-hepa-air-purifier-black.svg",
+   "url": "https://www.amazon.com/dp/B09SKXDKF1?tag=stickexplains-20"
+  },
+  {
+   "id": "blueair-blue-pure-411i-max-air-purifier",
+   "cat": "climate",
+   "name": "Blueair Blue Pure 411i Max Smart Air Purifier",
+   "solve": "Small bedrooms and home offices need quiet air cleaning that does not dominate the room. The 411i Max combines HEPASilent filtration, auto mode and app control in a compact cylinder with a washable fabric pre-filter.",
+   "why": "It is the small-room smart purifier Blueair built its reputation on, with a washable pre-filter that catches pet hair before the main filter. App and auto mode suit bedrooms and nurseries.",
+   "q": "Blueair Blue Pure 411i Max",
+   "img": "images/blueair-blue-pure-411i-max-air-purifier.svg",
+   "url": "https://www.amazon.com/dp/B0BN2LH4RK?tag=stickexplains-20"
   }
  ]
 }

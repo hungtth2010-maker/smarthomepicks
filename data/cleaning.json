@@ -829,6 +829,56 @@
    "q": "OXO Good Grips microfiber extendable duster",
    "img": "images/oxo-microfiber-extendable-duster-1334580.svg",
    "url": "https://www.amazon.com/dp/B00940DV3K?tag=stickexplains-20"
+  },
+  {
+   "id": "dyson-v11-origin-481771-01-nickel-blue",
+   "cat": "cleaning",
+   "name": "Dyson V11 Origin Cordless Vacuum, Nickel/Blue (481771-01)",
+   "solve": "A cordless stick vacuum for whole-home floors that converts to a handheld for stairs, cars, and upholstery. Its de-tangling Motorbar head is made to clear long and pet hair from the brush bar while cleaning.",
+   "why": "Dyson's V11 platform with an LCD run-time display and three power modes covers hard floors and carpet in one cordless machine. The Origin variant keeps the Motorbar head and handheld conversion without stepping up to newer flagship models.",
+   "q": "Dyson V11 Origin cordless vacuum",
+   "img": "images/dyson-v11-origin-481771-01-nickel-blue.svg",
+   "url": "https://www.amazon.com/dp/B00FZPRUTY?tag=stickexplains-20"
+  },
+  {
+   "id": "shark-carpetxpert-ex201-white",
+   "cat": "cleaning",
+   "name": "Shark CarpetXpert Upright Carpet, Area Rug & Upholstery Cleaner with StainStriker, White, EX201",
+   "solve": "Deep-cleans carpets and area rugs in upright mode, then switches to a built-in handheld StainStriker tool for spots, stairs, and upholstery. Dual tanks keep clean solution separate from dirty water.",
+   "why": "It combines a full upright carpet shampooer with an integrated spot cleaner, so pet messes and whole-room cleaning share one machine. Included tools cover crevices, upholstery, and pet-mess extraction.",
+   "q": "Shark CarpetXpert EX201 carpet cleaner",
+   "img": "images/shark-carpetxpert-ex201-white.svg",
+   "url": "https://www.amazon.com/dp/B0CBNHP6HY?tag=stickexplains-20"
+  },
+  {
+   "id": "tineco-floor-one-s7-pro-black",
+   "cat": "cleaning",
+   "name": "Tineco Floor ONE S7 PRO Smart Cordless Floor Cleaner, Black",
+   "solve": "Vacuums and mops sealed hard floors in one pass, continuously washing with fresh water while recovering dirty water. A self-cleaning cycle with centrifugal drying cleans and dries the brush roller on its dock.",
+   "why": "Dual-sided edge cleaning and bi-directional self-propulsion make large hard-floor areas faster than a mop and bucket. The dock self-clean keeps the roller from sitting damp between uses.",
+   "q": "Tineco Floor ONE S7 Pro wet dry vacuum",
+   "img": "images/tineco-floor-one-s7-pro-black.svg",
+   "url": "https://www.amazon.com/dp/B0BLGR4ZL7?tag=stickexplains-20"
+  },
+  {
+   "id": "bar-keepers-friend-liquid-soft-cleaner-26oz-11624",
+   "cat": "cleaning",
+   "name": "Bar Keepers Friend Liquid Soft Cleaner, 26 oz (11624)",
+   "solve": "A premixed liquid cleanser that removes rust stains, tarnish, soap scum, and mineral deposits from sinks, cookware, porcelain, tile, and glass shower doors. The soft formula clings to vertical surfaces instead of running off.",
+   "why": "It delivers the classic Bar Keepers Friend formula without mixing powder into a paste, which suits quick sink, stovetop, and shower-door jobs. The 26 oz bottle is the larger household size for repeat use.",
+   "q": "Bar Keepers Friend soft cleanser 26 oz",
+   "img": "images/bar-keepers-friend-liquid-soft-cleaner-26oz-11624.svg",
+   "url": "https://www.amazon.com/dp/B007UTJR7G?tag=stickexplains-20"
+  },
+  {
+   "id": "e-cloth-window-cleaning-kit-alaskan-blue-10615bm",
+   "cat": "cleaning",
+   "name": "E-Cloth Microfiber Window Cleaning Cloth Kit, Alaskan Blue (10615BM)",
+   "solve": "Cleans windows and mirrors with just water using a two-step system: a damp waffle-weave Window Cloth lifts grime, then a dry Glass & Polishing Cloth removes streaks. It replaces disposable paper towels and glass spray for routine glass care.",
+   "why": "The dedicated wash-then-polish pair is purpose-built for streak-free glass rather than general dusting. Both cloths are machine washable and reusable, so one kit covers windows, mirrors, and car glass.",
+   "q": "E-Cloth window cleaning kit",
+   "img": "images/e-cloth-window-cleaning-kit-alaskan-blue-10615bm.svg",
+   "url": "https://www.amazon.com/dp/B08BW46J2X?tag=stickexplains-20"
   }
  ]
 }
