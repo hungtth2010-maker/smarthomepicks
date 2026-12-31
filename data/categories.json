@@ -64,6 +64,16 @@
    "id": "books",
    "name": "Books",
    "blurb": "The stories behind the Shorts"
+  },
+  {
+   "id": "travel",
+   "name": "Travel Essentials",
+   "blurb": "Pack lighter, worry less"
+  },
+  {
+   "id": "pet",
+   "name": "Pet at Home",
+   "blurb": "For the four-legged roommates"
   }
  ],
  "collections": {

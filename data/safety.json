@@ -709,6 +709,36 @@
    "q": "Safety 1st plug protectors 36 count",
    "img": "images/safety-1st-plug-protectors-36count-white.svg",
    "url": "https://www.amazon.com/dp/B00JHKTDQG?tag=stickexplains-20"
+  },
+  {
+   "id": "jackery-explorer-1000-v2-1024wh",
+   "cat": "safety",
+   "name": "Jackery Explorer 1000 v2 Portable Power Station, 1024Wh LiFePO4, 1500W (3000W Peak)",
+   "solve": "Keeps essentials running during a winter outage — a fridge, lights, phones, or a heat cable — without fuel or exhaust indoors. Capacity is finite (1024Wh), so it buys hours, not days, and high-draw heaters will drain it fast.",
+   "why": "A 1024Wh LiFePO4 battery with 1500W AC output (3000W peak) covers most household loads short of large heating appliances. LiFePO4 chemistry is rated for many more charge cycles than older lithium-ion power stations.",
+   "q": "Jackery Explorer 1000 v2 portable power station",
+   "img": "images/jackery-explorer-1000-v2-1024wh.svg",
+   "url": "https://www.amazon.com/dp/B0D7PPG25F?tag=stickexplains-20"
+  },
+  {
+   "id": "frost-king-hc30a-heat-cable-30ft",
+   "cat": "safety",
+   "name": "Frost King HC30A Automatic Electric Heat Cable Kit, 30 Feet, Black",
+   "solve": "Helps keep an exposed water pipe from freezing by warming it automatically in cold weather. It needs household power — it gives no protection during an outage without backup power — and the cable must never overlap or cross itself; follow the maker's pipe-material guidance.",
+   "why": "The 30-foot HC30A kit includes a built-in thermostat that switches the cable on as temperatures approach freezing. It is a long-running, widely sold design for crawl spaces, garages, and exterior lines.",
+   "q": "Frost King HC30A automatic electric heat cable 30 feet",
+   "img": "images/frost-king-hc30a-heat-cable-30ft.svg",
+   "url": "https://www.amazon.com/dp/B00427COLA?tag=stickexplains-20"
+  },
+  {
+   "id": "ready-america-70285-emergency-backpack-2person",
+   "cat": "safety",
+   "name": "Ready America 70285 Deluxe 2-Person 3-Day Emergency Backpack, 72 Hour Kit",
+   "solve": "A grab-and-go starting point for two people over three days, with basics gathered in one backpack. The included food and water quantities are minimal for two people for three days, so treat it as a base to supplement, not a complete 72-hour supply.",
+   "why": "Ready America's 70285 kit packages emergency supplies for two people in a single backpack, so the essentials are in one place instead of scattered through closets. Review the contents list and add water, food, medications, and documents for your household.",
+   "q": "Ready America 70285 deluxe emergency backpack 2 person",
+   "img": "images/ready-america-70285-emergency-backpack-2person.svg",
+   "url": "https://www.amazon.com/dp/B00A387958?tag=stickexplains-20"
   }
  ]
 }

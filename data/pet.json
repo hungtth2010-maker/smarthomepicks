@@ -1,0 +1,104 @@
+{
+ "products": [
+  {
+   "id": "petsafe-smart-feed-2nd-gen-6l",
+   "cat": "pet",
+   "name": "PetSafe Smart Feed Automatic Pet Feeder, 2nd Generation, 6L/24 Cup (PFD00-16828)",
+   "solve": "Schedules up to 12 meals a day in portions as small as 1/8 cup from a 24-cup hopper, with a slow-feed option for pets that gulp. It is for dry or semi-moist food and needs 2.4GHz Wi-Fi, so it will not portion wet food.",
+   "why": "A large hopper and fine portion control suit cats and small dogs that do better with many small meals than two big ones. App scheduling also helps keep feeding times steady when your workday is not.",
+   "q": "PetSafe Smart Feed automatic pet feeder 2nd generation 6L",
+   "img": "images/petsafe-smart-feed-2nd-gen-6l.svg",
+   "url": "https://www.amazon.com/dp/B07NR47N2Q?tag=stickexplains-20"
+  },
+  {
+   "id": "catit-flower-fountain-3l-green",
+   "cat": "pet",
+   "name": "Catit Flower Fountain with Triple Action Filter, 3L, Green (43742W)",
+   "solve": "Keeps 3 liters of water moving through a flower top with three stream settings, encouraging cats that ignore a still bowl to drink. The triple-action filters are consumables, so budget for regular replacements and pump cleaning.",
+   "why": "A simple, non-smart fountain for homes that want flowing water without an app or a cordless dock to recharge. The wide, shallow top is easy for cats to approach from any side.",
+   "q": "Catit Flower Fountain 3L green triple action filter",
+   "img": "images/catit-flower-fountain-3l-green.svg",
+   "url": "https://www.amazon.com/dp/B0146QXOB0?tag=stickexplains-20"
+  },
+  {
+   "id": "neakasa-m1-plus-litter-box",
+   "cat": "pet",
+   "name": "Neakasa M1 Plus Open-Top Self-Cleaning Cat Litter Box with App Control",
+   "solve": "An open-top self-cleaning litter box for large cats and cats that refuse enclosed globes, with app control and a sealed waste bin. It still needs liner and litter refills, regular bin emptying, and space for its larger footprint.",
+   "why": "The roofless entry is the point: cats can step in, turn, and see out, which some enclosed automatic boxes do not allow. It suits multi-cat homes that want daily scooping automated without forcing a covered design.",
+   "q": "Neakasa M1 Plus open top self cleaning cat litter box",
+   "img": "images/neakasa-m1-plus-litter-box.svg",
+   "url": "https://www.amazon.com/dp/B0CSKBWBF6?tag=stickexplains-20"
+  },
+  {
+   "id": "tractive-smart-dog-gps-tracker-black",
+   "cat": "pet",
+   "name": "Tractive Smart Dog GPS Tracker, Live Pet Tracker with Virtual Fence (Black)",
+   "solve": "Clips to a collar for live GPS tracking and virtual-fence alerts if your dog leaves a set area. It requires a paid Tractive subscription to track at all, and live updates depend on cellular coverage where the dog goes.",
+   "why": "Unlike a Bluetooth tag that only works near other phones, this uses GPS and cellular so you can follow an escape in real time. Activity and sleep tracking are a useful extra once the safety job is covered.",
+   "q": "Tractive Smart Dog GPS tracker black virtual fence",
+   "img": "images/tractive-smart-dog-gps-tracker-black.svg",
+   "url": "https://www.amazon.com/dp/B0D6Z4L6BW?tag=stickexplains-20"
+  },
+  {
+   "id": "furminator-medium-long-hair-dog",
+   "cat": "pet",
+   "name": "FURminator Medium Dog Undercoat deShedding Tool, Long Hair (25-50 lb)",
+   "solve": "Pulls loose undercoat out before it sheds onto floors and furniture, sized specifically for medium dogs of 25-50 lb with long hair. Use it about once a week as directed; the wrong size or coat type, or overuse, can irritate skin and damage the coat.",
+   "why": "For double-coated dogs, removing undercoat at the source beats lint-rolling everything afterward. The ejector button clears collected hair so grooming sessions stay quick.",
+   "q": "FURminator medium dog long hair deshedding tool 25-50 lb",
+   "img": "images/furminator-medium-long-hair-dog.svg",
+   "url": "https://www.amazon.com/dp/B07PK5ZCZ6?tag=stickexplains-20"
+  },
+  {
+   "id": "carlson-extra-wide-walk-through-pet-gate",
+   "cat": "pet",
+   "name": "Carlson Extra Wide Walk-Through Pet Gate with Small Pet Door, 29.5-36.5in (0930 PW DS)",
+   "solve": "Blocks dogs from a room while a small built-in door lets cats pass through, fitting openings 29.5 to 36.5 inches wide. It is pressure-mounted, so use it in doorways or at the bottom of stairs only — never at the top of stairs.",
+   "why": "The walk-through door means people do not have to climb over the gate dozens of times a day. Measure your opening first, including baseboards, so the pressure fit stays secure.",
+   "q": "Carlson extra wide walk through pet gate small pet door",
+   "img": "images/carlson-extra-wide-walk-through-pet-gate.svg",
+   "url": "https://www.amazon.com/dp/B000JJDI0G?tag=stickexplains-20"
+  },
+  {
+   "id": "pet-gear-easy-step-iii-stairs",
+   "cat": "pet",
+   "name": "Pet Gear Easy Step III Pet Stairs, 3-Step for Cats/Dogs up to 150 lb (PG9730CH)",
+   "solve": "Three wide, carpeted steps help senior or small pets reach a bed or sofa without jumping, rated for cats and dogs up to 150 lb. It is a bulky piece of furniture, so check its height and footprint against your bed or sofa before ordering.",
+   "why": "Wider, deeper steps feel steadier for older dogs than narrow foam ramps, and the carpet tread gives paws grip. A good fit for pets that still want up but should not be leaping down.",
+   "q": "Pet Gear Easy Step III pet stairs 3 step",
+   "img": "images/pet-gear-easy-step-iii-stairs.svg",
+   "url": "https://www.amazon.com/dp/B003SZUNQU?tag=stickexplains-20"
+  },
+  {
+   "id": "bedsure-calming-dog-bed-30in-camel",
+   "cat": "pet",
+   "name": "Bedsure Calming Dog Bed, Medium Donut Washable, 30in Camel (up to 45 lb)",
+   "solve": "A 30-inch donut bed with a raised rim for dogs up to 45 lb to curl against, with a washable cover. It tends to run small, so size up for dogs that stretch out, and expect the fill to flatten over time and need fluffing after unboxing.",
+   "why": "The bolstered edge suits anxious dogs and curlers that like to rest their head on something soft. A removable, washable cover makes muddy-paw cleanup far easier than a one-piece bed.",
+   "q": "Bedsure calming dog bed medium donut 30 inch camel",
+   "img": "images/bedsure-calming-dog-bed-30in-camel.svg",
+   "url": "https://www.amazon.com/dp/B08CXGYW1Q?tag=stickexplains-20"
+  },
+  {
+   "id": "midwest-icrate-42in-double-door",
+   "cat": "pet",
+   "name": "MidWest Homes for Pets 42-Inch iCrate Double Door Folding Dog Crate (1542DDU)",
+   "solve": "A 42-inch folding wire crate with two doors and a divider panel, so one crate can grow with a puppy into a large adult dog. It is not built for determined chewers or escape artists, and at roughly 35 lb it is bulky to move.",
+   "why": "The divider is the money-saver: section it small for housetraining, then open it up as the dog grows. Double doors make placement in corners and cars much more flexible.",
+   "q": "MidWest iCrate 42 inch double door folding dog crate",
+   "img": "images/midwest-icrate-42in-double-door.svg",
+   "url": "https://www.amazon.com/dp/B000QFT1RC?tag=stickexplains-20"
+  },
+  {
+   "id": "inkbird-itc-306t-temp-controller",
+   "cat": "pet",
+   "name": "INKBIRD ITC-306T Pre-Wired Temperature Controller, Day/Night Cycle Timer",
+   "solve": "A pre-wired temperature controller with an external probe and day/night cycle timer that switches heating equipment on and off to hold a set range for a terrarium or tank. It is the controller only — no heater is included — and you should confirm the probe type matches your setup.",
+   "why": "A stuck-on heater can overheat an enclosure fast; an independent controller acts as a guard that cuts power at your set limit. The day/night timer also mimics natural temperature drops without manual dial changes.",
+   "q": "INKBIRD ITC-306T temperature controller day night",
+   "img": "images/inkbird-itc-306t-temp-controller.svg",
+   "url": "https://www.amazon.com/dp/B01486LZ50?tag=stickexplains-20"
+  }
+ ]
+}

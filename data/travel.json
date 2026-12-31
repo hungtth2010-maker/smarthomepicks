@@ -1,0 +1,104 @@
+{
+ "products": [
+  {
+   "id": "samsonite-freeform-carry-on-21-black",
+   "cat": "travel",
+   "name": "Samsonite Freeform Hardside Carry-On Spinner, 21-inch, Black",
+   "solve": "A hardside spinner that rolls beside you through terminals and keeps clothes protected in a structured shell. Check your airline's carry-on size and weight limits first, since they vary.",
+   "why": "The expandable shell, TSA lock, and four spinner wheels make it a practical brand-name carry-on for short trips. The 21-inch size suits travelers who want to skip the checked-bag carousel when the airline allows it.",
+   "q": "Samsonite Freeform hardside carry-on spinner 21 inch black",
+   "img": "images/samsonite-freeform-carry-on-21-black.svg",
+   "url": "https://www.amazon.com/dp/B01M0A3BKH?tag=stickexplains-20"
+  },
+  {
+   "id": "veken-8-set-packing-cubes-gray-pot3v138",
+   "cat": "travel",
+   "name": "Veken 8 Set Packing Cubes for Travel Essentials, 04 Gray (model POT3V138)",
+   "solve": "Eight organizers separate clothes, shoes, laundry, and toiletries so a suitcase opens like a set of drawers. These are organizing cubes rather than vacuum compression bags, so they tidy space more than they shrink it.",
+   "why": "The mix of cube sizes plus shoe, laundry, toiletry, and accessory bags covers a full carry-on without buying pieces separately. It is a simple way to find one item without unpacking everything.",
+   "q": "Veken 8 set packing cubes gray POT3V138",
+   "img": "images/veken-8-set-packing-cubes-gray-pot3v138.svg",
+   "url": "https://www.amazon.com/dp/B0B7BRL3ZH?tag=stickexplains-20"
+  },
+  {
+   "id": "apple-airtag-1st-gen-4-pack-mx542lla",
+   "cat": "travel",
+   "name": "Apple AirTag (1st Generation) 4 Pack, model MX542LL/A",
+   "solve": "Drop one in each checked bag, backpack, or jacket to see its last reported location in Apple's Find My network. AirTag works with iPhone and iPad only, not Android, and it is a tracker, not a GPS device with its own connection.",
+   "why": "Four trackers cover the bags a family actually checks, and setup is a quick tap-to-pair with an iPhone. Replaceable batteries mean no charging cable to remember before a trip.",
+   "q": "Apple AirTag 1st generation 4 pack MX542LL/A",
+   "img": "images/apple-airtag-1st-gen-4-pack-mx542lla.svg",
+   "url": "https://www.amazon.com/dp/B0D54JZTHY?tag=stickexplains-20"
+  },
+  {
+   "id": "bagsmart-travel-toiletry-bag-wide-open-black",
+   "cat": "travel",
+   "name": "BAGSMART Travel Toiletry Bag, Lightweight Large Wide-Open, Black (model BM0108075)",
+   "solve": "A wide-opening toiletry bag that lets bottles stand upright and stay visible instead of buried in a narrow pouch. Check tall bottle heights against the bag before a trip, since full-size containers vary.",
+   "why": "The flat-opening shape, internal pockets, and lightweight puffy shell suit hotel counters and shared bathrooms. It keeps toiletries in one grab-and-go place in a carry-on or checked bag.",
+   "q": "BAGSMART travel toiletry bag wide open black BM0108075",
+   "img": "images/bagsmart-travel-toiletry-bag-wide-open-black.svg",
+   "url": "https://www.amazon.com/dp/B0CKYYDHLS?tag=stickexplains-20"
+  },
+  {
+   "id": "cabeau-evolution-s3-travel-pillow-jet-black",
+   "cat": "travel",
+   "name": "Cabeau Evolution S3 Travel Pillow, Jet Black",
+   "solve": "A contoured neck pillow with straps that attach to an airplane seat headrest to reduce head-bob while sleeping upright. It is bulkier than inflatable pillows and can clash with large over-ear headphones.",
+   "why": "The raised side supports and seat straps set it apart from a basic U-shaped pillow that slides around. It suits long flights and road trips where arriving with a stiff neck is the alternative.",
+   "q": "Cabeau Evolution S3 travel pillow jet black",
+   "img": "images/cabeau-evolution-s3-travel-pillow-jet-black.svg",
+   "url": "https://www.amazon.com/dp/B079X5FTZR?tag=stickexplains-20"
+  },
+  {
+   "id": "anker-nano-power-bank-10000mah-30w-a1259",
+   "cat": "travel",
+   "name": "Anker Nano Power Bank 10,000mAh 30W with Built-In USB-C Cable, Black Stone (model A1259)",
+   "solve": "A pocket power bank with a built-in USB-C cable, so the charging cable cannot be left at home. Its 10,000mAh capacity is roughly one flagship phone charge, and lithium power banks must travel in carry-on bags, never checked luggage.",
+   "why": "The built-in cable, 30W output, and small body make it an easy everyday-carry backup for phones and earbuds. It also works as a travel-day safety net when airport outlets are taken.",
+   "q": "Anker Nano power bank 10000mAh 30W built-in USB-C cable A1259 black",
+   "img": "images/anker-nano-power-bank-10000mah-30w-a1259.svg",
+   "url": "https://www.amazon.com/dp/B0C9CJKCH3?tag=stickexplains-20"
+  },
+  {
+   "id": "epicka-universal-travel-adapter-ta-105-grey",
+   "cat": "travel",
+   "name": "EPICKA Universal Travel Adapter TA-105, Grey (1 AC, 1 USB-C, 4 USB-A)",
+   "solve": "One adapter body fits outlets in many countries and charges several USB devices plus one AC plug at once. It is not a voltage converter, so do not use it with 120V-only hair dryers or appliances abroad.",
+   "why": "Four USB-A ports, one USB-C port, and an AC socket cover a phone, tablet, earbuds, and laptop charger from a single hotel outlet. The sliding plug design keeps the country pins in one compact unit.",
+   "q": "EPICKA universal travel adapter TA-105 grey",
+   "img": "images/epicka-universal-travel-adapter-ta-105-grey.svg",
+   "url": "https://www.amazon.com/dp/B078S3M2NX?tag=stickexplains-20"
+  },
+  {
+   "id": "etekcity-digital-luggage-scale-el11-silver",
+   "cat": "travel",
+   "name": "Etekcity Digital Luggage Scale EL11, Silver, 110 lb",
+   "solve": "Hook a suitcase to this handheld scale and read its weight before leaving for the airport. Weighing at home only helps if you leave a margin, since airport scales and last-minute additions can differ.",
+   "why": "The strap, backlit display, and 110 lb capacity make it a category-standard way to avoid overweight-bag surprises. It packs flat in an outside pocket for the return trip too.",
+   "q": "Etekcity digital luggage scale EL11 silver 110 lb",
+   "img": "images/etekcity-digital-luggage-scale-el11-silver.svg",
+   "url": "https://www.amazon.com/dp/B00NW62PCA?tag=stickexplains-20"
+  },
+  {
+   "id": "bagsmart-compression-packing-cubes-6-set",
+   "cat": "travel",
+   "name": "BAGSMART Compression Packing Cubes for Travel Essentials, 6-Set",
+   "solve": "Compression cubes use a second zipper to squeeze soft clothes flatter while keeping outfits separated. Results depend on the fabric, and they are not vacuum bags, so bulky knits will still take real space.",
+   "why": "A six-piece set lets travelers sort by outfit or family member and compress each cube before it goes in the case. It is most useful for soft clothing on trips where carry-on space is tight.",
+   "q": "BAGSMART compression packing cubes 6 set travel",
+   "img": "images/bagsmart-compression-packing-cubes-6-set.svg",
+   "url": "https://www.amazon.com/dp/B0C88RNZXF?tag=stickexplains-20"
+  },
+  {
+   "id": "matein-travel-laptop-backpack-15-6-grey",
+   "cat": "travel",
+   "name": "MATEIN Travel Laptop Backpack, Anti-Theft, USB Charging Port, 15.6-inch, Grey",
+   "solve": "A padded everyday backpack for a 15.6-inch laptop, with anti-theft pocket styling and an external USB port for charging on the move. The USB port is pass-through only and the power bank is not included, so you supply your own inside the bag.",
+   "why": "Multiple compartments, a luggage strap, and water-resistant fabric make it a practical commuter and carry-on personal item. The grey color keeps it low-key for work trips and campus use.",
+   "q": "MATEIN travel laptop backpack anti-theft USB charging port 15.6 inch grey",
+   "img": "images/matein-travel-laptop-backpack-15-6-grey.svg",
+   "url": "https://www.amazon.com/dp/B06XZTZ7GB?tag=stickexplains-20"
+  }
+ ]
+}

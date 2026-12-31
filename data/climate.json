@@ -969,6 +969,36 @@
    "q": "Blueair Blue Pure 411i Max",
    "img": "images/blueair-blue-pure-411i-max-air-purifier.svg",
    "url": "https://www.amazon.com/dp/B0BN2LH4RK?tag=stickexplains-20"
+  },
+  {
+   "id": "ispring-wsp-50-sediment-prefilter",
+   "cat": "climate",
+   "name": "iSpring WSP-50 Reusable Whole-House Spin-Down Sediment Prefilter, 50 Micron",
+   "solve": "A reusable 50-micron spin-down screen at the point of entry that traps sand, rust, and grit before they reach fixtures and appliances, and flushes clean through a valve. It is sediment only, not a purifier — it does not remove chlorine or health contaminants.",
+   "why": "Because the stainless screen is washable, there are no cartridges to keep buying. It needs a plumbed indoor installation and regular flushing, especially on heavy sediment.",
+   "q": "iSpring WSP-50 reusable whole house spin down sediment prefilter 50 micron",
+   "img": "images/ispring-wsp-50-sediment-prefilter.svg",
+   "url": "https://www.amazon.com/dp/B072YVNRZN?tag=stickexplains-20"
+  },
+  {
+   "id": "sunbeam-royal-mink-sherpa-heated-throw-50x60-honey",
+   "cat": "climate",
+   "name": "Sunbeam Electric Throw Royal Mink Sherpa Heated Blanket, 50 x 60 in, 4 Heat Settings, Honey",
+   "solve": "Warms one person on the couch or in bed so the thermostat can stay lower on cold nights. It needs wall power, so it will not help in an outage unless paired with a power station.",
+   "why": "The 50 x 60 inch throw has four heat settings and a sherpa-lined Royal Mink fabric. Heating a person directly uses far less energy than heating a whole room to the same comfort level.",
+   "q": "Sunbeam Royal Mink Sherpa heated throw blanket honey",
+   "img": "images/sunbeam-royal-mink-sherpa-heated-throw-50x60-honey.svg",
+   "url": "https://www.amazon.com/dp/B0088AHJ76?tag=stickexplains-20"
+  },
+  {
+   "id": "nicetown-blackout-curtains-sage-green-52x84-2pack",
+   "cat": "climate",
+   "name": "NICETOWN Blackout Sage Green Curtains 84 inch Length 2 Panels Set, Thermal Insulated Grommet, W52 x L84",
+   "solve": "Adds an insulating layer over cold, drafty windows and blocks light for sleeping in. It slows heat loss at the glass but will not fix air leaks around the frame — seal those separately.",
+   "why": "This two-panel set (each panel 52 inches wide by 84 inches long, grommet top) uses a dense woven fabric marketed as thermal-insulated and blackout. A closed curtain creates a still-air pocket between fabric and window.",
+   "q": "NICETOWN blackout curtains sage green 84 inch",
+   "img": "images/nicetown-blackout-curtains-sage-green-52x84-2pack.svg",
+   "url": "https://www.amazon.com/dp/B0BW8FW6DL?tag=stickexplains-20"
   }
  ]
 }
